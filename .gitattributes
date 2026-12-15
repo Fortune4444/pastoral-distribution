@@ -7,3 +7,4 @@ resourcepacks/** -text -whitespace
 shaderpacks/** -text -whitespace
 hoofprint/** -text -whitespace
 .nojekyll -text -whitespace
+.gitattributes -text -whitespace
