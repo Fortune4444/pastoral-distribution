@@ -60,7 +60,7 @@
 		{
 			id: "282CE41E0E3112A7"
 			title: "Beyond the Next Hill"
-			description: ["Open your map with N and make a note of crossings, shelters, towns and unusual Pokémon habitats. On a server, use /surveyor share PLAYER to invite someone into your map group. Share your discoveries once they accept.", "", "For a longer expedition, bring food, recovery supplies and a companion trained for the route. Mark where you find Pokémon during the day and after dark. Some habitats host different Pokémon at night.", "", "A compass can point toward selected biomes or landmarks. An Explorer's Compass uses experience levels. Discover ruined gateways and legendary sites through exploration.", "", "Set a composter near bats resting in a small, dark cave chamber and use it with an empty hand when particles appear to collect bone meal."]
+			description: ["Open Antique Atlas with N and make a note of crossings, shelters, towns and unusual Pokémon habitats. On a server, use /surveyor share PLAYER to invite someone into your map group. Share your discoveries once they accept.", "", "For a longer expedition, bring food, recovery supplies and a companion trained for the route. Mark where you find Pokémon during the day and after dark. Some habitats host different Pokémon at night.", "", "A compass can point toward selected biomes or landmarks. An Explorer's Compass uses experience levels. Discover ruined gateways and legendary sites through exploration.", "", "Set a composter near bats resting in a small, dark cave chamber and use it with an empty hand when particles appear to collect bone meal."]
 			x: 0.0d
 			y: 4.0d
 			tasks: [{ id: "282CE41E0E3112B7", type: "checkmark" }]
@@ -76,10 +76,13 @@
 		{
 			id: "282CE41E0E3112A9"
 			title: "The Way Back"
-			description: ["If you fall, check Death History for the dimension and coordinates. Get safe supplies and return to your corpse to recover your inventory.", "", "For paid recovery, crouch and use an empty hand twice at a Healing Bench once the community establishes a recognized town's center with one. The fee depends on distance. The courier can use loose coins and Coin Pouch funds you carry or left on your own corpse. Banked Fieldmarks stay in your account. If you cannot afford the trip, you can still fetch your belongings yourself."]
+			subtitle: "How to get your belongings back."
+			description: ["Your belongings stay with your body where you fell. There are two ways to get them back.", "", "&6Walk back yourself (free).&r Open Player Death History (its key is listed under Controls) to see the dimension and coordinates. Gather food, a light and a weapon, then return and open your corpse to take everything back.", "", "&6Send a courier (paid).&r In a recognized town, find the Healing Bench at the Pokémon Center. Crouch and use it with an empty main hand, then do it again within ten seconds to agree. Stay nearby until the courier returns. The fee depends on how far away your body is. Loose coins and Coin Pouch funds you carry, or that were left on your corpse, can pay it. Banked Fieldmarks stay in your account.", "", "Dying can cost up to one heart of maximum health, down to six hearts. Eating restores it over time. Repeat foods count, and treats help more."]
 			x: 4.0d
 			y: 4.0d
-			tasks: [{ id: "282CE41E0E3112B9", type: "checkmark" }]
+			invisible: true
+			invisible_until_tasks: 1
+			tasks: [{ id: "282CE41E0E3112B9", type: "stat", stat: "minecraft:deaths", value: 1 }]
 		}
 		{
 			id: "282CE41E0E3112AA"

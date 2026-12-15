@@ -22,6 +22,22 @@
 			]
 		}
 		{
+			id: "53CA6E183F85D03A"
+			title: "Warm Stew"
+			description: ["Mushroom stew gives you three minutes of Nourishment. It keeps hunger from draining while you travel, though healing can still use saturation.", "", "&7Tick the box to collect a few provisions for the road.&r"]
+			x: 0.0d
+			y: 2.0d
+			dependencies: ["6B3324A34993122F"]
+			tasks: [
+				{ id: "39280DA60214BE73", type: "checkmark" }
+			]
+			rewards: [
+				{ id: "49D8913581E5343F", type: "item", item: { id: "minecraft:mushroom_stew", count: 1 } }
+				{ id: "5D152705681F0B43", type: "item", item: { id: "minecraft:bread", count: 2 } }
+				{ id: "7C2DCA18C2D5B743", type: "item", item: { id: "minecraft:cooked_cod", count: 1 } }
+			]
+		}
+		{
 			id: "479DBDBC3DE2460E"
 			title: "A Companion"
 			description: ["Craft or find a Poke Ball and keep it close. Someone out there is waiting to meet you. Press Mouse 5 (side button) to send out your Pokémon, or rebind it in Controls."]

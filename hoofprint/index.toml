@@ -126,15 +126,19 @@ hash = "6cd6c8afe5d21f1a9c207ecaf9d6f06aa34b8f41bb89b85249029852c88b1a4f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/country_life.snbt"
-hash = "b9ff5b1beddd67ebe0d348ca8220b34cd8f779a292ed17b9d2c1ba7871138a44"
+hash = "756b607eae7d9b4330ad469d2e04b2fe4f1262f858d6820113bddc93fa7738bd"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/first_steps.snbt"
-hash = "2e6acbbbfb397d0e50bc206ffd512a2b7cf3824a18dc962339c0d5741824d296"
+hash = "f3723ddb7a2dc14aa5f69e18c8a1f7533b9c5fb615a4ae14b79e29f7916d4b3a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/livelihood_milestones.snbt"
 hash = "0afb6c059968e9526a6f8ea08980c1b87dedd1e723e1edd2f219fb906246b447"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/plush_collection.snbt"
+hash = "69aaf8be01781ba7203e021080b0a929bd5c586402ce64d352bd610c89017cc5"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -157,6 +161,10 @@ file = "config/jade/jade.json"
 hash = "08b76a740a948a78f56cbd9daf8af9cf0f421c51e8a1c0e3a971cd0e04bcbeae"
 
 [[files]]
+file = "config/lootintegrations.json"
+hash = "ac89761c66f3f0635cd1a1b700d8ce527f9ee66349cea2c2eaf72fc35dbce659"
+
+[[files]]
 file = "config/mca.json"
 hash = "0d8dda57a589862c307265eea36db5dfc0e037bdd09d86f3d5292d3daeac4346"
 
@@ -167,6 +175,10 @@ hash = "99a0fd527ee5376cd114ddaad3d8c26b2633eecf018d36037654a1a6d2a11d92"
 [[files]]
 file = "config/modernfix-mixins.properties"
 hash = "2a032f88737c78f6e594b93d306b5dca2ae513bf9bf576771f1e2951594ea3d6"
+
+[[files]]
+file = "config/moreornplants-common.toml"
+hash = "bb092298568bf797c2d964adc34ffd7eee4e13e54ed0c59cad8b69ad5f692700"
 
 [[files]]
 file = "config/naturescompass-common.toml"
@@ -185,6 +197,10 @@ file = "config/pokework-common.toml"
 hash = "660215c6fdd92713acc7dd42fa468a714c9b1c6c6d659ee769e975375a117c4a"
 
 [[files]]
+file = "config/quark-common.toml"
+hash = "a4effeb9a5a0a9db273d7d960f722521e9a174fab1c643c7598d683acdcc56dd"
+
+[[files]]
 file = "config/rctmod-server.toml"
 hash = "7ae05295de12218906c9d32dcc31b958488288cf21c20afde9b58d419528300e"
 
@@ -198,7 +214,7 @@ hash = "901a80140c5f1eb90219d2d6ecd45d8c9564487ad71e9e690b85ff14458a7913"
 
 [[files]]
 file = "config/solcarrot-server.toml"
-hash = "48e7cfd6a26fae90ea009ea78747ac39c7f187e80eafacb5d40e2e8634024512"
+hash = "0642bb261e98b357addd24a2efad66b3ae6a991e30adb7a0106497daa571e18e"
 
 [[files]]
 file = "config/solonion.json"
@@ -226,7 +242,11 @@ hash = "2b4085b49644336fe43e5738b6fbb6c5e7f62d7a2a09ce16720c839931fc308a"
 
 [[files]]
 file = "config/terrablender.toml"
-hash = "386b0318404124fc17b67fc7e5b19407aa8fbe6d20f414d1d2a417b2f7893ac2"
+hash = "c47a5d816443265ecf2257364b0a8509c91489a23f06368bce4c76a0022043fa"
+
+[[files]]
+file = "config/thaumaturge-common.toml"
+hash = "cea8f532e54b082b704d87e00345aa129eb42c0aed8db5e06e1489d56430ee5c"
 
 [[files]]
 file = "config/towns_and_towers/structure_enable_or_disable_new.json5"
@@ -234,7 +254,7 @@ hash = "ac0cfa99319d6d74d5f6ae59bbd2c7f83046fdc1b21a9efed0e0cdb218cc7344"
 
 [[files]]
 file = "config/towns_and_towers/structure_rarity_new.json5"
-hash = "dd4d92aaff2831e2e47585b2743819d66abb8d977b967027ef85c1e7fa4e1310"
+hash = "593878098f9b8c4a1a4f8617c93578042c651a9fd939e712a794e98d415180a1"
 
 [[files]]
 file = "config/townstead/switchboard.json"
@@ -1025,15 +1045,15 @@ metafile = true
 
 [[files]]
 file = "mods/pastoralbiomes-1.0.0.jar"
-hash = "def7e94b82d4a11aeb76084a6d491f3c5f92a2323aef736617988f27af7efe50"
+hash = "d9fc2df4f529986331f4c70b53f027c02c7b4022a7d49d92a3c133c0bfcd6426"
 
 [[files]]
 file = "mods/pastoralcompat-1.0.0.jar"
-hash = "b77d11c5c11254caa6d70229854ab9be9d89d9815438d176871d8f14d27a6096"
+hash = "e965801f6ffa9457d6cd0e7eaa930aaca2f40c347f53aaa5c88bc5d820f53e2e"
 
 [[files]]
 file = "mods/pastoralpatches-1.0.0.jar"
-hash = "d41138fb5c8f9d12be1b84b81fc391692c000cf4ec8e92a1f46f24d104d0c83a"
+hash = "fe2bcf70da41d0f5115822aa42145761aebff25175366f6d8d2c6494139f13c1"
 
 [[files]]
 file = "mods/pehkuiproportions-1.0.2-hf.jar.pw.toml"

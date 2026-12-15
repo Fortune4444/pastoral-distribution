@@ -36,8 +36,8 @@ GitHub Repository: [NEED TO MAKE ONE]
 	"towns": {
 		"salt": 213742069,
 		// DEFAULT 24
-		"separation": 32,
+		"separation": 29,
 		// DEFAULT 48
-		"spacing": 64
+		"spacing": 58
 	}
 }

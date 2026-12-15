@@ -1,0 +1,24 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "plush_collection"
+	group: ""
+	icon: { id: "pastoralcompat:plush_pattern", count: 1 }
+	id: "236C9D443B71EB10"
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			id: "3A1FD82AC74C601E"
+			title: "Patterns on the Road"
+			description: ["Look for reusable plush sewing patterns in libraries and on expeditions. Keep each new design for your Sewing Machine.", "", "Place two identical Seamstress patterns and shears in the crafting grid. You keep one pattern and the shears, and get two string and a sheet of paper.", "", "The Seamstress tab in Advancements tracks distinct patterns across the common, uncommon and rare collections. Finish a tier to choose a rare plush."]
+			x: 0.0d
+			y: 0.0d
+			dependencies: ["6B3324A34993122F"]
+			tasks: [
+				{ id: "74529DB882BAC351", type: "checkmark" }
+			]
+		}
+	]
+	title: "The Plush Collection"
+}
