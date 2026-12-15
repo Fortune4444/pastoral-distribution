@@ -12,7 +12,7 @@
       "remote_files": 171,
       "hosted_files": 102,
       "pack_path": "pack.toml",
-      "prism_zip_sha256": "ac3720e669263197a702ab656027383f580ae38209d8b50951bb8923adbef8cb"
+      "prism_zip_sha256": "e1505f481fcfc4d0ada2b2fd785d219a28203a0c09755fb612aa2d341ff9ca16"
     },
     "hoofprint": {
       "title": "Cobblemon Pastoral (Hoofprint)",
@@ -24,7 +24,7 @@
       "remote_files": 171,
       "hosted_files": 102,
       "pack_path": "hoofprint/pack.toml",
-      "prism_zip_sha256": "7ed1c6b651d07cc8d50e3c4c603dce75ac3881c6ec7c935426a04e0d8d1eee94"
+      "prism_zip_sha256": "dc996e044a8ff1e294ece9f2f3b45e4225f7e4b312574599be9c4373a56b535f"
     }
   }
 }
