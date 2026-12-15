@@ -1,0 +1,20 @@
+[Spawning]
+min_spawn_delay_seconds = 300
+max_spawn_delay_seconds = 600
+# Counted in game ticks (24000 a day). The pack day is 60 minutes (pastoralcompat-time.toml dayTimePerTick = 0.333333,
+# so 72000 ticks), so 12 keeps four world days. If dayTimePerTick changes, use 4 / dayTimePerTick.
+caravan_lifespan_days = 12
+allowed_dimensions = ["minecraft:overworld"]
+
+[Trading]
+min_trades = 4
+max_trades = 6
+
+[Composition]
+enable_chested_animal_loot = false
+
+[Mini_Raid]
+enable_mini_raids = false
+
+[WorldGen]
+enable_caravan_stops = false

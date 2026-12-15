@@ -1,0 +1,28 @@
+{
+  "enabledStructures": [
+    "epic:village_plains",
+    "epic:village_taiga",
+    "epic:village_snowy",
+    "epic:village_desert",
+    "epic:village_savanna",
+    "minecraft:village_plains",
+    "minecraft:village_taiga",
+    "minecraft:village_snowy",
+    "minecraft:village_desert",
+    "minecraft:village_savanna",
+    "towns_and_towers:village_swamp",
+    "towns_and_towers:village_beach",
+    "nova_structures:village_birch",
+    "nova_structures:village_jungle",
+    "nova_structures:village_swamp",
+    "more_orn_plants:village_apricot",
+    "more_orn_plants:village_peach",
+    "pastoralpatches:village_plains_hamlet",
+    "pastoralpatches:village_taiga_hamlet",
+    "pastoralpatches:village_snowy_hamlet",
+    "pastoralpatches:village_desert_hamlet",
+    "pastoralpatches:village_savanna_hamlet"
+  ],
+  "enabledTags": [],
+  "useTagMode": false
+}

@@ -1,0 +1,5 @@
+{
+    // Keep the vanilla renderer so the Hollow Faerie model and texture apply.
+    "rconfig:version": 0,
+    "replaceDefaultEnderman": false
+}

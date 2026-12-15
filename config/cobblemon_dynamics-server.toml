@@ -1,0 +1,173 @@
+#The box around each pasture block in which its workers look for targets.
+[workArea]
+	#Horizontal work radius in blocks. Never above maxHorizontalRadius or Cobblemon's pastureMaxWanderDistance.
+	# Default: 8
+	# Range: 2 ~ 32
+	horizontalRadius = 8
+	#Maximum horizontal work radius in blocks for any pasture or Pasture Shelf step.
+	# Default: 16
+	# Range: 4 ~ 32
+	maxHorizontalRadius = 16
+	#Vertical work radius in blocks. Never above Cobblemon's pastureMaxWanderDistance.
+	# Default: 6
+	# Range: 2 ~ 32
+	verticalRadius = 6
+
+#Scan, travel and Standby timing of the work engine.
+[engine]
+	#Ticks between the starts of two scan passes of one pasture.
+	# Default: 40
+	# Range: 20 ~ 1200
+	scanIntervalTicks = 40
+	#Most block positions that the scan of one pasture checks in one tick.
+	# Default: 512
+	# Range: 64 ~ 4096
+	maxBlockChecksPerTick = 512
+	#Ticks that a worker has to reach its target before the engine releases or holds the claim.
+	# Default: 600
+	# Range: 100 ~ 6000
+	travelTimeoutTicks = 600
+	#Ticks that the engine skips a target after a missed arrival, and that a leashed worker waits before it travels again.
+	# Default: 6000
+	# Range: 0 ~ 72000
+	retryWaitTicks = 6000
+	#Ticks that an auto-assigned worker stays in Standby before it can move to a target with demand.
+	# Default: 200
+	# Range: 20 ~ 6000
+	standbyMoveTicks = 200
+	#Blocks around a worker in which players receive its work effects.
+	# Default: 64
+	# Range: 16 ~ 128
+	effectBroadcastRadius = 64
+
+[workMode]
+	#Ticks after a player's accepted Work Mode request during which that player's next request is ignored.
+	# Default: 10
+	# Range: 0 ~ 200
+	toggleCooldownTicks = 10
+
+[leash]
+	#Ticks that a Work Leash keeps a pending selection before it clears it.
+	# Default: 600
+	# Range: 100 ~ 6000
+	pendingSelectionTicks = 600
+
+#The logistics roles, the Magnet and Telekinesis, share their containers.
+[logistics]
+	#Most workers of logistics roles on one container at once: as a Magnet's container, a Telekinesis source or destination. A destination counts only when the Work Leash binds it. A lower value clears no binding.
+	# Default: 5
+	# Range: 1 ~ 16
+	maxWorkersPerContainer = 5
+
+#Quick Work: a party Pokémon that its owner sends out at a block works that block.
+[quickWork]
+	#Start Quick Work orders. With false, a send-out never starts one.
+	enabled = true
+	#Blocks that the view of a player who sends out a Pokémon reaches to find its target. Never more than leashRange.
+	# Default: 16
+	# Range: 2 ~ 24
+	targetRange = 16
+	#Blocks from the owner's eyes to the target at which a Quick Work order ends.
+	# Default: 16
+	# Range: 2 ~ 24
+	leashRange = 16
+
+[stamina]
+	#Ticks of work capacity per level of the Pokémon.
+	# Default: 3600
+	# Range: 20 ~ 72000
+	ticksPerLevel = 3600
+	#Minutes of healer recovery at level 1.
+	# Default: 1200
+	# Range: 1 ~ 10000
+	healerRecoveryMinutesAtLevel1 = 1200
+	#Minutes of healer recovery at level 100.
+	# Default: 120
+	# Range: 1 ~ 10000
+	healerRecoveryMinutesAtLevel100 = 120
+	#Ticks between two writes of a worker's Work Stamina to its saved data.
+	# Default: 600
+	# Range: 20 ~ 12000
+	flushIntervalTicks = 600
+
+[beds]
+	#Recovery speed factor of each of the four bed tiers, lowest tier first.
+	speedFactors = [2, 3, 4, 8]
+
+[heal]
+	#Share of Work Stamina that one heal costs the healer.
+	# Default: 0.25
+	# Range: 0.01 ~ 1.0
+	cost = 0.25
+	#Share of Work Stamina under which an ally needs a heal.
+	# Default: 0.25
+	# Range: 0.0 ~ 1.0
+	lowStaminaThreshold = 0.25
+
+[roles]
+	#Role ids to disable, for example "cobblemon_dynamics:stoker".
+	disabled = ["cobblemon_dynamics:lumberjack", "cobblemon_dynamics:harvester", "cobblemon_dynamics:cultivator", "cobblemon_dynamics:freezer", "cobblemon_dynamics:sentry", "cobblemon_dynamics:stoker"]
+
+#Compatibility with optional neighbor mods.
+[compat]
+	#When Cobbleworkers is present, mark Work Mode workers as resting for it.
+	cobbleworkers = true
+	#When Cobblebase is present, stop its pasture tick for pastures in Work Mode.
+	cobblebase = true
+
+#The Experience Collector block.
+[experienceCollector]
+	#Most XP that one Experience Collector holds. A collector that holds more after a lower value keeps its XP and takes no more.
+	# Default: 100000
+	# Range: 1000 ~ 1000000
+	capacity = 100000
+
+#The Archaeological Site block.
+[archaeologySite]
+	#Game ticks from a dig until the site is ready again. 288000 is 4 hours. A change applies to the next dig of each site.
+	# Default: 288000
+	# Range: 1200 ~ 2592000
+	regenTicks = 288000
+
+#Variant, Move Mastery, Mate, Work XP, Friendship and Slacking progression.
+[progression]
+	#Work multiplier of a shiny worker.
+	# Default: 1.15
+	# Range: 1.0 ~ 5.0
+	shinyMultiplier = 1.15
+	#Work multiplier of an Alpha worker.
+	# Default: 1.25
+	# Range: 1.0 ~ 5.0
+	alphaMultiplier = 1.25
+	#Work multiplier of a Majestic worker.
+	# Default: 1.35
+	# Range: 1.0 ~ 5.0
+	majesticMultiplier = 1.35
+	#Work multiplier of a worker that knows a qualifying mastery move for its role.
+	# Default: 1.2
+	# Range: 1.0 ~ 5.0
+	moveMasteryMultiplier = 1.2
+	#Work multiplier of a pastured worker whose pasture holds a male and female pair of its species or counterpart.
+	# Default: 1.15
+	# Range: 1.0 ~ 5.0
+	mateMultiplier = 1.15
+	#Work multiplier of a worker with full Friendship (255). Lower Friendship gives a share of it, and 0 gives 1.0.
+	# Default: 1.25
+	# Range: 1.0 ~ 5.0
+	friendshipMultiplier = 1.25
+	#Grant EV-free Cobblemon XP for sustained Working time.
+	workXpEnabled = true
+	#Grant Cobblemon Friendship for sustained Working time.
+	friendshipEnabled = true
+	#Base probability per slack check of a pasture worker taking a Slacking break. 0.0 disables slacking.
+	# Default: 0.12
+	# Range: 0.0 ~ 1.0
+	baseSlackChance = 0.12
+	#Working ticks between two slack checks of one pasture worker.
+	# Default: 1200
+	# Range: 100 ~ 72000
+	slackCheckTicks = 1200
+	#Ticks that a Slacking break lasts before the worker walks back to its target.
+	# Default: 300
+	# Range: 20 ~ 6000
+	slackDurationTicks = 300

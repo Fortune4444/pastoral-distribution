@@ -1,0 +1,8 @@
+name = "pehkuiproportions-1.0.2-hf"
+filename = "pehkuiproportions-1.0.2-hf.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/ZnUSv9o4/versions/w9LZW4fa/pehkuiproportions-1.0.2-hf.jar"
+hash-format = "sha512"
+hash = "1a512eec292da1046ae97aa22d016ce3a30b3d510b0493fb460595200376b5d4661b7b387a79a271a839ad75f3d6940ac3c9f6ad920a8eab439ee9c0501d1808"

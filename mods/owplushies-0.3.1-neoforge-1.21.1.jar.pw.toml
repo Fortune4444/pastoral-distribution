@@ -1,0 +1,8 @@
+name = "owplushies-0.3.1-neoforge-1.21.1"
+filename = "owplushies-0.3.1-neoforge-1.21.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/iA53FlJE/versions/fyqUHsGY/owplushies-0.3.1-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "37df1b695f7d1fc69f5d3eac7bd5f45c4edc8384b21de6ca579bef7a60c479f72182efeab3fe85c6e49a4db8a7dfce47b0fb6122fe009bbe389a6138d5335aa9"

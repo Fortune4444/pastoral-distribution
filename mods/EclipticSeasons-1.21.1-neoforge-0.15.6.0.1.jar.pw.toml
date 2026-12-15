@@ -1,0 +1,8 @@
+name = "EclipticSeasons-1.21.1-neoforge-0.15.6.0.1"
+filename = "EclipticSeasons-1.21.1-neoforge-0.15.6.0.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/ofdM7yJE/versions/JRqz1ooR/EclipticSeasons-1.21.1-neoforge-0.15.6.0.1.jar"
+hash-format = "sha512"
+hash = "799df01b9da6519b9badecc656ea50328841ef1a31ff41178a7d36c0b6c3ab6467f660fb763e1f75689ac9b11f34d7a12576246e9534b5a2855f297346488c39"

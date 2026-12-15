@@ -1,0 +1,60 @@
+{
+  "debug": false,
+  "enabled": true,
+  "messagesInHotbar": true,
+  "global": {
+    "enabled": true,
+    "negation": false,
+    "message": "conditional_riding.failed_ruleset.global",
+    "rules": [
+      {
+        "variant": "match_any",
+        "requirements": [
+          {
+            "variant": "match_all",
+            "requirements": [
+              {
+                "variant": "negate",
+                "inner": {
+                  "variant": "riding_style",
+                  "ridingStyle": "AIR"
+                }
+              },
+              {
+                "variant": "player_held_item",
+                "itemCondition": {
+                  "items": "minecraft:saddle"
+                }
+              }
+            ]
+          },
+          {
+            "variant": "match_all",
+            "requirements": [
+              {
+                "variant": "riding_style",
+                "ridingStyle": "AIR"
+              },
+              {
+                "variant": "player_held_item",
+                "itemCondition": {
+                  "items": "minecraft:saddle"
+                }
+              },
+              {
+                "variant": "level",
+                "minLevel": 35,
+                "maxLevel": 100
+              },
+              {
+                "variant": "friendship",
+                "amount": 160
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "custom": {}
+}

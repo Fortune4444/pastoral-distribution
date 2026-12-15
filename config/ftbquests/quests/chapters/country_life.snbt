@@ -1,0 +1,141 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "country_life"
+	group: ""
+	icon: { id: "minecraft:compass", count: 1 }
+	id: "282CE41E0E3112A0"
+	order_index: 1
+	quest_links: [ ]
+	title: "A Country Journal"
+	quests: [
+		{
+			id: "282CE41E0E3112A1"
+			title: "A Field of Your Own"
+			description: ["Set aside a patch for vegetables or an orchard. Make a Growth Detector and use it on a crop to read its local growing conditions. Keep a little seed back for next season.", "", "Pack a varied lunch for a journey. Trying new filling foods can earn lasting hearts, and recent meal variety gives smaller travel benefits. Repeating a staple is fine."]
+			x: 0.0d
+			y: 0.0d
+			tasks: [{ id: "282CE41E0E3112B1", type: "checkmark" }]
+		}
+		{
+			id: "282CE41E0E3112A2"
+			title: "Market Day"
+			description: ["Look for a village bounty board, speak with residents about their requests, or look for player commissions on market vendors in buy mode. Fieldmarks pay for travel and supplies.", "", "Try filling a request with produce, fish, minerals or a crafted good. Passing caravans sell a small rotating selection of basics for Fieldmarks."]
+			x: 2.0d
+			y: 0.0d
+			tasks: [{ id: "282CE41E0E3112B2", type: "checkmark" }]
+		}
+		{
+			id: "282CE41E0E3112A3"
+			title: "A Partner at Work"
+			description: ["Build a place for a Pokémon to work. Look up Pokéwork jobs for its type and set up the tools and materials it will need.", "", "A field, workshop or ranch can all grow around a good partner."]
+			x: 4.0d
+			y: 0.0d
+			tasks: [{ id: "282CE41E0E3112B3", type: "checkmark" }]
+		}
+		{
+			id: "282CE41E0E3112A4"
+			title: "Water to Work"
+			description: ["Try running a mill from a water wheel. Use Create's Ponder scenes to learn how to direct rotation and feed materials into a machine.", "", "Leave room for a storehouse and a route to carry your finished goods.", "", "At a wetland bank, leave a clear patch of still water for bred frogs to lay frogspawn. Watch for tadpoles as it hatches.", "", "Beside a usable beach dock, keep some bare sand near the turtles' home. After breeding, they return home to lay eggs; watch for hatchlings and keep a clear landing."]
+			x: 0.0d
+			y: 2.0d
+			tasks: [{ id: "282CE41E0E3112B4", type: "checkmark" }]
+		}
+		{
+			id: "282CE41E0E3112A5"
+			title: "A Garden of Wonders"
+			description: ["The guidebooks for Botania, Hexerei, Nature's Aura and Thaumaturge introduce distinct magical practices.", "", "Pick one with a purpose in mind, such as supplying your workshop or tending a productive garden.", "", "The Book of Natural Aura describes an Everbough that grows back after harvest. Once you have Gold Leaf, look under Natural Practices for Everbough Grove."]
+			x: 2.0d
+			y: 2.0d
+			tasks: [{ id: "282CE41E0E3112B5", type: "checkmark" }]
+		}
+		{
+			id: "282CE41E0E3112A6"
+			title: "Stitches and Keepsakes"
+			description: ["Find a Plush Pattern in a chest, from a trader, or through a bond with your Pokémon. Bring the pattern, thread, fabric and stuffing to a sewing machine.", "", "Keep the reusable pattern for future orders."]
+			x: 4.0d
+			y: 2.0d
+			tasks: [{ id: "282CE41E0E3112B6", type: "checkmark" }]
+		}
+		{
+			id: "282CE41E0E3112A7"
+			title: "Beyond the Next Hill"
+			description: ["Open Antique Atlas with N and make a note of crossings, shelters, towns and unusual Pokémon habitats. On a server, use /surveyor share PLAYER to invite someone into your map group. Share your discoveries once they accept.", "", "For a longer expedition, bring food, recovery supplies and a companion trained for the route. Mark where you find Pokémon during the day and after dark. Some habitats host different Pokémon at night.", "", "A compass can point toward selected biomes or landmarks. An Explorer's Compass uses experience levels. Discover ruined gateways and legendary sites through exploration.", "", "Set a composter near bats resting in a small, dark cave chamber and use it with an empty hand when particles appear to collect bone meal."]
+			x: 0.0d
+			y: 4.0d
+			tasks: [{ id: "282CE41E0E3112B7", type: "checkmark" }]
+		}
+		{
+			id: "282CE41E0E3112A8"
+			title: "A Gate in the Wild"
+			description: ["Find a ruined portal in the Overworld. Restore the frame with ordinary obsidian and light it at the ruin to enter the Nether.", "", "Mark the gateway in your atlas so other travelers can find it. Strongholds and ancient cities sometimes hold relics from the End. Look for Pokémon adapted to deep-dark ruins."]
+			x: 2.0d
+			y: 4.0d
+			tasks: [{ id: "282CE41E0E3112B8", type: "checkmark" }]
+		}
+		{
+			id: "282CE41E0E3112A9"
+			title: "The Way Back"
+			description: ["If you fall, check Death History for the dimension and coordinates. Get safe supplies and return to your corpse to recover your inventory.", "", "For paid recovery, crouch and use an empty hand twice at a Healing Bench once the community establishes a recognized town's center with one. The fee depends on distance. The courier can use loose coins and Coin Pouch funds you carry or left on your own corpse. Banked Fieldmarks stay in your account. If you cannot afford the trip, you can still fetch your belongings yourself."]
+			x: 4.0d
+			y: 4.0d
+			tasks: [{ id: "282CE41E0E3112B9", type: "checkmark" }]
+		}
+		{
+			id: "282CE41E0E3112AA"
+			title: "A room for a traveler"
+			description: ["In a recognized town, register an inn with four beds, a jukebox and a smoker. Keep a bed available and build somewhere a newcomer can work.", "", "When an adventurer visits the inn, speak to them and look for the option to invite them to stay. A traveling merchant's route is separate from the inn."]
+			x: 6.0d
+			y: 0.0d
+			dependencies: ["282CE41E0E3112A2"]
+			tasks: [{ id: "282CE41E0E3112BA", type: "item", item: { id: "minecraft:jukebox", count: 1 }, count: 1L }]
+		}
+		{
+			id: "282CE41E0E3112AB"
+			title: "A crop under glass"
+			description: ["Enclose a small test bed with walls and a roof, and give the crop enough light. Use the Growth Detector on it to check whether Ecliptic Seasons recognizes the greenhouse.", "", "For out-of-season growing, place a Greenhouse Core Container and infuse it with the Seasonal Greenhouse Essence for your crop. The Ecliptic Seasons advancement tab leads to the essences. Check the crop again after placing the core."]
+			x: -2.0d
+			y: 0.0d
+			dependencies: ["282CE41E0E3112A1"]
+			tasks: [{ id: "282CE41E0E3112BB", type: "item", item: { id: "eclipticseasons:growth_detector", count: 1 }, count: 1L }]
+		},
+		{
+			id: "282CE41E0E3112AC"
+			title: "An Ethereal Bloom"
+			description: ["Keep an Ethereal Bloom nearby. Find it under Alchemy in the Thaumonomicon, or ask another player. Completing this milestone enables shared named warnings, but starts no outbreak.", "", "Taint outbreaks favour soil with local magical flux. Cleaning up flux can prevent an outbreak, though wild magic can also feed taint. Plant or pot a Bloom within eight blocks of the pale knot before two days pass. A Bloom also contains ordinary taint."]
+			x: 3.0d
+			y: 3.0d
+			optional: true
+			dependencies: ["282CE41E0E3112A5"]
+			tasks: [{ id: "282CE41E0E3112BC", type: "item", item: { id: "thaumaturge:ethereal_bloom", count: 1 }, count: 1L, consume_items: false }]
+		}
+		{
+			id: "5A11C0DE00000002"
+			x: 8.0d
+			y: 4.0d
+			optional: true
+			dependencies: ["282CE41E0E3112A5"]
+			tasks: [{ id: "5A11C0DE00000202", type: "item", item: { id: "bloodmagic:activationcrystalweak", count: 1 }, count: 1L, consume_items: false }]
+			rewards: [{ id: "5A11C0DE00000102", type: "item", item: { id: "bloodmagic:lightritualstone", count: 1 } }]
+		}
+		{
+			id: "5A11C0DE00000010"
+			title: "Hired hands"
+			description: ["Sneak-use your Guild Ledger to write a commission; your adventurers fetch what the land gives."]
+			x: 6.0d
+			y: 2.0d
+			dependencies: ["282CE41E0E3112AA"]
+			tasks: [{ id: "5A11C0DE00000210", type: "advancement", advancement: "pastoralcompat:tavern/first_commission", criterion: "" }]
+		}
+		{
+			id: "5A11C0DE00000011"
+			title: "A Charter for Ventures"
+			description: ["The guild trusts you with its boldest parties now. Ventures can be written in the ledger."]
+			x: 8.0d
+			y: 2.0d
+			dependencies: ["5A11C0DE00000010"]
+			tasks: [{ id: "5A11C0DE00000211", type: "advancement", advancement: "pastoralcompat:commission/expedition_veteran", criterion: "" }]
+			rewards: [{ id: "5A11C0DE00000111", type: "command", command: "advancement grant @p only pastoralcompat:commission/venture_charter", elevate_perms: true }]
+		}
+	]
+}

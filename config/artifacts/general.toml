@@ -1,0 +1,7 @@
+artifactRarity = 2.0
+
+[slots]
+enableAccessoriesCompat = true
+enableCuriosCompat = false
+enableTrinketsCompat = false
+removeSlotRestrictions = false

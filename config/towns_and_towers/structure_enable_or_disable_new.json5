@@ -1,0 +1,90 @@
+/*
+This config makes it possible to switch off any structure from Towns and Towers.
+Pastoral launch roster: only the wetland villages (swamp, beach) are enabled. Epic Villages supplies rural villages and Grand Capitals the rare market towns.
+To disable a structure, simply set the value of that structure to "false".
+To change the rarity of a structure category, use the other config.
+
+LINKS
+=====
+Curseforge link: https://www.curseforge.com/minecraft/mc-mods/towns-and-towers
+Modrinth link: https://modrinth.com/mod/towns-and-towers
+PMC link: https://www.planetminecraft.com/data-pack/towns-amp-towers-structure-overhaul/
+GitHub Repository: [NEED TO MAKE ONE]
+*/
+{
+	// Here you can find all structures that aren't villages or outposts.
+	"other": {
+		"mimic_desert": false,
+		"wreckage_ocean": false
+	},
+	// Here you can find all pillager outposts.
+	"towers": {
+		// Here you can find all pillager outposts which are exclusive to other worldgen mods (ex.: WWOO, Terralith, BoP, BYG, etc.).
+		"exclusives": {
+			"pillager_outpost_classic": false,
+			"pillager_outpost_iberian": false,
+			"pillager_outpost_mediterranean": false,
+			"pillager_outpost_nilotic": false,
+			"pillager_outpost_oriental": false,
+			"pillager_outpost_rustic": false,
+			"pillager_outpost_swedish": false,
+			"pillager_outpost_tudor": false
+		},
+		"pillager_outpost_badlands": false,
+		"pillager_outpost_beach": false,
+		"pillager_outpost_birch_forest": false,
+		"pillager_outpost_desert": false,
+		"pillager_outpost_flower_forest": false,
+		"pillager_outpost_forest": false,
+		"pillager_outpost_grove": false,
+		"pillager_outpost_jungle": false,
+		"pillager_outpost_meadow": false,
+		"pillager_outpost_mushroom_fields": false,
+		"pillager_outpost_ocean": false,
+		"pillager_outpost_old_growth_taiga": false,
+		"pillager_outpost_savanna": false,
+		"pillager_outpost_savanna_plateau": false,
+		"pillager_outpost_snowy_beach": false,
+		"pillager_outpost_snowy_plains": false,
+		"pillager_outpost_snowy_slopes": false,
+		"pillager_outpost_snowy_taiga": false,
+		"pillager_outpost_sparse_jungle": false,
+		"pillager_outpost_sunflower_plains": false,
+		"pillager_outpost_swamp": false,
+		"pillager_outpost_taiga": false,
+		"pillager_outpost_wooded_badlands": false
+	},
+	// Here you can find all villages.
+	"towns": {
+		// Here you can find all villages which are exclusive to other worldgen mods (ex.: WWOO, Terralith, BoP, BYG, etc.).
+		"exclusives": {
+			"village_classic": false,
+			"village_iberian": false,
+			"village_mediterranean": false,
+			"village_nilotic": false,
+			"village_piglin": false,
+			"village_rustic": false,
+			"village_swedish": false,
+			"village_tudor": false,
+			"village_wandering_trader_camp": false
+		},
+		"village_badlands": false,
+		"village_beach": true,
+		"village_birch_forest": false,
+		"village_flower_forest": false,
+		"village_forest": false,
+		"village_grove": false,
+		"village_jungle": false,
+		"village_meadow": false,
+		"village_mushroom_fields": false,
+		"village_ocean": false,
+		"village_old_growth_taiga": false,
+		"village_savanna_plateau": false,
+		"village_snowy_slopes": false,
+		"village_snowy_taiga": false,
+		"village_sparse_jungle": false,
+		"village_sunflower_plains": false,
+		"village_swamp": true,
+		"village_wooded_badlands": false
+	}
+}

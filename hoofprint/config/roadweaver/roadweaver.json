@@ -1,0 +1,40 @@
+{
+  "structurePrediction": {
+    "villageRoadOffset": 8,
+    "otherStructureRoadOffset": 6,
+    "structureWhitelist": [
+      "#pastoralcompat:towns",
+      "#pastoralcompat:raised_villages",
+      "legendarymonuments:traditional_village/pagoda",
+      "legendarymonuments:traditional_village/dojo",
+      "nova_structures:tavern_acacia",
+      "nova_structures:tavern_birch",
+      "nova_structures:tavern_cherry",
+      "nova_structures:tavern_dark_oak",
+      "nova_structures:tavern_desert",
+      "nova_structures:tavern_jungle",
+      "nova_structures:tavern_mangrove",
+      "nova_structures:tavern_oak",
+      "nova_structures:tavern_snowy",
+      "nova_structures:tavern_spruce",
+      "nova_structures:tavern_swamp",
+      "#pastoralcompat:road_ruins"
+    ]
+  },
+  "bridge": {
+    "maxLengthBlocks": 400,
+    "minLength": 2
+  },
+  "roadAppearance": {
+    "spawnCabinEnabled": false
+  },
+  "performance": {
+    "openclCoarseSamplingEnabled": false,
+    "openclAccurateSamplingEnabled": false
+  },
+  "roadsideVillage": {
+    "maxVillagesPerRoad": 2,
+    "minRoadSegments": 64,
+    "spawnChance": 0.18
+  }
+}

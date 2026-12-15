@@ -1,0 +1,8 @@
+name = "obscuras_simple_storage-neoforge-mc1.21.1-v5.1.1"
+filename = "obscuras_simple_storage-neoforge-mc1.21.1-v5.1.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/X5LNHcsn/versions/RT2qiIvz/obscuras_simple_storage-neoforge-mc1.21.1-v5.1.1.jar"
+hash-format = "sha512"
+hash = "45a6f836ec80b9418eb996848ba47fb213b5ba3f4d2f73730c067437d0ab849e9dc805ef7441376f7294750a9bb8a4d9d1838913b34efca6053667319c862459"

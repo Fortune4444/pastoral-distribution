@@ -1,0 +1,183 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "livelihood_milestones"
+	group: ""
+	icon: { id: "minecraft:written_book", count: 1 }
+	id: "34010D9800000000"
+	order_index: 2
+	quest_links: [ ]
+	title: "Livelihood Milestones"
+	quests: [
+		{
+			id: "34010D9800000001"
+			title: "An orchard to harvest"
+			description: ["Plant an orchard where you can keep track of its seasons. Save some fruit to eat, preserve or ferment. A wild Bounsweet’s sparkle can point you to ripe jungle grapes. Eating those grapes can give you seeds for new vines."]
+			x: 0.0d
+			y: 0.0d
+			tasks: [{ id: "34010D9800000101", type: "item", item: { id: "minecraft:apple", count: 1 }, count: 1L }]
+		},
+		{
+			id: "34010D9800000002"
+			title: "Fruit for the tavern"
+			description: ["Process orchard fruit into wine using Vinery. Check the village board for vintner work, or put a batch in a player vendor."]
+			x: 2.0d
+			y: 0.0d
+			dependencies: ["34010D9800000001"]
+			tasks: [{ id: "34010D9800000102", type: "item", item: { id: "vinery:apple_wine", count: 1 }, count: 1L }]
+		},
+		{
+			id: "34010D9800000003"
+			title: "Fishing grounds"
+			description: ["Fish a river or the coast. Bring part of your catch back to cook, or look for fisher commissions in town."]
+			x: 0.0d
+			y: 2.0d
+			tasks: [{ id: "34010D9800000103", type: "item", item: { id: "minecraft:cod", count: 1 }, count: 1L }]
+		},
+		{
+			id: "34010D9800000004"
+			title: "A pot for the road"
+			description: ["Make fish stew in a Farmer's Delight cooking pot. Use your catch and crops to feed an expedition or stock a tavern."]
+			x: 2.0d
+			y: 2.0d
+			dependencies: ["34010D9800000003"]
+			tasks: [{ id: "34010D9800000104", type: "item", item: { id: "farmersdelight:fish_stew", count: 1 }, count: 1L }]
+		},
+		{
+			id: "34010D9800000005"
+			title: "A place for companions"
+			description: ["Set up a pasture for the partners you want to keep and learn what each one needs. Offer suitable companions to neighbors starting a ranch or an expedition. Enable breeding in the Pasture screen with a compatible pair tethered. Eggs take about 7–10 in-game days while the Pasture is loaded. Progress resets if breeding is off or no eligible pair remains."]
+			x: 0.0d
+			y: 4.0d
+			tasks: [{ id: "34010D9800000105", type: "item", item: { id: "cobblemon:pasture", count: 1 }, count: 1L }]
+		},
+		{
+			id: "34010D9800000006"
+			title: "A healer on the route"
+			description: ["Help establish a Pokémon Center near a settlement. A Healing Bench serves travelers. A nurse's Poké Mart sells basic supplies. For paid corpse recovery, use a Healing Bench in a recognized town."]
+			x: 2.0d
+			y: 4.0d
+			dependencies: ["34010D9800000005"]
+			tasks: [{ id: "34010D9800000106", type: "item", item: { id: "cobblemon:healing_machine", count: 1 }, count: 1L }]
+		},
+		{
+			id: "34010D9800000007"
+			title: "Tools for a trade"
+			description: ["Build a Forgeweave Part Builder. Use its guide and JEI to compare part materials for the job you need to do."]
+			x: 5.0d
+			y: 0.0d
+			tasks: [{ id: "34010D9800000107", type: "item", item: { id: "forgeweave:part_builder", count: 1 }, count: 1L }]
+		},
+		{
+			id: "34010D9800000008"
+			title: "A powered workshop"
+			description: ["Use Create Ponder to connect a press to water power. Plan where the input materials arrive and how the finished plates leave."]
+			x: 7.0d
+			y: 0.0d
+			dependencies: ["34010D9800000007"]
+			tasks: [{ id: "34010D9800000108", type: "item", item: { id: "create:mechanical_press", count: 1 }, count: 1L }]
+		},
+		{
+			id: "34010D9800000009"
+			title: "Freight for the market"
+			description: ["Put a vault near your loading area. Keep storehouse counters local to the site and move bulk goods to market by cart, boat or rail."]
+			x: 9.0d
+			y: 0.0d
+			dependencies: ["34010D9800000008"]
+			tasks: [{ id: "34010D9800000109", type: "item", item: { id: "create:item_vault", count: 1 }, count: 1L }]
+		},
+		{
+			id: "34010D980000000A"
+			title: "The living workshop"
+			description: ["Use a Pure Daisy to make livingwood, then decide what your garden will supply. Keep a practical source of ordinary materials while building up mana production."]
+			x: 5.0d
+			y: 2.0d
+			tasks: [{ id: "34010D980000010A", type: "item", item: { id: "botania:livingwood", count: 1 }, count: 1L }]
+		},
+		{
+			id: "34010D980000000B"
+			title: "A reliable supply"
+			description: ["Bring basic medicine and balls before a trainer challenge. A nurse can supply essentials, while stronger items come from their own crafting and exploration routes. An Explorer’s Compass can lead you to an Electric Gym, where the beginner trainer accepts challengers who haven’t joined a series."]
+			x: 7.0d
+			y: 2.0d
+			tasks: [{ id: "34010D980000010B", type: "item", item: { id: "cobblemon:potion", count: 1 }, count: 1L }]
+		},
+		{
+			id: "34010D980000000C"
+			title: "Relics below ground"
+			description: ["Prepare for an ancient city with a companion and a safe route home. Keep track of dark habitats and look for End relics in the ruins."]
+			x: 9.0d
+			y: 2.0d
+			tasks: [{ id: "34010D980000010C", type: "item", item: { id: "minecraft:echo_shard", count: 1 }, count: 1L }]
+		},
+		{
+			id: "34010D980000000D"
+			title: "An improvement with a purpose"
+			description: ["Use a Forgeweave Modifier Worktable and its recipes to choose an upgrade for a particular job. Set aside materials for a tool you can rely on."]
+			x: 5.0d
+			y: 4.0d
+			dependencies: ["34010D9800000007"]
+			tasks: [{ id: "34010D980000010D", type: "item", item: { id: "forgeweave:modifier_worktable", count: 1 }, count: 1L }]
+		},
+		{
+			id: "34010D980000000E"
+			title: "Remedies from the garden"
+			description: ["Forage or grow Revival Herb. Craft it into Heal Powder by hand, or mill it in a powered Create workshop for an extra yield. Bring remedies to a ranch or sell them to travelers.", "", "If you find a naturally injured wild Pokémon, try Heal Powder. If it accepts your help, one Poké Ball throw outside battle is very likely to catch it. If the throw fails, it flees.", "To let it go instead, crouch and interact with it with an empty hand."]
+			x: 7.0d
+			y: 4.0d
+			tasks: [{ id: "34010D980000010E", type: "item", item: { id: "cobblemon:heal_powder", count: 1 }, count: 1L }]
+
+		},
+		{
+			id: "34010D980000000F"
+			title: "A working pasture"
+			description: ["Put a small tilled seedbed beside your Pasture Block. Give a Grass-type worker seeds and assign Plant. For a larger plot, a Water type helps with irrigation and a Bug type can harvest. Give the workers room to reach their tasks and a place to rest."]
+			x: 0.0d
+			y: 6.0d
+			dependencies: ["34010D9800000005"]
+			tasks: [{ id: "34010D980000010F", type: "item", item: { id: "minecraft:wheat_seeds", count: 1 }, count: 1L }]
+		},
+		{
+			id: "34010D9800000010"
+			title: "Power from a partner"
+			description: ["Set up a Charge Cell and assign an Electric-type Pokémon to charge it through Dynamics. Stand next to a charged cell while holding an item that accepts Forge Energy. Save the held charge for tools that need it."]
+			x: 2.0d
+			y: 6.0d
+			dependencies: ["34010D9800000005"]
+			tasks: [{ id: "34010D9800000110", type: "item", item: { id: "cobblemon_dynamics:charge_cell", count: 1 }, count: 1L }]
+		},
+		{
+			id: "34010D9800000011"
+			title: "The harvest in a jar"
+			description: ["Heat a Bakery Jam Pot. Cook apples and sugar, stir when prompted, and bottle the jam when it is ready. The same pot can preserve several kinds of berries.", "", "Use preserves to make bread with jam for a trip or look for chef orders at a village board."]
+			x: 2.0d
+			y: -2.0d
+			dependencies: ["34010D9800000001"]
+			tasks: [{ id: "34010D9800000111", type: "item", item: { id: "bakery:apple_jam", count: 1 }, count: 1L }]
+		},
+		{
+			id: "34010D9800000012"
+			title: "Seed stock"
+			description: ["Collect an oak sapling: saplings are what a wood is rebuilt from.", "", "Put a Grass Pokémon on Plant beside a wood. When the field work is done it sows young trees on open ground, of the kind the nearest wild tree is. Clear every tree and nothing comes back until you put saplings in its pack.", "", "A Fighting Pokémon on Chop replants the trees it fells."]
+			x: 0.0d
+			y: 8.0d
+			tasks: [{ id: "34010D9800001201", type: "item", item: { id: "minecraft:oak_sapling", count: 1 }, count: 1L }]
+		},
+		{
+			id: "34010D9800000013"
+			title: "The Woodsman's Axe"
+			description: ["Forge the Woodsman's Axe at a Tool Forge. Sneak and cut a wild tree at its foot: the whole trunk comes down and a sapling takes its place. Better head materials fell faster."]
+			x: 2.0d
+			y: 8.0d
+			tasks: [{ id: "34010D9800001301", type: "item", item: { id: "forgeweave:lumberaxe", count: 1 }, count: 1L }]
+		},
+		{
+			id: "34010D9800000014"
+			title: "The Sawmill Plantation"
+			description: ["A plantation needs rotation, a deployer line that sets saplings, a saw, and a way to catch saplings from the leaves. Create Ponder shows the Mechanical Saw cutting trees and the Deployer at work."]
+			x: 4.0d
+			y: 8.0d
+			tasks: [{ id: "34010D9800001401", type: "item", item: { id: "create:mechanical_saw", count: 1 }, count: 1L }, { id: "34010D9800001402", type: "item", item: { id: "create:deployer", count: 1 }, count: 1L }]
+		}
+	]
+}

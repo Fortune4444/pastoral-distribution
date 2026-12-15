@@ -1,0 +1,8 @@
+name = "justutilities-neoforge-1.21-21.0.9"
+filename = "justutilities-neoforge-1.21-21.0.9.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/Hg7Dfy98/versions/3bv93Mto/justutilities-neoforge-1.21-21.0.9.jar"
+hash-format = "sha512"
+hash = "96108d870f54287af9f05d5672fd2946f1922ff47f04f7f62814ba957ca0abdc7f774e2275ea5f4c9be56e9b1405f7ac8a78224af65df8936e41a79df7145725"

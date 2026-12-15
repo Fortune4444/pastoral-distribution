@@ -1,0 +1,9 @@
+*.toml -text -whitespace
+*.json -text -whitespace
+*.zip -text -whitespace
+config/** -text -whitespace
+mods/** -text -whitespace
+resourcepacks/** -text -whitespace
+shaderpacks/** -text -whitespace
+hoofprint/** -text -whitespace
+.nojekyll -text -whitespace

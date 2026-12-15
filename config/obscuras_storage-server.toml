@@ -1,0 +1,108 @@
+#Config layout version, do not change. Used to move old default values to the new defaults.
+# Default: 0
+# Range: > 0
+configVersion = 2
+#Wireless terminal reach
+# Default: 32
+# Range: 4 ~ 256
+wirelessReach = 32
+#Advanced wireless terminal reach
+# Default: 128
+# Range: 16 ~ 1024
+advWirelessRange = 128
+#Adv Wireless terminal required beacon level for unlimited range in the same dimension
+#Value of 0 only requires a single beacon block nearby
+#Value of -1 disables this feature entirely
+# Default: 1
+# Range: -1 ~ 4
+wirelessTermBeaconLvl = -1
+#Adv Wireless terminal required beacon level for cross dimensional access
+#Value of 0 only requires a single beacon block nearby
+#Value of -1 disables this feature entirely
+# Default: 3
+# Range: -1 ~ 4
+wirelessTermBeaconLvlDim = -1
+#Inventory Linking range (blocks, same dimension) without a strong enough beacon
+# Default: 4096
+# Range: 1 ~ 65536
+invLinkBeaconRange = 192
+#Inventory Cable Connector required beacon level for same dimension access with unlimited range
+#Value of 0 only requires a single beacon block
+#Value of -1 disables this feature entirely
+# Default: 1
+# Range: -1 ~ 4
+invLinkBeaconLvlSameDim = -1
+#Inventory Cable Connector required beacon level for cross dimensional access
+#Value of 0 only requires a single beacon block
+#Value of -1 disables this feature entirely
+# Default: 3
+# Range: -1 ~ 4
+invLinkBeaconLvlCrossDim = -1
+#Inventory Connector Range
+# Default: 16
+# Range: 1 ~ 64
+inventoryConnectorRange = 16
+#Only Allow Trims to Connect Inventories
+onlyTrimsConnect = false
+#Inventory Cable Connector Maximum number of cables
+# Default: 2048
+# Range: 1 ~ 16384
+invCableConnectorMaxScanSize = 2048
+#Inventory Cable Connector required beacon level for inventory linking
+#Value of 0 only requires a single beacon block
+#Value of -1 disables this feature entirely
+# Default: 0
+# Range: -1 ~ 4
+invLinkBeaconLvl = 0
+#Use multithreading to improve performance
+runMultithreaded = true
+#Base tick cooldown for Basic Inventory Hopper item transfer
+# Default: 8
+# Range: 1 ~ 200
+basicHopperCooldown = 8
+#Ticks between two operations of an Ejector, Disposal or Exporter
+#An Ejector in Pulse mode drops on every redstone pulse instead
+# Default: 8
+# Range: 1 ~ 200
+filterBlockCooldown = 8
+#Builder's Reach: pick-block (middle click) pulls a block missing from the inventory out of storage through a carried wireless terminal
+buildersReachEnabled = true
+#The Advanced Wireless Terminal's Restock toggle keeps the held block stack topped up from storage
+restockEnabled = true
+#Item Locator: Alt + click in a terminal highlights the inventories that hold an item. The Highlight Connected Inventories button and key outline a whole network
+itemLocatorEnabled = true
+#Frame Labels: a glow item frame holding an item on a network inventory makes the network insert only that item there, and fill it first
+frameLabelsEnabled = true
+#Network Doctor: at most this many inventories per storage network, the rest is skipped (listed as "over cap" by /obscuras_storage doctor at)
+#Value of 0 means no cap
+# Default: 0
+# Range: 0 ~ 1000000
+doctorMaxInventories = 0
+#Network Doctor: log a warning (at most once per network every 10 minutes) when a storage network averages at least this many milliseconds per tick
+#Value of 0 disables the warning
+# Default: 5.0
+# Range: 0.0 ~ 1000.0
+doctorWarnMs = 5.0
+#Network Doctor: log a warning (at most once per network every 10 minutes) when a storage network has more inventories than this
+#Value of 0 disables the warning
+# Default: 0
+# Range: 0 ~ 1000000
+doctorWarnInventories = 0
+#Tidy: the terminal button that merges partial stacks and moves stray items into their home inventory
+tidyEnabled = true
+#Tidy: stack moves per tick and network
+# Default: 8
+# Range: 1 ~ 64
+tidyMovesPerTick = 8
+#Tidy: a run stops after this many seconds (planning included), the moves made stay
+# Default: 30
+# Range: 5 ~ 600
+tidyMaxSeconds = 30
+#Tidy: seconds after a run before the same network can be tidied again
+# Default: 30
+# Range: 0 ~ 3600
+tidyCooldownSeconds = 30
+#Tidy: only operators (permission level 2) may use the button
+tidyOpsOnly = false
+#Tidy: also rearrange the contents of shulker boxes in Shulker Docks
+tidyIncludeDocks = false

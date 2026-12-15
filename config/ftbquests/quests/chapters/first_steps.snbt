@@ -1,0 +1,96 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "first_steps"
+	group: ""
+	icon: { id: "minecraft:writable_book", count: 1 }
+	id: "61CAF3A56B3071FF"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "6B3324A34993122F"
+			title: "Dear Journal"
+			description: ["Every story starts somewhere. You can start with your usual skin. If you want to adjust your character, open MCA Destiny later.", "", "&7Tick the box to open your journal.&r"]
+			x: 0.0d
+			y: 0.0d
+			tasks: [
+				{ id: "7E564853F16A5EA5", type: "checkmark" }
+			]
+			rewards: [
+				{ id: "3B76ECC0B4569F7E", type: "item", item: { id: "cobblemon:poke_ball", count: 5 } }
+			]
+		}
+		{
+			id: "479DBDBC3DE2460E"
+			title: "A Companion"
+			description: ["Craft or find a Poke Ball and keep it close. Someone out there is waiting to meet you. Press Mouse 5 (side button) to send out your Pokémon, or rebind it in Controls."]
+			x: 2.0d
+			y: 0.0d
+			dependencies: ["6B3324A34993122F"]
+			tasks: [
+				{ id: "5FB160A3147DAA16", type: "item", item: { id: "cobblemon:poke_ball", count: 1 }, count: 1L }
+			]
+			rewards: [
+				{ id: "6B8882A59DEDF466", type: "item", item: { id: "cobblemon:potion", count: 3 } }
+			]
+		}
+		{
+			id: "3D7F79714FF17C63"
+			title: "Fieldmarks in Your Pocket"
+			description: ["Townsfolk trade in Fieldmarks. Sell goods at a market or finish a bounty to earn some.", "", "Carry at least one Acorn's worth of Fieldmarks. Loose coins and funds in a Coin Pouch (leather and string) you carry or wear both count."]
+			x: 2.0d
+			y: 2.0d
+			dependencies: ["6B3324A34993122F"]
+			tasks: [
+				{ id: "759C3C67A77E6BEC", type: "item", item: { id: "numismatics:spur", count: 1 }, count: 1L }
+			]
+			rewards: [
+				{ id: "5AFD657FC78B19DC", type: "item", item: { id: "numismatics:spur", count: 8 } }
+			]
+		}
+		{
+			id: "6EF05D590E1A717B"
+			title: "The Open Road"
+			description: ["Leather, string and a little iron make a saddle. Hold it when you climb onto a ground or water Pokemon."]
+			x: 4.0d
+			y: 0.0d
+			dependencies: ["479DBDBC3DE2460E"]
+			tasks: [
+				{ id: "16E67693464C6F65", type: "item", item: { id: "minecraft:saddle", count: 1 }, count: 1L }
+			]
+			rewards: [
+				{ id: "28922BACA695408E", type: "xp_levels", xp_levels: 3 }
+			]
+		}
+		{
+			id: "1DDED976BFFE3E10"
+			title: "A Place to Return To"
+			description: ["Craft or obtain a Waystone for the road home, and carry it in your inventory to complete this step."]
+			x: 4.0d
+			y: 2.0d
+			dependencies: ["3D7F79714FF17C63"]
+			tasks: [
+				{ id: "67496F2F0CF679B3", type: "item", item: { id: "waystones:waystone", count: 1 }, count: 1L }
+			]
+			rewards: [
+				{ id: "43ECF70EBFB2CE21", type: "item", item: { id: "waystones:warp_dust", count: 4 } }
+			]
+		}
+		{
+			id: "6900BDEEE334FD2E"
+			title: "Taking Wing"
+			description: ["No license opens the sky. A flying Pokemon carries you once it is strong and truly trusts you: level 35, and friendship of at least 160.", "", "Until then, the roads, rivers and rails are yours. Ride on the ground, travel together, and your partner will grow toward it.", "", "&7Tick the box when you first take to the air.&r"]
+			x: 6.0d
+			y: 1.0d
+			dependencies: ["6EF05D590E1A717B", "1DDED976BFFE3E10"]
+			tasks: [
+				{ id: "34C8D0689BD76D9E", type: "checkmark" }
+			]
+			rewards: [
+				{ id: "60A67D5F0AFC3A2E", type: "item", item: { id: "ridetraining:stamina_berry", count: 2 } }
+			]
+		}
+	]
+	title: "First Steps"
+}

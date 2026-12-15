@@ -1,0 +1,566 @@
+		[types.wood_type.botania]
+			livingwood = true
+			dreamwood = true
+			white_iridescent = true
+			orange_iridescent = false
+			magenta_iridescent = false
+			light_blue_iridescent = false
+			yellow_iridescent = false
+			lime_iridescent = false
+			pink_iridescent = true
+			gray_iridescent = true
+			light_gray_iridescent = true
+			cyan_iridescent = false
+			purple_iridescent = false
+			blue_iridescent = false
+			brown_iridescent = true
+			green_iridescent = true
+			red_iridescent = true
+			black_iridescent = true
+			bifrost = false
+			dry = false
+			golden = false
+			vivid = false
+			scorched = false
+			infused = false
+			mutated = false
+			thunderous = false
+			infernal = false
+			sealing = false
+
+		[types.wood_type.cobblemon]
+			apricorn = true
+			saccharine = true
+
+		[types.wood_type.hexerei]
+			mahogany = true
+			willow = true
+			witch_hazel = true
+
+		[types.wood_type.legendarymonuments]
+			distortion = true
+			dyna = true
+
+		[types.wood_type.meadow]
+			pine = true
+
+		[types.wood_type.more_orn_plants]
+			red_mei = true
+			white_mei = true
+			green_calyx_mei = true
+			double_pink_mei = true
+			crabapple = true
+			apricot = true
+			peach = true
+			pear = true
+			purple_leaf_plum = true
+			osmanthus = true
+			ginkgo = true
+			chinese_parasol = true
+			sweetgum = true
+			camphor = true
+			dove_tree = true
+			chinaberry = true
+			desert_poplar = true
+			crape_myrtle = true
+
+		[types.wood_type.mysticsbiomes]
+			strawberry = true
+			black_cherry = true
+			lavender = true
+			peach = true
+			maple = true
+			sea_foam = true
+			tropical = true
+			vanilla = true
+
+		[types.wood_type.naturesaura]
+			ancient = true
+
+		[types.wood_type.quark]
+			azalea = true
+			ancient = true
+			blossom = true
+
+		[types.wood_type.thaumaturge]
+			greatwood = true
+			silverwood = true
+
+		[types.wood_type.vinery]
+			dark_cherry = true
+
+		[types.wood_type.ghosts]
+			haunted = true
+
+		[types.leaves_type.botania]
+			white_iridescent = true
+			orange_iridescent = false
+			magenta_iridescent = false
+			light_blue_iridescent = false
+			yellow_iridescent = false
+			lime_iridescent = false
+			pink_iridescent = true
+			gray_iridescent = true
+			light_gray_iridescent = true
+			cyan_iridescent = false
+			purple_iridescent = false
+			blue_iridescent = false
+			brown_iridescent = true
+			green_iridescent = true
+			red_iridescent = true
+			black_iridescent = true
+			bifrost = false
+			dry = false
+			golden = false
+			vivid = false
+			scorched = false
+			infused = false
+			mutated = false
+			thunderous = false
+			infernal = false
+			sealing = false
+
+		[types.leaves_type.chipped]
+			apple_acacia = true
+			cherry_acacia = true
+			dead_acacia = true
+			frosted_acacia = true
+			golden_acacia = true
+			golden_apple_acacia = true
+			golden_cherry_acacia = true
+			magenta_flower_acacia = true
+			orange_acacia = true
+			red_acacia = true
+			white_flower_acacia = true
+			apple_birch = true
+			cherry_birch = true
+			dead_birch = true
+			frosted_birch = true
+			golden_birch = true
+			golden_apple_birch = true
+			golden_cherry_birch = true
+			magenta_flower_birch = true
+			orange_birch = true
+			red_birch = true
+			white_flower_birch = true
+			apple_dark_oak = true
+			cherry_dark_oak = true
+			dead_dark_oak = true
+			frosted_dark_oak = true
+			golden_dark_oak = true
+			golden_apple_dark_oak = true
+			golden_cherry_dark_oak = true
+			magenta_flower_dark_oak = true
+			orange_dark_oak = true
+			red_dark_oak = true
+			white_flower_dark_oak = true
+			apple_jungle = true
+			cherry_jungle = true
+			dead_jungle = true
+			frosted_jungle = true
+			golden_jungle = true
+			golden_apple_jungle = true
+			golden_cherry_jungle = true
+			magenta_flower_jungle = true
+			orange_jungle = true
+			red_jungle = true
+			white_flower_jungle = true
+			apple_oak = true
+			cherry_oak = true
+			dead_oak = true
+			frosted_oak = true
+			golden_oak = true
+			golden_apple_oak = true
+			golden_cherry_oak = true
+			magenta_flower_oak = true
+			orange_oak = true
+			red_oak = true
+			white_flower_oak = true
+			apple_spruce = true
+			cherry_spruce = true
+			dead_spruce = true
+			frosted_spruce = true
+			golden_spruce = true
+			golden_apple_spruce = true
+			golden_cherry_spruce = true
+			magenta_flower_spruce = true
+			orange_spruce = true
+			red_spruce = true
+			white_flower_spruce = true
+
+		[types.leaves_type.cobblemon]
+			saccharine = true
+			apricorn = true
+
+		[types.leaves_type.forgeweave]
+			blue_slime = true
+			purple_slime = true
+			orange_slime = true
+
+		[types.leaves_type.hexerei]
+			mahogany = true
+			willow = true
+			witch_hazel = true
+
+		[types.leaves_type.legendarymonuments]
+			dyna = true
+			snowy_dyna = true
+
+		[types.leaves_type.meadow]
+			pine = true
+			yellow_pine = true
+			alpine_birch = true
+
+		[types.leaves_type.more_orn_plants]
+			red_mei = true
+			white_mei = true
+			pink_mei = true
+			golden_mei = true
+			green_calyx_mei = true
+			double_pink_mei = true
+			double_white_mei = true
+			flavescens_mei = true
+			versicolor_mei = true
+			upright_crabapple = true
+			white_crabapple = true
+			golden_crabapple = true
+			weeping_crabapple = true
+			pink_apricot = true
+			white_apricot = true
+			cloud_apricot = true
+			ornamental_peach = true
+			wild_peach = true
+			white_peach = true
+			immortal_peach = true
+			pear = true
+			taiwan_cherry = true
+			flowering_purple_leaf_plum = true
+			purple_leaf_plum = true
+			golden_osmanthus = true
+			orange_osmanthus = true
+			white_osmanthus = true
+			golden_ginkgo = true
+			green_ginkgo = true
+			yellow_chinese_parasol = true
+			green_chinese_parasol = true
+			sweetgum = true
+			camphor = true
+			new_camphor = true
+			dove_tree = true
+			dove_tree_blossom = true
+			chinaberry = true
+			desert_poplar = true
+			crape_myrtle = true
+			red_crape_myrtle = true
+			pink_crape_myrtle = true
+			white_crape_myrtle = true
+			red_azalea = true
+			maying_rhododendron = true
+			dewdrop_rhododendron = true
+			charming_rhododendron = true
+			great_white_rhododendron = true
+			purple_rhododendron = true
+			pink_rhododendron = true
+			chinese_azalea = true
+			camellia = true
+			white_camellia = true
+			pink_camellia = true
+			versicolor_camellia = true
+
+		[types.leaves_type.mysticsbiomes]
+			peach = true
+			maple = true
+			orange_maple = true
+			yellow_maple = true
+			sea_shrub = true
+			tropical = true
+			vanilla = true
+			peony = true
+			hydrangea = true
+
+		[types.leaves_type.naturesaura]
+			ancient = true
+			golden = true
+
+		[types.leaves_type.quark]
+			ancient = true
+			blue_blossom = true
+			lavender_blossom = true
+			orange_blossom = true
+			yellow_blossom = true
+			red_blossom = true
+
+		[types.leaves_type.thaumaturge]
+			greatwood = true
+			silverwood = true
+
+		[types.leaves_type.vinery]
+			grapevine = true
+			dark_cherry = true
+			apple = true
+
+		[types.leaves_type.ghosts]
+			haunted = true
+
+		[entries.wood_type.backpacked]
+			backpack_shelf = true
+
+		[entries.wood_type.beautify]
+			picture_frame = true
+			blinds = true
+			trellis = true
+
+		[entries.wood_type.bibliocraft]
+			table = true
+			fancy_sign = true
+			label = true
+			tool_rack = true
+			potion_shelf = true
+			fancy_armor_stand = true
+			bookcase = true
+			fancy_clock = true
+			grandfather_clock = true
+			fancy_crafter = true
+			shelf = true
+
+		[entries.wood_type.copperagebackport]
+			shelf = true
+
+		[entries.wood_type.create]
+			window_pane = true
+			window = true
+
+		[entries.wood_type.farmersdelight]
+			cabinet = true
+
+		[entries.wood_type.handcrafted]
+			fancy_bed = true
+			dining_bench = true
+			drawer = true
+			couch = true
+			bench = true
+			counter = true
+			corner_trim = true
+			desk = true
+			side_table = true
+			table = true
+			chair = true
+			shelf = true
+			cupboard = true
+			pillar_trim = true
+			nightstand = true
+
+		[entries.wood_type.mcwbridges]
+			bridge_pier = true
+			rope_bridge = true
+			log_bridge_middle = true
+			log_bridge_stair = true
+			rope_bridge_stair = true
+			rail_bridge = true
+
+		[entries.wood_type.mcwdoors]
+			japanese2_door = true
+			tropical_door = true
+			barn_glass_door = true
+			four_panel_door = true
+			waffle_door = true
+			cottage_door = true
+			swamp_door = true
+			barn_door = true
+			classic_door = true
+			beach_door = true
+			japanese_door = true
+			stable_door = true
+			modern_door = true
+			nether_door = true
+			stable_head_door = true
+			western_door = true
+			paper_door = true
+			bamboo_door = true
+			glass_door = true
+			mystic_door = true
+			whispering_door = true
+			bark_glass_door = true
+
+		[entries.wood_type.mcwpaths]
+			planks_path = true
+
+		[entries.wood_type.mcwroofs]
+			top_roof = true
+			lower_roof = true
+			planks_roof = true
+			steep_roof = true
+			planks_top_roof = true
+			planks_upper_steep_roof = true
+			upper_steep_roof = true
+			upper_lower_roof = true
+			attic_roof = true
+			planks_upper_lower_roof = true
+			roof = true
+			planks_attic_roof = true
+			planks_steep_roof = true
+			planks_lower_roof = true
+
+		[entries.wood_type.mcwwindows]
+			curtain_rod = true
+			plank_four_window = true
+			window2 = true
+			stripped_log_window = true
+			plank_window2 = true
+			louvered_shutter = true
+			plank_pane_window = true
+			stripped_log_window2 = true
+			log_parapet = true
+			stripped_log_four_window = true
+			plank_window = true
+			pane_window = true
+			stripped_pane_window = true
+			four_window = true
+			plank_parapet = true
+			blinds = true
+			window = true
+			shutter = true
+
+		[entries.wood_type.quark]
+			vertical_planks = true
+			vertical_slab = true
+			hollow_log = true
+			bookshelf = true
+			ladder = true
+			post = true
+			trapped_chest = true
+			chest = true
+			stripped_post = true
+
+		[entries.wood_type.rechiseled]
+			planks_diagonal_tiles_connecting = false
+			planks_rotated_bricks_slab_connecting = false
+			planks_large_tiles_stairs = false
+			planks_dotted_connecting = false
+			planks_mosaic = false
+			planks_tiles_slab = false
+			planks_diagonal_stripes_stairs_connecting = false
+			planks_flooring_stairs = false
+			planks_diagonal_stripes_slab = false
+			planks_crate_slab = false
+			planks_small_tiles_stairs = false
+			planks_brick_pattern_connecting = false
+			planks_large_tiles_stairs_connecting = false
+			planks_tiles_stairs_connecting = false
+			planks_wavy_stairs = false
+			planks_brick_paving_slab_connecting = false
+			planks_brick_pattern = false
+			planks_large_tiles_slab_connecting = false
+			planks_large_tiles_slab = false
+			planks_flooring_slab = false
+			planks_rotated_bricks_connecting = false
+			planks_small_bricks_stairs = false
+			planks_woven_slab = false
+			planks_woven_connecting = false
+			planks_beams_slab_connecting = false
+			planks_rotated_bricks_stairs = false
+			planks_beams_slab = false
+			planks_squares = false
+			planks_woven = false
+			planks_pattern_slab_connecting = false
+			planks_small_bricks_slab = false
+			planks_tiles_slab_connecting = false
+			planks_beams_connecting = false
+			planks_squares_stairs_connecting = false
+			planks_pattern = false
+			planks_pattern_stairs_connecting = false
+			planks_woven_stairs = false
+			planks_squares_connecting = false
+			planks_bricks_slab_connecting = false
+			planks_rotated_bricks_stairs_connecting = false
+			planks_diagonal_stripes = false
+			planks_diagonal_tiles = false
+			planks_pattern_stairs = false
+			planks_wavy_stairs_connecting = false
+			planks_bricks = false
+			planks_brick_pattern_slab = false
+			planks_flooring_connecting = false
+			planks_diagonal_stripes_slab_connecting = false
+			planks_small_tiles_stairs_connecting = false
+			planks_rotated_bricks = false
+			planks_crate_slab_connecting = false
+			planks_small_bricks_slab_connecting = false
+			planks_woven_stairs_connecting = false
+			planks_squares_slab = false
+			planks_wavy = false
+			planks_mosaic_stairs = false
+			planks_small_tiles_slab_connecting = false
+			planks_brick_pattern_stairs = false
+			planks_dotted_slab_connecting = false
+			planks_bricks_connecting = false
+			planks_mosaic_slab = false
+			planks_beams_stairs = false
+			planks_wavy_connecting = false
+			planks_dotted = false
+			planks_large_tiles = false
+			planks_flooring_slab_connecting = false
+			planks_squares_stairs = false
+			planks_wavy_slab_connecting = false
+			planks_small_tiles = false
+			planks_small_tiles_slab = false
+			planks_diagonal_stripes_connecting = false
+			planks_small_bricks = false
+			planks_brick_paving_stairs_connecting = false
+			planks_small_bricks_stairs_connecting = false
+			planks_diagonal_tiles_slab_connecting = false
+			planks_brick_paving_slab = false
+			planks_small_tiles_connecting = false
+			planks_pattern_slab = false
+			planks_brick_paving_connecting = false
+			planks_brick_pattern_stairs_connecting = false
+			planks_diagonal_tiles_slab = false
+			planks_diagonal_tiles_stairs_connecting = false
+			planks_crate = false
+			planks_bricks_slab = false
+			planks_crate_stairs_connecting = false
+			planks_brick_paving = false
+			planks_small_bricks_connecting = false
+			planks_woven_slab_connecting = false
+			planks_dotted_slab = false
+			planks_wavy_slab = false
+			planks_bricks_stairs_connecting = false
+			planks_flooring = false
+			planks_dotted_stairs_connecting = false
+			planks_crate_connecting = false
+			planks_tiles = false
+			planks_pattern_connecting = false
+			planks_diagonal_stripes_stairs = false
+			planks_beams = false
+			planks_crate_stairs = false
+			planks_flooring_stairs_connecting = false
+			planks_beams_stairs_connecting = false
+			planks_brick_pattern_slab_connecting = false
+			planks_large_tiles_connecting = false
+			planks_tiles_connecting = false
+			planks_rotated_bricks_slab = false
+			planks_brick_paving_stairs = false
+			planks_diagonal_tiles_stairs = false
+			planks_squares_slab_connecting = false
+			planks_dotted_stairs = false
+			planks_bricks_stairs = false
+			planks_tiles_stairs = false
+
+		[entries.wood_type.storagedelight]
+			cabinet_with_polished_tuff_countertop = true
+			cabinet_with_polished_diorite_countertop = true
+			cabinet_with_polished_deepslate_countertop = true
+			glass_cabinet = true
+			drawer_with_books = true
+			cabinet_with_stone_bricks_countertop = true
+			cabinet_with_polished_andesite_countertop = true
+			drawer = true
+			cabinet_with_polished_blackstone_countertop = true
+			small_drawers = true
+			single_door_cabinet = true
+			cabinet_with_glass_doors = true
+			bookshelf_with_door = true
+			drawer_with_door = true
+
+		[entries.leaves_type.quark]
+			hedge = true
+			leaf_carpet = true

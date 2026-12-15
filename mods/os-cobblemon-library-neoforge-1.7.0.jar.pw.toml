@@ -1,0 +1,8 @@
+name = "os-cobblemon-library-neoforge-1.7.0"
+filename = "os-cobblemon-library-neoforge-1.7.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/8hdkMUPs/versions/kd5BEcWM/os-cobblemon-library-neoforge-1.7.0.jar"
+hash-format = "sha512"
+hash = "f7191f6425d39482bc1d04be44d374b4bcef8c1848e38a6846dc7ea1fe0dc31217f363e585b9d6a8dc323ea9813c32539744a0aeb4649ed660e1e92644abe615"

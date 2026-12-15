@@ -1,0 +1,8 @@
+name = "townstead-0.8.1+1.21.1"
+filename = "townstead-0.8.1+1.21.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/A4ZpjU2k/versions/sLquAoJb/townstead-0.8.1%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "a5a021e8d5db387a7c0f9b2a9fb146f896348a147d0df8f51012e47e938da9db90e9f37363500ce583716c52a0b2a900b50971c9cec9460d6269859ec5279ab4"

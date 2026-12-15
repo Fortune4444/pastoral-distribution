@@ -1,0 +1,8 @@
+name = "cobblecoop-1.6.0-neoforge"
+filename = "cobblecoop-1.6.0-neoforge.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/cbOecy62/versions/3YV2Mfju/cobblecoop-1.6.0-neoforge.jar"
+hash-format = "sha512"
+hash = "f65874bde7d1138a11c2b3ee9210027ae6743879bab4b2625c403532a433b8b62da87e8f60612281dd36cd4b25fd3be4e9e6b5a7efea6ee5f63466f45a26e3f9"

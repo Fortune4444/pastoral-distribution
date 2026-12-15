@@ -1,0 +1,3 @@
+[building.way_sign.road_signs]
+# Disable standalone signs that generate pointing to villages and other structures.
+enabled = false

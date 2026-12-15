@@ -1,0 +1,17 @@
+{
+  "values": {
+    "needs.pace": 0.5,
+    "needs.hunger.enableVillagerHunger": true,
+    "needs.temperature.enableVillagerTemperature": true,
+    "needs.fatigue.enableVillagerFatigue": true,
+    "attachments.severing": false,
+    "attachments.gore": false,
+    "systems.roots": true,
+    "systems.cultures": true,
+    "systems.naming": true,
+    "systems.careers": true,
+    "systems.personas": true
+  },
+  "locked": [],
+  "showOnNewWorld": false
+}

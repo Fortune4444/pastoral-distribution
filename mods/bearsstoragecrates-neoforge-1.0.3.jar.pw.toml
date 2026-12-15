@@ -1,0 +1,8 @@
+name = "bearsstoragecrates-neoforge-1.0.3"
+filename = "bearsstoragecrates-neoforge-1.0.3.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/zSZk5pLt/versions/tSZIyOjO/bearsstoragecrates-neoforge-1.0.3.jar"
+hash-format = "sha512"
+hash = "65901e5ecd17044eabb8f75c7480638b2baa539345e2ed2b71ec0ecd61e6f5bd8303908be419617dae495cccb21b077231088bf7449084863e20c9040875d774"

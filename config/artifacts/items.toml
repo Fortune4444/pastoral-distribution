@@ -1,0 +1,154 @@
+# Curated treasure roster; unlisted mechanics retain provider defaults.
+
+[anglers_hat]
+generateAsLoot = true
+
+[antidote_vessel]
+generateAsLoot = true
+
+[aqua_dashers]
+generateAsLoot = true
+
+[bunny_hoppers]
+generateAsLoot = true
+
+[charm_of_shrinking]
+generateAsLoot = true
+
+[charm_of_sinking]
+generateAsLoot = true
+
+[chorus_totem]
+generateAsLoot = true
+
+[cloud_in_a_bottle]
+generateAsLoot = true
+
+[cowboy_hat]
+generateAsLoot = true
+
+[cross_necklace]
+generateAsLoot = false
+
+[crystal_heart]
+generateAsLoot = false
+
+[digging_claws]
+generateAsLoot = false
+
+[eternal_steak]
+generateAsLoot = false
+
+[everlasting_beef]
+generateAsLoot = false
+
+[feral_claws]
+generateAsLoot = false
+
+[fire_gauntlet]
+generateAsLoot = false
+
+[flame_pendant]
+generateAsLoot = true
+grantFireResistance = false
+fireDuration = 4
+cooldown = 15
+
+[flippers]
+generateAsLoot = true
+
+[golden_hook]
+generateAsLoot = false
+
+[helium_flamingo]
+generateAsLoot = true
+flightDuration = 4
+rechargeDuration = 30
+cooldown = 8
+
+[kitty_slippers]
+generateAsLoot = true
+
+[lucky_scarf]
+generateAsLoot = false
+
+[night_vision_goggles]
+generateAsLoot = false
+
+[novelty_drinking_hat]
+generateAsLoot = true
+
+[obsidian_skull]
+generateAsLoot = true
+fireResistanceDuration = 4
+cooldown = 90
+
+[onion_ring]
+generateAsLoot = true
+
+[panic_necklace]
+generateAsLoot = false
+
+[pickaxe_heater]
+generateAsLoot = false
+
+[plastic_drinking_hat]
+generateAsLoot = true
+
+[pocket_piston]
+generateAsLoot = false
+
+[power_glove]
+generateAsLoot = false
+
+[rooted_boots]
+generateAsLoot = false
+
+[running_shoes]
+generateAsLoot = true
+
+[scarf_of_invisibility]
+generateAsLoot = true
+
+[shock_pendant]
+generateAsLoot = false
+
+[snorkel]
+generateAsLoot = true
+
+[snowshoes]
+generateAsLoot = true
+
+[steadfast_spikes]
+generateAsLoot = true
+knockbackResistance = 0.4
+
+[strider_shoes]
+generateAsLoot = true
+
+[superstitious_hat]
+generateAsLoot = false
+
+[thorn_pendant]
+generateAsLoot = false
+
+[umbrella]
+generateAsLoot = true
+
+[universal_attractor]
+generateAsLoot = false
+
+[vampiric_glove]
+generateAsLoot = false
+
+[villager_hat]
+generateAsLoot = true
+
+[warp_drive]
+generateAsLoot = false
+
+[whoopee_cushion]
+generateAsLoot = true
+
+[withered_bracelet]
+generateAsLoot = true

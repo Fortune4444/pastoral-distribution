@@ -1,0 +1,8 @@
+name = "cobblemon-ride-plus-neoforge-1.3"
+filename = "cobblemon-ride-plus-neoforge-1.3.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/NM0WpQvk/versions/uJQymI1c/cobblemon-ride-plus-neoforge-1.3.jar"
+hash-format = "sha512"
+hash = "ef4f64ecb4d36143c92c586f170b4d557e2f5fd28e44c91faa4956f0cfc0731236cdb673b49d9ba6ff04209eda674fc9f7f54950ccd60d3e6a58d2a4a7487c68"

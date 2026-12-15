@@ -1,0 +1,23 @@
+{
+  "minBreedingTimeInTicks": 168000,
+  "maxBreedingTimeInTicks": 240000,
+  "eggHatchMultiplier": 1.0,
+  "shinyMethod": {
+    "masuda": 1.0,
+    "crystal": 1.0,
+    "always": 1.0
+  },
+  "hiddenAbilitiesEnabled": false,
+  "forcedAbilitiesEnabled": false,
+  "dittoAndDittoRandomEgg": false,
+  "dittoAndDittoAllowLegendary": false,
+  "dittoAndDittoAllowParadox": false,
+  "dittoAndDittoAllowUltraBeast": false,
+  "dittoAndDittoAllowUndiscovered": false,
+  "allowHoppersToPullFromPastureBlock": false,
+  "maxNumberOfActivatedPasturePerPlayer": 1,
+  "pastureInventorySize": 1,
+  "eggEncryptionEnabled": false,
+  "alphaChances": 0.0,
+  "inheritAlpha": false
+}

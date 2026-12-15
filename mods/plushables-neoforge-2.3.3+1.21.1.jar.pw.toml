@@ -1,0 +1,8 @@
+name = "plushables-neoforge-2.3.3+1.21.1"
+filename = "plushables-neoforge-2.3.3+1.21.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/bpUgmHBo/versions/qmhWJC02/plushables-neoforge-2.3.3%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "e7cde29888d6530f3c3fa4b463b0996222c8244f6209d2bfd2fca02485a90ec0c36c609c51f366ccdfb3a4cc62322b5adc320605044a93910e6a72b55c825f95"

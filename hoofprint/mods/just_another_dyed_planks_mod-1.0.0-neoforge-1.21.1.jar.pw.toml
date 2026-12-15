@@ -1,0 +1,8 @@
+name = "just_another_dyed_planks_mod-1.0.0-neoforge-1.21.1"
+filename = "just_another_dyed_planks_mod-1.0.0-neoforge-1.21.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/OcJ5AHm5/versions/xuf49OjD/just_another_dyed_planks_mod-1.0.0-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "65d87738c765c574e67e3aeb9362f746350fe56ce4c6ff4c932ce6ee5109c26a87c2f67f352815909b21c06cd7590d7aaed61c40cc44399451896e99117ce653"
