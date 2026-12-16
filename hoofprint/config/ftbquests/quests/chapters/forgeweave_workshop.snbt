@@ -1,0 +1,81 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "forgeweave_workshop"
+	group: ""
+	icon: { id: "forgeweave:standard_core", count: 1 }
+	id: "57CE95F4B0010000"
+	order_index: 4
+	quest_links: [ ]
+	title: "Forgeweave Workshop"
+	quests: [
+		{
+			id: "57CE95F4B0010001"
+			title: "A smith's notebook"
+			description: ["Make a Blank Pattern from planks and sticks. Read the Forgeweave guide you receive when you join. You can replace a lost copy by crafting a book with a Blank Pattern.", "", "Open Introduction → Your First Pickaxe. Claim the extra patterns for your first parts."]
+			x: 0.0d
+			y: 0.0d
+			dependencies: ["6B3324A34993122F"]
+			tasks: [{ id: "57CE95F4B0010011", type: "item", item: { id: "forgeweave:pattern_blank", count: 1 }, count: 1L }]
+			rewards: [{ id: "57CE95F4B0010021", type: "item", item: { id: "forgeweave:pattern_blank", count: 2 } }]
+		}
+		{
+			id: "57CE95F4B0010002"
+			title: "Patterns and parts"
+			description: ["Make patterns at the Stencil Table, then use the Part Builder to shape non-metal materials. Open the guide's Stencil Table and Part Builder pages and JEI's Part Crafting category."]
+			x: 2.0d
+			y: 0.0d
+			dependencies: ["57CE95F4B0010001"]
+			tasks: [{ id: "57CE95F4B0010012", type: "item", item: { id: "forgeweave:part_builder", count: 1 }, count: 1L }]
+		}
+		{
+			id: "57CE95F4B0010003"
+			title: "Your first pickaxe"
+			description: ["Make a Tool Station from a Blank Pattern and a crafting table, then assemble a Forgeweave pickaxe. You can repair it and swap parts as it levels. See Your First Pickaxe in the guide.", "", "Improve Forgeweave tools with modifiers at a Tool Station. Enchanting tables and enchanted books cannot enchant these tools in this pack."]
+			x: 4.0d
+			y: 0.0d
+			dependencies: ["57CE95F4B0010002"]
+			tasks: [
+				{ id: "57CE95F4B0010013", type: "item", item: { id: "forgeweave:tool_station", count: 1 }, count: 1L }
+				{ id: "57CE95F4B0010014", type: "item", item: { id: "forgeweave:pickaxe", count: 1 }, count: 1L }
+			]
+			rewards: [{ id: "57CE95F4B0010023", type: "item", item: { id: "minecraft:cobblestone", count: 8 } }]
+		}
+		{
+			id: "57CE95F4B0010004"
+			title: "Seared bricks"
+			description: ["Smelt grout into seared bricks for your first smeltery. See Smeltery → Grout and Seared Bricks. Hold W over a seared block to open its Ponder building tutorial."]
+			x: 6.0d
+			y: 0.0d
+			dependencies: ["57CE95F4B0010003"]
+			tasks: [
+				{ id: "57CE95F4B0010015", type: "item", item: { id: "forgeweave:grout", count: 8 }, count: 8L }
+				{ id: "57CE95F4B0010016", type: "item", item: { id: "forgeweave:seared_brick", count: 16 }, count: 16L }
+			]
+		}
+		{
+			id: "57CE95F4B0010005"
+			title: "The smeltery"
+			description: ["Build a smeltery with a Standard Core, Seared Tank, Seared Drain, Faucet, and Casting Table. The smallest design has a 3×3 exterior footprint and a one-block interior floor. See Building the Smeltery and Faucets and Channels in the guide.", "", "Use a Seared Furnace when you want to cook items."]
+			x: 8.0d
+			y: 0.0d
+			dependencies: ["57CE95F4B0010004"]
+			tasks: [
+				{ id: "57CE95F4B0010017", type: "item", item: { id: "forgeweave:standard_core", count: 1 }, count: 1L }
+				{ id: "57CE95F4B0010018", type: "item", item: { id: "forgeweave:seared_tank", count: 1 }, count: 1L }
+				{ id: "57CE95F4B0010019", type: "item", item: { id: "forgeweave:seared_drain", count: 1 }, count: 1L }
+				{ id: "57CE95F4B001001A", type: "item", item: { id: "forgeweave:faucet", count: 1 }, count: 1L }
+				{ id: "57CE95F4B001001B", type: "item", item: { id: "forgeweave:casting_table", count: 1 }, count: 1L }
+			]
+		}
+		{
+			id: "57CE95F4B0010006"
+			title: "Your first iron pickaxe"
+			description: ["Cast an iron pickaxe head and assemble your pickaxe at the Tool Station. Check the box when it has an iron head. See Casting → Your First Iron Pickaxe in the guide."]
+			x: 10.0d
+			y: 0.0d
+			dependencies: ["57CE95F4B0010005"]
+			tasks: [{ id: "57CE95F4B001001C", type: "checkmark" }]
+		}
+	]
+}

@@ -28,7 +28,7 @@
 		{
 			id: "282CE41E0E3112A3"
 			title: "A Partner at Work"
-			description: ["Build a place for a Pokémon to work. Look up Pokéwork jobs for its type and set up the tools and materials it will need.", "", "A field, workshop or ranch can all grow around a good partner."]
+			description: ["Build a place for a Pokémon to work. Look up Pokéwork jobs for its type and set up the tools and materials it will need.", "", "A field, workshop or ranch can all grow around a good partner.", "", "Hippowdon and Palossand shed sand when brushed. Let them rest between brushings."]
 			x: 4.0d
 			y: 0.0d
 			tasks: [{ id: "282CE41E0E3112B3", type: "checkmark" }]
@@ -36,7 +36,7 @@
 		{
 			id: "282CE41E0E3112A4"
 			title: "Water to Work"
-			description: ["Try running a mill from a water wheel. Use Create's Ponder scenes to learn how to direct rotation and feed materials into a machine.", "", "Leave room for a storehouse and a route to carry your finished goods.", "", "At a wetland bank, leave a clear patch of still water for bred frogs to lay frogspawn. Watch for tadpoles as it hatches.", "", "Beside a usable beach dock, keep some bare sand near the turtles' home. After breeding, they return home to lay eggs; watch for hatchlings and keep a clear landing."]
+			description: ["Try running a mill from a water wheel. Use Create's Ponder scenes to learn how to direct rotation and feed materials into a machine.", "", "Leave room for a storehouse and a route to carry your finished goods.", "", "At a wetland bank, leave a clear patch of still water for bred frogs to lay frogspawn. Watch for tadpoles as it hatches.", "", "Beside a usable beach dock, keep some bare sand near the turtles' home. After breeding, they return home to lay eggs; watch for hatchlings and keep a clear landing.", "", "Set a Sand Sieve in river or tidal shallows. Rivers carry the most sand in spring, and the sea at full and new moon.", "", "A turning shaft shakes the sieve and fills it faster.", "", "Reef fish turn coral into sand. Give them living coral, warm water and room. In colder places, put heat beside the tank, away from open water."]
 			x: 0.0d
 			y: 2.0d
 			tasks: [{ id: "282CE41E0E3112B4", type: "checkmark" }]
@@ -60,7 +60,7 @@
 		{
 			id: "282CE41E0E3112A7"
 			title: "Beyond the Next Hill"
-			description: ["Open Antique Atlas with N and make a note of crossings, shelters, towns and unusual Pokémon habitats. On a server, use /surveyor share PLAYER to invite someone into your map group. Share your discoveries once they accept.", "", "For a longer expedition, bring food, recovery supplies and a companion trained for the route. Mark where you find Pokémon during the day and after dark. Some habitats host different Pokémon at night.", "", "A compass can point toward selected biomes or landmarks. An Explorer's Compass uses experience levels. Discover ruined gateways and legendary sites through exploration.", "", "Set a composter near bats resting in a small, dark cave chamber and use it with an empty hand when particles appear to collect bone meal."]
+			description: ["Open Antique Atlas with N and make a note of crossings, shelters, towns and unusual Pokémon habitats. On a server, use /surveyor share PLAYER to invite someone into your map group. Share your discoveries once they accept.", "", "For a longer expedition, bring food, recovery supplies and a companion trained for the route. Mark where you find Pokémon during the day and after dark. Some habitats host different Pokémon at night.", "", "A compass can point toward selected biomes or landmarks. An Explorer's Compass uses experience levels. Discover ruined gateways and legendary sites through exploration.", "", "Set a composter near bats resting in a small, dark cave chamber and use it with an empty hand when particles appear to collect bone meal.", "", "Use ships to carry freight along the coast. Waystones are quick for passengers. Each repeated trip costs more until the fare resets."]
 			x: 0.0d
 			y: 4.0d
 			tasks: [{ id: "282CE41E0E3112B7", type: "checkmark" }]

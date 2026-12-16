@@ -2,6 +2,7 @@
 *.json -text -whitespace
 *.zip -text -whitespace
 config/** -text -whitespace
+defaultconfigs/** -text -whitespace
 mods/** -text -whitespace
 resourcepacks/** -text -whitespace
 shaderpacks/** -text -whitespace

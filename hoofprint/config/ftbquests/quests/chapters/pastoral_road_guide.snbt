@@ -1,0 +1,141 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "pastoral_road_guide"
+	group: ""
+	icon: { id: "minecraft:compass", count: 1 }
+	id: "39CBE16002000000"
+	order_index: 6
+	quest_links: [ ]
+	title: "Life on the Road"
+	quests: [
+		{
+			id: "39CBE16002000001"
+			title: "Get your bearings"
+			description: ["Open Antique Atlas with N and mark a settlement, a landing place or a crossing you can recognize on the way home.", "", "This chapter is optional. Follow the branches that suit your next trip, your town or your workshop."]
+			icon: { id: "minecraft:compass", count: 1 }
+			x: 0.0d
+			y: 0.0d
+			dependencies: ["6B3324A34993122F"]
+			tasks: [{ id: "39CBE16002000101", type: "checkmark" }]
+		}
+		{
+			id: "39CBE16002000002"
+			title: "Money for the road"
+			description: ["Craft a Coin Pouch from one leather and one string. Carry it or equip it in the Coin Pouch slot in Accessories. Earn a few Fieldmarks from a bounty or by selling goods.", "", "The inventory shows carried and banked Fieldmarks separately. Carried funds include loose coins and your pouches. Picking up coins can fill your pouch. Hold the pouch and use it to take out a stack of coins, or sneak-use it to gather loose coins."]
+			x: 2.0d
+			y: -4.0d
+			dependencies: ["39CBE16002000001"]
+			tasks: [{ id: "39CBE16002000102", type: "item", item: { id: "pastoralcompat:fieldmark_wallet", count: 1 }, count: 1L }]
+		}
+		{
+			id: "39CBE16002000003"
+			title: "At the Fieldmark Ledger"
+			description: ["Make a Fieldmark Ledger from a precision mechanism, industrial iron block and electron tube. Place it and use it to open your account. Sneak-use to pick an account you can access.", "", "With a pouch equipped, Deposit All moves its full balance into the selected account and Fill Pouch withdraws into it. Coin slots let you pick a denomination. Without an equipped pouch, withdrawals from those slots give loose coins. The ledger also accepts loose coins.", "", "Try one deposit and withdrawal. Take money out before a trip or purchase that needs carried Fieldmarks."]
+			icon: { id: "numismatics:bank_terminal", count: 1 }
+			x: 4.0d
+			y: -5.0d
+			dependencies: ["39CBE16002000002"]
+			tasks: [{ id: "39CBE16002000103", type: "checkmark" }]
+		}
+		{
+			id: "39CBE16002000004"
+			title: "A stall at the market"
+			description: ["Open a trade with a merchant, passing caravan or Pokémon Center nurse. Pick an offer and put any barter items into its slots. Carried Fieldmarks can cover the coin part when you take the result.", "", "To run a shop, make a Vendor with framed glass above a brass casing above an electron tube. Place it and sneak-use it to set the item, quantity, price and mode. Use Sell to offer stock or Buy to pay visitors for goods. Stock the machine for sales or fund it for buy orders.", "", "Complete one trade or set up a stall. The seller's market tithe is one Acorn for each full Dewdrop of sale value."]
+			icon: { id: "numismatics:vendor", count: 1 }
+			x: 4.0d
+			y: -3.0d
+			dependencies: ["39CBE16002000002"]
+			tasks: [{ id: "39CBE16002000104", type: "checkmark" }]
+		}
+		{
+			id: "39CBE16002000005"
+			title: "The fare home"
+			description: ["Discover two Waystones in person. Open one and check the destination row for its Acorn fare and XP cost. Bring loose Fieldmarks or a Coin Pouch. Bound scrolls and warp plates also use carried Fieldmarks, so keep return fare handy.", "", "Repeat trips within ten minutes cost more. Hover the destination for the exact price and how long until the base fare returns.", "", "Check both costs and complete a trip between your two Waystones."]
+			icon: { id: "waystones:waystone", count: 1 }
+			x: 2.0d
+			y: -1.0d
+			dependencies: ["39CBE16002000001"]
+			tasks: [{ id: "39CBE16002000105", type: "checkmark" }]
+		}
+		{
+			id: "39CBE16002000006"
+			title: "Follow a bearing"
+			description: ["For Nature's Compass, put a compass in the center, four logs on the sides and four saplings in the corners. Use it, choose a biome and start a free search.", "", "For an Explorer's Compass, use cracked stone bricks in place of the logs and cobwebs in place of the saplings. Choose a structure. It costs one XP level by default, or three for a stronghold or ancient city.", "", "Hexerei's Dowsing Rod finds swamps and jungles. Use it to search again or sneak-use to switch between the two. Keep it in the same hand until the search finishes. Follow a bearing or note its coordinates on your atlas."]
+			icon: { id: "naturescompass:naturescompass", count: 1 }
+			x: 2.0d
+			y: 1.0d
+			dependencies: ["39CBE16002000001"]
+			tasks: [{ id: "39CBE16002000106", type: "checkmark" }]
+		}
+		{
+			id: "39CBE16002000007"
+			title: "A page for your Almanac"
+			description: ["Craft the Wayfarer's Almanac with an End Crystal in the center, iron ingots in the four corners, gold ingots above and to either side of the crystal, and a Pokédex Screen below it.", "", "Use the Almanac and open Almanac Pages. To unlock the Cabinet, bring a Poké Cabinet and the Cobblemon item named Upgrade, then click Cabinet in Almanac Pages. The upgrade consumes both items. Return to the home screen and open Cabinet to reach your Pokémon storage."]
+			x: 4.0d
+			y: 1.0d
+			dependencies: ["39CBE16002000006"]
+			tasks: [{ id: "39CBE16002000107", type: "item", item: { id: "legendarymonuments:arc_phone", count: 1 }, count: 1L }]
+		}
+		{
+			id: "39CBE16002000008"
+			title: "Freight by water"
+			description: ["Start with a rowboat for rivers and short crossings. A chest boat adds room for supplies. Mark an open landing where you can bring cargo ashore.", "", "For larger loads, place a Small Ships Dockyard near clear, deep water. Use it to choose a hull and wood type. A Galley takes 96 planks, 24 white wool, 12 string and 18 iron nuggets. Keep the materials with you and select Build ship.", "", "Board the ship and check Controls for Toggle Sail and Open Ship Inventory. Bring a small load to another landing. Keep the shallow or narrow approaches for your rowboat."]
+			icon: { id: "smallships:dockyard", count: 1 }
+			x: 4.0d
+			y: -1.0d
+			dependencies: ["39CBE16002000001"]
+			tasks: [{ id: "39CBE16002000108", type: "checkmark" }]
+		}
+		{
+			id: "39CBE16002000009"
+			title: "Get your belongings back"
+			description: ["Use Player Death History for the dimension and coordinates of your body. Look up its key under Controls. Walking back and opening your corpse is free.", "", "For a courier, find a Healing Bench in a recognized town. Sneak-use with an empty main hand, then repeat within ten seconds to confirm. Stay near the bench while the courier searches. Open the returned corpse to take your gear.", "", "The fee is 64 Acorns below 1,000 blocks of horizontal distance, 128 below 4,000, or 256 from farther away or another dimension. The courier can use carried funds or funds on your corpse. Banked funds stay at the Ledger. Check off this entry once you have found your nearest town bench."]
+			icon: { id: "cobblemon:healing_machine", count: 1 }
+			x: 4.0d
+			y: 3.0d
+			dependencies: ["39CBE16002000001"]
+			tasks: [{ id: "39CBE16002000109", type: "checkmark" }]
+		}
+		{
+			id: "39CBE1600200000A"
+			title: "Rooms that count"
+			description: ["Craft an MCA Blueprint with blue dye surrounded by eight paper. Stand in an enclosed room with a door and use the Blueprint. Use Add Structure to register the room, or Update Room after moving walls. Check the displayed room type and keep a clear route to each resident bed.", "", "Operators can reserve a private bedroom or guesthouse. Run /mca_home_exclusion add guest_house 100 63 200 112 75 214 in that dimension, using the two opposite corners of your own area. Use /mca_home_exclusion list to check it or /mca_home_exclusion remove guest_house to reopen it.", "", "The area blocks new MCA home assignments. Existing residents keep their beds and villagers can still walk through. Register a room or have an operator show you a reserved area."]
+			icon: { id: "mca:blueprint", count: 1 }
+			x: 2.0d
+			y: 3.0d
+			dependencies: ["39CBE16002000001"]
+			tasks: [{ id: "39CBE1600200010A", type: "checkmark" }]
+		}
+		{
+			id: "39CBE1600200000B"
+			title: "An evening at the tavern"
+			description: ["Visit a guild tavern, or make a Tavern Deed from paper, a sign and bread. Use the deed on open ground to claim a plot. Open the Construction Crate and deliver the listed building materials. Wait for the tavern to finish and open.", "", "Talk to a visiting adventurer and choose Recruit to build a roster. Keep food in the Expedition Supply Crate. Check the guild's room plans in the Construction Crate when you want to improve the tavern.", "", "Visit after sunset. While a nearby Overworld tavern is open, you can lie down and set your spawn. Enough players staying in bed can skip the rest of the night once it closes at midnight."]
+			icon: { id: "adventurersguild:tavern_deed", count: 1 }
+			x: 2.0d
+			y: 5.0d
+			dependencies: ["39CBE16002000001"]
+			tasks: [{ id: "39CBE1600200010B", type: "checkmark" }]
+		}
+		{
+			id: "39CBE1600200000C"
+			title: "Place a guild commission"
+			description: ["Use a Guild Ledger Stand at a finished, open tavern. If you need a stand, craft a Guild Ledger from a book, feather, ink sac and gold nugget. Put it above a stick and a row of three wooden slabs, then place the stand at the tavern.", "", "Sneak-use the stand with an empty hand. Pick an order and, if requested, put one example item in the sample slot. On the Party icon, left-click to add a member and right-click to remove one. Check the odds, rations and total with wages before clicking Pay. The guild charges carried Fieldmarks.", "", "Return to the same tavern when the party is back. Open the Spoils Barrel for the goods and report. A failed trip refunds part of the goods price there, while wages, fees and food stay spent."]
+			icon: { id: "adventurersguild:guild_ledger_stand", count: 1 }
+			x: 4.0d
+			y: 5.0d
+			dependencies: ["39CBE1600200000B"]
+			tasks: [{ id: "39CBE1600200010C", type: "advancement", advancement: "pastoralcompat:tavern/first_commission", criterion: "" }]
+		}
+		{
+			id: "39CBE1600200000D"
+			title: "Patterns worth keeping"
+			description: ["Look for plush patterns in libraries and expedition spoils. Bring a pattern, Thread, Fabric and Stuffing to a Sewing Machine. Three string in a column makes Thread. A square of nine string makes Fabric. Surround white wool with eight string for Stuffing. Take the plush from the output and save the reusable pattern.", "", "Check the Seamstress tab in Advancements for distinct common, uncommon and rare patterns. A tier-completion voucher lets you choose a rare plush. Hold the voucher and use /plushreward with Tab to choose a design.", "", "Unpick duplicates by putting two identical tracked Seamstress patterns and shears in separate crafting slots. You keep one pattern and the shears and get two string and one paper. Save a new design or sew a plush to finish."]
+			icon: { id: "pastoralcompat:plush_pattern", count: 1 }
+			x: 4.0d
+			y: 7.0d
+			dependencies: ["39CBE16002000001"]
+			tasks: [{ id: "39CBE1600200010D", type: "checkmark" }]
+		}
+	]
+}

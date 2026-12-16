@@ -63,7 +63,7 @@
 		{
 			id: "34010D9800000007"
 			title: "Tools for a trade"
-			description: ["Build a Forgeweave Part Builder. Use its guide and JEI to compare part materials for the job you need to do."]
+			description: ["Build a Forgeweave Part Builder to make parts from wood, stone and other workable materials. Craft the Forgeweave guide from a book and a Blank Pattern. Use the guide and JEI to compare part materials."]
 			x: 5.0d
 			y: 0.0d
 			tasks: [{ id: "34010D9800000107", type: "item", item: { id: "forgeweave:part_builder", count: 1 }, count: 1L }]
@@ -113,7 +113,7 @@
 		{
 			id: "34010D980000000D"
 			title: "An improvement with a purpose"
-			description: ["Use a Forgeweave Modifier Worktable and its recipes to choose an upgrade for a particular job. Set aside materials for a tool you can rely on."]
+			description: ["Apply modifiers at a Tool Station or Tool Forge. Try redstone for Haste or quartz for Sharpness.", "", "A Modifier Worktable removes a modifier level with a wet sponge or reorders modifiers with a compass. It can also change how modifiers look.", "", "Enchanting tables and enchanted books cannot enchant Forgeweave tools in this pack."]
 			x: 5.0d
 			y: 4.0d
 			dependencies: ["34010D9800000007"]
@@ -166,7 +166,7 @@
 		{
 			id: "34010D9800000013"
 			title: "The Woodsman's Axe"
-			description: ["Forge the Woodsman's Axe at a Tool Forge. Sneak and cut a wild tree at its foot: the whole trunk comes down and a sapling takes its place. Better head materials fell faster."]
+			description: ["Make a Woodsman's Axe at a Tool Forge. Cut one log at the foot of a suitable tree to fell it. Leave room for a new sapling. Use an ordinary axe to remove just one block. If the cut is refused, read the tool's message before trying again."]
 			x: 2.0d
 			y: 8.0d
 			tasks: [{ id: "34010D9800001301", type: "item", item: { id: "forgeweave:lumberaxe", count: 1 }, count: 1L }]

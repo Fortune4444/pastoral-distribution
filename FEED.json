@@ -1,6 +1,6 @@
 {
-  "release": "1.3.4",
-  "source_commit": "11415d2a1befb82b85498fe4bdcc35d61a408719",
+  "release": "1.3.5",
+  "source_commit": "2fcd9b519a04ebf0ee0fa68aad7b037b08324081",
   "feeds": {
     "standard": {
       "title": "Cobblemon Pastoral (Standard)",
@@ -8,9 +8,9 @@
         "minecraft": "1.21.1",
         "neoforge": "21.1.268"
       },
-      "index_sha256": "d30cf75e78af81fa1d41f00d4d648c2715db584af8eabee07341d80eed25412a",
+      "index_sha256": "7f020150f69e3fec424a232c3fb9aea4e1964bcfe6493540919a77ea9a982935",
       "remote_files": 171,
-      "hosted_files": 107,
+      "hosted_files": 112,
       "pack_path": "pack.toml",
       "prism_zip_sha256": "d6bf3d72671336879ac81c1fc43b65fcaafae1c2ca3f6a8b9a4481de354469d1"
     },
@@ -20,15 +20,11 @@
         "minecraft": "1.21.1",
         "neoforge": "21.1.268"
       },
-      "index_sha256": "27e320cd38c47ac43aec3cfa90798fc611948267afa07276f96d406c9b0460c4",
+      "index_sha256": "94cac7812053d141abd5e5092202ba9e34c965518b5f3461aac31692541d403b",
       "remote_files": 171,
-      "hosted_files": 107,
+      "hosted_files": 112,
       "pack_path": "hoofprint/pack.toml",
       "prism_zip_sha256": "3eba4e2089d63ff0aec809e5070743d25d449295fe75ad04e477ef564614b03e"
     }
-  },
-  "client_revision": "c05d7d6dff06d489487ab3d615cb432a21cc503b",
-  "client_changes": [
-    "Pastoral Blush for Halcyon, Photon and Complementary Reimagined"
-  ]
+  }
 }

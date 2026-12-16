@@ -11,7 +11,7 @@
 		{
 			id: "6B3324A34993122F"
 			title: "Dear Journal"
-			description: ["Every story starts somewhere. You can start with your usual skin. If you want to adjust your character, open MCA Destiny later.", "", "&7Tick the box to open your journal.&r"]
+			description: ["Every story starts somewhere. You can start with your usual skin. If you want to adjust your character, open MCA Destiny later.", "", "&7Tick the box to open your journal.&r", "", "Start in Forgeweave Workshop to cast your first tools. Working the Land, Life on the Road and Beyond the Village have optional lessons for your workshop, town and expeditions."]
 			x: 0.0d
 			y: 0.0d
 			tasks: [

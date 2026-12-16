@@ -1,0 +1,84 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "pastoral_expedition"
+	group: ""
+	icon: { id: "minecraft:compass", count: 1 }
+	id: "58DCE16003000000"
+	order_index: 7
+	quest_links: [ ]
+	title: "Beyond the Village"
+	quests: [
+		{
+			id: "58DCE16003000001"
+			title: "Plan a way home"
+			description: ["Before a long journey, mark your route and agree on a meeting point. Carry food, spare supplies and a way to navigate home. Leave room for what you find.", "", "In a group, agree who scouts, who carries spare supplies and who watches the retreat. Stay close enough to help one another, and turn back together when supplies run low."]
+			x: 0.0d
+			y: 0.0d
+			tasks: [{ id: "58DCE16003000011", type: "checkmark" }]
+		}
+		{
+			id: "58DCE16003000002"
+			title: "The ruined gateway"
+			description: ["A ruined gateway is a place to enter the Nether: repair its frame and light it. A new frame built elsewhere in the Overworld will not open the way.", "", "Before stepping through, mark the gateway and arrange a safe place to resupply. Keep enough food and equipment for the return, and leave together if the route becomes unsafe.", "", "Stay near your arrival while you get your bearings. If an ash warning appears, get under a low, solid roof promptly: the surge follows about six seconds later. Fire Resistance stops the burn, but cover also keeps the ash from blinding you. Build covered waypoints, carry spare potions and let a lookout call the retreat.", "", "Portals inside the Nether can take you back. An exit in the Overworld is not necessarily a gateway you can use to enter again, so record the gateway you found."]
+			x: 2.0d
+			y: 0.0d
+			dependencies: ["58DCE16003000001"]
+			tasks: [{ id: "58DCE16003000012", type: "checkmark" }]
+		}
+		{
+			id: "58DCE16003000003"
+			title: "A closed horizon"
+			description: ["The End is closed in this pack. Plan your expeditions around the places you can reach and the materials available there."]
+			x: 4.0d
+			y: 0.0d
+			dependencies: ["58DCE16003000002"]
+			tasks: [{ id: "58DCE16003000013", type: "checkmark" }]
+		}
+		{
+			id: "58DCE16003000004"
+			title: "Read the habitat"
+			description: ["Different places and times bring different Pokémon. Use your Pokédex and your own notes to plan a return visit rather than expecting every encounter at once.", "", "Try an eldergrove by day for Hatenna or return after dark for Morelull. Haunted forests draw different Pokémon at night. Rare encounters may take patience."]
+			x: 2.0d
+			y: 2.0d
+			dependencies: ["58DCE16003000001"]
+			tasks: [{ id: "58DCE16003000014", type: "checkmark" }]
+		}
+		{
+			id: "58DCE16003000005"
+			title: "Prepare for a challenge"
+			description: ["Train a varied party and carry medicine and spare balls before challenging trainers. An Explorer's Compass can lead you to an Electric Gym; its beginner trainer accepts challengers who have not joined a series.", "", "Legendary sites reward exploration. Record unusual shrines and return prepared rather than assuming a legendary encounter is guaranteed."]
+			x: 4.0d
+			y: 2.0d
+			dependencies: ["58DCE16003000004"]
+			tasks: [{ id: "58DCE16003000015", type: "checkmark" }]
+		}
+		{
+			id: "58DCE16003000006"
+			title: "A hungry aura"
+			description: ["If you are warned about a Hungry Aura Node, move away. It can pull through walls, fling you into a fall and break blocks. Walls alone are not reliable protection.", "", "Keep your distance while you locate the danger. A Thaumometer can help reveal nodes. Do not run back into the same pull to recover a body; plan a safer approach first."]
+			x: 2.0d
+			y: -2.0d
+			dependencies: ["58DCE16003000001"]
+			tasks: [{ id: "58DCE16003000016", type: "checkmark" }]
+		}
+		{
+			id: "58DCE16003000007"
+			title: "Recover and regroup"
+			description: ["Walking back to your corpse is free. If the route is dangerous, a courier can bring it back for a fee: in a town, sneak and use an empty hand on a Pokémon Center healing machine, then confirm.", "", "The courier looks for your corpse before charging. Payment comes from carried funds and your owned corpse, not a bank account. Regroup and resupply before setting out again."]
+			x: 4.0d
+			y: -2.0d
+			dependencies: ["58DCE16003000006"]
+			tasks: [{ id: "58DCE16003000017", type: "checkmark" }]
+		}
+		{
+			id: "58DCE16003000008"
+			title: "Materials for the road"
+			description: ["Use the Forgeweave guide and recipe viewer to plan each part before committing scarce materials. Different heads determine what a pick can mine; a material's name alone does not establish its mining tier.", "", "For advanced equipment, investigate Dragonstone, Pixiesteel, Elder Heartwood and Blossomheart. Their mining parts use the Hardcinder rung. Pixiesteel's plate craft makes two ingots for 500,000 mana. Check each current recipe and material page before committing resources."]
+			x: 6.0d
+			y: 2.0d
+			dependencies: ["58DCE16003000005"]
+			tasks: [{ id: "58DCE16003000018", type: "checkmark" }]
+		}
+	]
+}
