@@ -8,7 +8,7 @@
         "minecraft": "1.21.1",
         "neoforge": "21.1.268"
       },
-      "index_sha256": "50c283d0a60eab7273bbc3b4958c5c2a7105398896a0b5902b6174c8939c57f9",
+      "index_sha256": "d30cf75e78af81fa1d41f00d4d648c2715db584af8eabee07341d80eed25412a",
       "remote_files": 171,
       "hosted_files": 107,
       "pack_path": "pack.toml",
@@ -20,11 +20,15 @@
         "minecraft": "1.21.1",
         "neoforge": "21.1.268"
       },
-      "index_sha256": "91ba8dd09cde3b57f201d16d0720cad2a71d612a941219c45bbd115b0674a596",
+      "index_sha256": "27e320cd38c47ac43aec3cfa90798fc611948267afa07276f96d406c9b0460c4",
       "remote_files": 171,
       "hosted_files": 107,
       "pack_path": "hoofprint/pack.toml",
       "prism_zip_sha256": "3eba4e2089d63ff0aec809e5070743d25d449295fe75ad04e477ef564614b03e"
     }
-  }
+  },
+  "client_revision": "c05d7d6dff06d489487ab3d615cb432a21cc503b",
+  "client_changes": [
+    "Pastoral Blush for Halcyon, Photon and Complementary Reimagined"
+  ]
 }

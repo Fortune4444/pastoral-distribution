@@ -1049,7 +1049,7 @@ hash = "d9fc2df4f529986331f4c70b53f027c02c7b4022a7d49d92a3c133c0bfcd6426"
 
 [[files]]
 file = "mods/pastoralcompat-1.0.0.jar"
-hash = "e965801f6ffa9457d6cd0e7eaa930aaca2f40c347f53aaa5c88bc5d820f53e2e"
+hash = "13d0ee8e93a2c535c1440856ec6bdb1f600697538c084525f09546ba880e9c8e"
 
 [[files]]
 file = "mods/pastoralpatches-1.0.0.jar"
@@ -1273,12 +1273,12 @@ hash = "4abf82c1c0f10cd55942312f9a0ada0955afa2d3a94b98ce0ddcb7f4e4e87781"
 
 [[files]]
 file = "shaderpacks/ComplementaryReimagined_r5.10.zip"
-hash = "0408848f7dc913e4723f6ce50657dac9e52cdb9344e993dda8a2cbe4198c53a6"
+hash = "d19335238863ecf65f8333fdbced47fcbe8959edcc7ad6085f356af282668f92"
 
 [[files]]
 file = "shaderpacks/HalcyonV1.0.0.zip"
-hash = "7b515a65dc71798e1c9413e67a2e191be3c37f859c07ea9159a949ec06c0fa16"
+hash = "2ceb37986dceb517af5aa63445baa4666d5cb38b58f4451b9c4bd2e747f84c47"
 
 [[files]]
 file = "shaderpacks/photon_v1.4.zip"
-hash = "fddc3be0f6aec80c36523a75b493113dd51dad24ee9f760982594b2bac9c7eb8"
+hash = "e1b94b2ef225cd21d88e327f90a6e29707fa91ca4e2225a5cf699ccae49dc6ed"
