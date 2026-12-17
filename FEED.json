@@ -8,7 +8,7 @@
         "minecraft": "1.21.1",
         "neoforge": "21.1.268"
       },
-      "index_sha256": "d685c4a188a620b0477d3ad9220bb434b59a6ff290651f23a227ea75dc4e6493",
+      "index_sha256": "2f4e47dc49752d751b512fa735f419cf6dbad04e1b287d42656844e41fed6282",
       "remote_files": 171,
       "hosted_files": 112,
       "pack_path": "pack.toml",
@@ -20,11 +20,15 @@
         "minecraft": "1.21.1",
         "neoforge": "21.1.268"
       },
-      "index_sha256": "310dcc847d3fb1af7a7d198b344a8786a1272a303796c736f6e5062871121e6a",
+      "index_sha256": "900b600648b87da48d023a7980f9c1e6a4ee948bb98cb5fcacb4a30e43b18465",
       "remote_files": 171,
       "hosted_files": 112,
       "pack_path": "hoofprint/pack.toml",
       "prism_zip_sha256": "3eba4e2089d63ff0aec809e5070743d25d449295fe75ad04e477ef564614b03e"
     }
-  }
+  },
+  "client_revision": "e8fde6591c12c9796215b3ab46511ffaf50674f7",
+  "client_changes": [
+    "Supply the missing parent referenced by the Juno plush model."
+  ]
 }
