@@ -1069,11 +1069,11 @@ hash = "4a9e825164229dcad8ad3eb78c1975f67f4b0a4236c1418b1e15543e1b036d6e"
 
 [[files]]
 file = "mods/pastoralcompat-1.0.0.jar"
-hash = "f824d6324ef5b8b364d18d1d4cd9c71bd05fb4b9a9053c4ffdf7200abc5edf82"
+hash = "5c8ca28e0b2c16d69184c82201382c23e66371e6df3cfa9f7280b881e14f8200"
 
 [[files]]
 file = "mods/pastoralpatches-1.0.0.jar"
-hash = "01497dbd13fe18edc388ca05cfa6c43ad23ee98c84f4de8d74650e47d7450a85"
+hash = "57a3680550847065776893c21cb4f646bd424ba2eb6ca9a6bd3e54ba89a77c43"
 
 [[files]]
 file = "mods/pehkuiproportions-1.0.2-hf.jar.pw.toml"
