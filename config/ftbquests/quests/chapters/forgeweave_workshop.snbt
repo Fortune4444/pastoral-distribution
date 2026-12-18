@@ -12,12 +12,15 @@
 		{
 			id: "57CE95F4B0010001"
 			title: "A smith's notebook"
-			description: ["Make a Blank Pattern from planks and sticks. Read the Forgeweave guide you receive when you join. You can replace a lost copy by crafting a book with a Blank Pattern.", "", "Open Introduction → Your First Pickaxe. Claim the extra patterns for your first parts."]
+			description: ["Make a Blank Pattern from planks and sticks, then claim Materials and You and two extra patterns. Open the book to Introduction → Your First Pickaxe.", "", "You can also craft Materials and You from a book and a Blank Pattern."]
 			x: 0.0d
 			y: 0.0d
 			dependencies: ["6B3324A34993122F"]
 			tasks: [{ id: "57CE95F4B0010011", type: "item", item: { id: "forgeweave:pattern_blank", count: 1 }, count: 1L }]
-			rewards: [{ id: "57CE95F4B0010021", type: "item", item: { id: "forgeweave:pattern_blank", count: 2 } }]
+			rewards: [
+				{ id: "57CE95F4B0010021", type: "item", item: { id: "forgeweave:pattern_blank", count: 2 } }
+				{ id: "57CE95F4B0010022", type: "item", auto: "disabled", item: { id: "forgeweave:guide_book", count: 1 } }
+			]
 		}
 		{
 			id: "57CE95F4B0010002"

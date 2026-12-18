@@ -12,7 +12,7 @@
 		{
 			id: "39CBE16002000001"
 			title: "Get your bearings"
-			description: ["Open Antique Atlas with N and mark a settlement, a landing place or a crossing you can recognize on the way home.", "", "This chapter is optional. Follow the branches that suit your next trip, your town or your workshop."]
+			description: ["Open your map using Open Atlas in Antique Edition (N by default) or Open Map Screen in Hoofprint Edition. Find a place you recognize on your route.", "", "Open Field Cartography to start marking routes and making paper charts. Or follow a branch here for your next trip, town or workshop."]
 			icon: { id: "minecraft:compass", count: 1 }
 			x: 0.0d
 			y: 0.0d
@@ -100,7 +100,7 @@
 		{
 			id: "39CBE1600200000A"
 			title: "Rooms that count"
-			description: ["Craft an MCA Blueprint with blue dye surrounded by eight paper. Stand in an enclosed room with a door and use the Blueprint. Use Add Structure to register the room, or Update Room after moving walls. Check the displayed room type and keep a clear route to each resident bed.", "", "Operators can reserve a private bedroom or guesthouse. Run /mca_home_exclusion add guest_house 100 63 200 112 75 214 in that dimension, using the two opposite corners of your own area. Use /mca_home_exclusion list to check it or /mca_home_exclusion remove guest_house to reopen it.", "", "The area blocks new MCA home assignments. Existing residents keep their beds and villagers can still walk through. Register a room or have an operator show you a reserved area."]
+			description: ["Craft an MCA Blueprint with blue dye surrounded by eight paper. Stand in an enclosed room with a door and use the Blueprint. Use Add Structure to register the room, or Update Room after moving walls. Check the displayed room type and keep a clear route to each resident bed.", "", "Operators can reserve a private bedroom or guesthouse. Run /mca_home_exclusion add guest_house 100 63 200 112 75 214 in that dimension, using the two opposite corners of your own area. Use /mca_home_exclusion list to check it or /mca_home_exclusion remove guest_house to reopen it.", "", "The area blocks new MCA home assignments. Existing residents keep their beds and villagers can still walk through. Register a room or have an operator show you a reserved area.", "", "For automatic residence, MCA must recognize at least three structures and find beds in at least two distinct eligible buildings. Several beds or rooms in one house count as one building. Allow time for automatic building scans and home searches.", "", "Use a villager's Set Home interaction for a deliberate assignment at a small homestead. Private exclusions still block automatic assignments, and current residents keep their homes."]
 			icon: { id: "mca:blueprint", count: 1 }
 			x: 2.0d
 			y: 3.0d

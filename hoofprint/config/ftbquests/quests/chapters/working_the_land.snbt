@@ -47,7 +47,7 @@
 		{
 			id: "37AEDE1601000005"
 			title: "Cut with care"
-			description: ["Use Forgeweave's Woodsman's Axe or Botania's Terra Truncator at the foot of a suitable tree to fell it. For a single log, use an ordinary axe or crouch with the Terra Truncator. If a cut is refused, follow the tool's message and check the trunk and nearby builds."]
+			description: ["Use Forgeweave's Woodsman's Axe or Botania's Terra Truncator at the foot of a suitable tree to fell it. The Woodsman's Axe grows with its mining tier: Wood 64 logs, Stone 96, Iron 160, Diamond 256, Netherite 384, Hardcinder 512, Warspar 1,024 and Resonite 2,048. Later tiers can also fell wider and taller trunks. For a single log, use an ordinary axe or crouch with the Terra Truncator. If a cut is refused, follow the tool's message and check the trunk and nearby builds. Pick the leaves you want before the trunk comes down."]
 			x: 8.0d
 			y: 0.0d
 			dependencies: ["37AEDE1601000001"]

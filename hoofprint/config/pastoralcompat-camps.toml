@@ -1,0 +1,16 @@
+#Chance that a newly generated roadside camp has one visitor.
+# Default: 0.2
+# Range: 0.0 ~ 1.0
+campVisitorChance = 0.08
+# Default: 40
+# Range: 0 ~ 1000
+mcaVillagerWeight = 40
+# Default: 20
+# Range: 0 ~ 1000
+wanderingTraderWeight = 20
+# Default: 25
+# Range: 0 ~ 1000
+rctTrainerWeight = 25
+# Default: 15
+# Range: 0 ~ 1000
+pillagerWeight = 15

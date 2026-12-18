@@ -47,7 +47,7 @@
 		{
 			id: "58DCE16003000005"
 			title: "Prepare for a challenge"
-			description: ["Train a varied party and carry medicine and spare balls before challenging trainers. An Explorer's Compass can lead you to an Electric Gym; its beginner trainer accepts challengers who have not joined a series.", "", "Legendary sites reward exploration. Record unusual shrines and return prepared rather than assuming a legendary encounter is guaranteed."]
+			description: ["Train a varied party and carry medicine and spare balls before challenging trainers. An Explorer's Compass can lead you to an Electric Gym; its beginner trainer accepts challengers who have not joined a series.", "", "Legendary sites reward exploration. Record unusual shrines and return prepared rather than assuming a legendary encounter is guaranteed.", "", "A pillager outpost may be claimed after its garrison is defeated. Place a non-ominous banner on the outpost grounds, then sneak and use your empty main hand on that banner. The outpost's defenders will no longer respawn after a successful claim."]
 			x: 4.0d
 			y: 2.0d
 			dependencies: ["58DCE16003000004"]

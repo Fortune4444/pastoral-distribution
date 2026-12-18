@@ -158,7 +158,7 @@
   "taxesFactor": 0.5,
   "taxSeason": 504000,
   "marriageChancePerMinute": 0.05,
-  "adventurerAtInnChancePerMinute": 0.05,
+  "adventurerAtInnChancePerMinute": 0.02,
   "adventurerStayTime": 144000,
   "villagerProcreationChancePerMinute": 0.05,
   "bountyHunterInterval": 48000,

@@ -50,7 +50,7 @@ hash = "119033b273474877fd521e8f84e910f12bf209120f4c36f460ec9a02a3e5ebb2"
 
 [[files]]
 file = "config/bettercaravans-common.toml"
-hash = "70b66b228b26a3bc05165d4fa95b3c91b90431e3bbd73ae9905ec88658e9c2f9"
+hash = "b163fb774b5521682951bbf093f52be4466a27367e3501c558f7c6d35f105ff4"
 
 [[files]]
 file = "config/bountiful/bountiful.json"
@@ -58,7 +58,7 @@ hash = "6c1082e93db62561b7f01f1aae621d84a9e50d5fa0e7f8be3285677d99b14586"
 
 [[files]]
 file = "config/cobblemon/main.json"
-hash = "7284302d6f81bd6ba090f5e68a3b8a687c2bde518ee82b6a1cd14bd3af2067b6"
+hash = "012749e717ce9a192a70a474a044facde6a816ad3ed87b4bb308e3252445e0b9"
 
 [[files]]
 file = "config/cobblemon_conditional_riding.json"
@@ -122,11 +122,15 @@ hash = "4a2a8b5770c83511715fbbbb93b96befbd8ca6ae5a3d6fbf1c2e79038f4e68ee"
 
 [[files]]
 file = "config/forgeweave/general-server.toml"
-hash = "59fe0559a5ba96f40a31f510670fd950ff07c559f04320ad492c64860d288628"
+hash = "6cd6c8afe5d21f1a9c207ecaf9d6f06aa34b8f41bb89b85249029852c88b1a4f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/country_life.snbt"
 hash = "69e77e0c40c993b254aa18c883d89d7c4008574a26cff2ddae496bc33f1e851e"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/field_cartography.snbt"
+hash = "e8b0dbb10005e320ef94d068bb0636db49ae60d02988abb7351528864fc56f83"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/first_steps.snbt"
@@ -134,19 +138,19 @@ hash = "78d7c4cfee81737d4f2a8a8996673587afaf24886e4655748557b9eb4f008d6c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/forgeweave_workshop.snbt"
-hash = "9ac1ee28b2ca18fda21971c09f8299f162e4d8b3ecca1da4b2ce7c77eb5545d1"
+hash = "5d6fa76e3794714e5ebe98a045f1fe696aefc8a700a0ca43284f6650182da8cb"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/livelihood_milestones.snbt"
-hash = "ff1e668e7d7ca4fca62f9fa7a25a1217e3c9e2178c2879b717999d3ca218e77f"
+hash = "f34dd9cc0c437bad9d1ed6c2d8aa3b4ae788d2acce75cfb02fc24c053fad0c35"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/pastoral_expedition.snbt"
-hash = "c70d6bfa5521f33a92c639c6bc2d08dc845d5a94441f6e1d5e4b3aa42a1e0daf"
+hash = "6416a31b6cfccd8b7c6ead68e6715563f8ef0dde189b72177d1e72cbea1f4023"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/pastoral_road_guide.snbt"
-hash = "adcf5cc133d8913439a7cf2a997a0c3507c41fc72e03c8530f70b587576605ee"
+hash = "12929f3329de68e759b92901f485ca8e28957a2e8c352424846ded5047c5d18d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/plush_collection.snbt"
@@ -154,7 +158,7 @@ hash = "69aaf8be01781ba7203e021080b0a929bd5c586402ce64d352bd610c89017cc5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/working_the_land.snbt"
-hash = "ae674db6d591123fefe26d56766371a952d559f613c16a4c4494069f7089060e"
+hash = "94d355f76e65dbacd783e29dc27487e61b9f20510c84d7c429773910ac65f8dc"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -182,7 +186,7 @@ hash = "ac89761c66f3f0635cd1a1b700d8ce527f9ee66349cea2c2eaf72fc35dbce659"
 
 [[files]]
 file = "config/mca.json"
-hash = "0d8dda57a589862c307265eea36db5dfc0e037bdd09d86f3d5292d3daeac4346"
+hash = "8ad2e8124876a2bf502fe4d6438bf6115c6d0bbc06417c45b97fc6873e46ce02"
 
 [[files]]
 file = "config/mcaquests-common.toml"
@@ -209,6 +213,10 @@ file = "config/obscuras_storage-server.toml"
 hash = "3c9c5f8cdd16348b39d618f23641b163c0522b21dd494edcd6e7ed57e335b9b2"
 
 [[files]]
+file = "config/pastoralcompat-camps.toml"
+hash = "edac2992600d077157405edb040ef7a26ec167c39cbee5ca9ecbac1a34ed0df3"
+
+[[files]]
 file = "config/pokework-common.toml"
 hash = "660215c6fdd92713acc7dd42fa468a714c9b1c6c6d659ee769e975375a117c4a"
 
@@ -218,7 +226,7 @@ hash = "a4effeb9a5a0a9db273d7d960f722521e9a174fab1c643c7598d683acdcc56dd"
 
 [[files]]
 file = "config/rctmod-server.toml"
-hash = "7ae05295de12218906c9d32dcc31b958488288cf21c20afde9b58d419528300e"
+hash = "9dc5c4dd06253f83e284ea46f2d8ccf88f5f1b8052c907ef753b6f90cc1509a7"
 
 [[files]]
 file = "config/roadweaver/roadweaver.json"
@@ -227,6 +235,10 @@ hash = "7f421d87daaa0463ba9ad19f0ac6aa7e884ff02d196fd4aa52e05b86ef14cafa"
 [[files]]
 file = "config/roadweaver/structure_selection.json"
 hash = "901a80140c5f1eb90219d2d6ecd45d8c9564487ad71e9e690b85ff14458a7913"
+
+[[files]]
+file = "config/servercore/config.yml"
+hash = "b5d52beeea24a4327e9fb8954fccc4932b155a048dd05800da259feb33eca646"
 
 [[files]]
 file = "config/solcarrot-server.toml"
@@ -1065,15 +1077,15 @@ metafile = true
 
 [[files]]
 file = "mods/pastoralbiomes-1.0.0.jar"
-hash = "4a9e825164229dcad8ad3eb78c1975f67f4b0a4236c1418b1e15543e1b036d6e"
+hash = "b9aa022f43c9038f6dc4b9b5e8abec7556ca99450f936bdb0aeddb4d57e7306a"
 
 [[files]]
 file = "mods/pastoralcompat-1.0.0.jar"
-hash = "5c8ca28e0b2c16d69184c82201382c23e66371e6df3cfa9f7280b881e14f8200"
+hash = "07e3bc030d1cda3c0d8c0f86e7137a1f13b07e83d6115fe0ae2c602e453b89ed"
 
 [[files]]
 file = "mods/pastoralpatches-1.0.0.jar"
-hash = "803eb364244bf4df3e3d6e94e181d6043b2797575b7af505957b8e4910b71b84"
+hash = "11126106c2c2022091952f6de2f60266c6a3e9bd1e5fc99da3f9704829c252de"
 
 [[files]]
 file = "mods/pehkuiproportions-1.0.2-hf.jar.pw.toml"

@@ -1,6 +1,6 @@
 [Spawning]
-min_spawn_delay_seconds = 300
-max_spawn_delay_seconds = 600
+min_spawn_delay_seconds = 900
+max_spawn_delay_seconds = 1800
 # Counted in game ticks (24000 a day). The pack day is 60 minutes (pastoralcompat-time.toml dayTimePerTick = 0.333333,
 # so 72000 ticks), so 12 keeps four world days. If dayTimePerTick changes, use 4 / dayTimePerTick.
 caravan_lifespan_days = 12

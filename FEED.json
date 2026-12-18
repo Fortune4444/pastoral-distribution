@@ -1,6 +1,6 @@
 {
-  "release": "1.3.6",
-  "source_commit": "8303d09a142a9240ab273b95e5f7905e3406623d",
+  "release": "1.3.7",
+  "source_commit": "7330b50f8b74b1835cbb770a511c825c71ac5526",
   "feeds": {
     "standard": {
       "title": "Cobblemon Pastoral (Standard)",
@@ -8,9 +8,9 @@
         "minecraft": "1.21.1",
         "neoforge": "21.1.268"
       },
-      "index_sha256": "2f4e47dc49752d751b512fa735f419cf6dbad04e1b287d42656844e41fed6282",
+      "index_sha256": "59ad99c1b60531052272b5e872629c520ee1a75ba7052bd6d649cb49dc89b9a0",
       "remote_files": 171,
-      "hosted_files": 112,
+      "hosted_files": 115,
       "pack_path": "pack.toml",
       "prism_zip_sha256": "d6bf3d72671336879ac81c1fc43b65fcaafae1c2ca3f6a8b9a4481de354469d1"
     },
@@ -20,15 +20,11 @@
         "minecraft": "1.21.1",
         "neoforge": "21.1.268"
       },
-      "index_sha256": "900b600648b87da48d023a7980f9c1e6a4ee948bb98cb5fcacb4a30e43b18465",
+      "index_sha256": "fba4660dd961a59e1147c4371d4b82cfd3b8b6872f1cf00e59c3c6abb787ded4",
       "remote_files": 171,
-      "hosted_files": 112,
+      "hosted_files": 115,
       "pack_path": "hoofprint/pack.toml",
       "prism_zip_sha256": "3eba4e2089d63ff0aec809e5070743d25d449295fe75ad04e477ef564614b03e"
     }
-  },
-  "client_revision": "e8fde6591c12c9796215b3ab46511ffaf50674f7",
-  "client_changes": [
-    "Supply the missing parent referenced by the Juno plush model."
-  ]
+  }
 }
