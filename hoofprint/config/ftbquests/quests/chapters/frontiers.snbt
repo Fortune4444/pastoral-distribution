@@ -1,0 +1,461 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "frontiers"
+	group: ""
+	icon: { id: "minecraft:crying_obsidian", count: 1 }
+	id: "57CF000000000000"
+	order_index: 9
+	quest_links: [
+		{ id: "57CF00000000002E", linked_quest: "57CE95F4B0010007", x: 2.0d, y: 8.0d }
+	]
+	title: "Frontiers"
+	quests: [
+		{
+			id: "57CF000000000001"
+			title: "The ruined gateway"
+			description: ["Somewhere above ground stands an old frame of black glass, half fallen. Find one and remember where it is. It is the only way into the Nether."]
+			x: 0.0d
+			y: 0.0d
+			tasks: [{ id: "57CF000000000002", type: "advancement", advancement: "pastoralcompat:frontier/gateway_found", criterion: "" }]
+			rewards: [{ id: "57CF000000000003", type: "item", item: { id: "numismatics:cog", count: 1 } }]
+		}
+		{
+			id: "57CF000000000004"
+			title: "Corrow's Survey"
+			description: ["A surveyor named Ines Corrow charted this country and never came back. Her leaves lie in old chests. Each one tells you something true."]
+			x: 2.0d
+			y: 0.0d
+			tasks: [{ id: "57CF000000000005", type: "advancement", advancement: "pastoralcompat:frontier/first_leaf", criterion: "" }]
+			rewards: [{ id: "57CF000000000006", type: "item", item: { id: "numismatics:bevel", count: 4 } }]
+		}
+		{
+			id: "57CF000000000007"
+			title: "Where legends stood"
+			description: ["Some places were built for a single Pokémon. Find one."]
+			x: 4.0d
+			y: 0.0d
+			tasks: [{ id: "57CF000000000008", type: "advancement", advancement: "pastoralcompat:frontier/legendary_site", criterion: "" }]
+			rewards: [{ id: "57CF000000000009", type: "item", item: { id: "numismatics:cog", count: 3 } }]
+		}
+		{
+			id: "57CF00000000000A"
+			title: "Under lock and key"
+			description: ["Copper halls lie under the hills. Earn a key and open a vault."]
+			x: 0.0d
+			y: 2.0d
+			tasks: [{ id: "57CF00000000000B", type: "advancement", advancement: "minecraft:adventure/under_lock_and_key", criterion: "" }]
+			rewards: [{ id: "57CF00000000000C", type: "item", item: { id: "numismatics:cog", count: 1 } }]
+		}
+		{
+			id: "57CF00000000000D"
+			title: "Something lives down here"
+			description: ["Not every cellar is empty. Find a place underground that someone still holds."]
+			x: 2.0d
+			y: 2.0d
+			tasks: [{ id: "57CF00000000000E", type: "advancement", advancement: "pastoralcompat:frontier/dungeon_below", criterion: "" }]
+			rewards: [{ id: "57CF00000000000F", type: "item", item: { id: "numismatics:cog", count: 1 } }]
+		}
+		{
+			id: "57CF000000000010"
+			title: "Fallen star"
+			description: ["Starfall sits high in the mountains, far above the other ores. Cast an ingot."]
+			x: 4.0d
+			y: 2.0d
+			tasks: [{ id: "57CF000000000011", type: "item", item: { id: "forgeweave:starfall_stone_ingot", count: 1 }, count: 1L }]
+			rewards: [{ id: "57CF000000000012", type: "item", item: { id: "numismatics:bevel", count: 4 } }]
+		}
+		{
+			id: "57CF000000000013"
+			title: "Diamonds"
+			description: ["A diamond-grade pick cuts every ore in this world and the next. Find diamonds first."]
+			x: 6.0d
+			y: 2.0d
+			tasks: [{ id: "57CF000000000014", type: "advancement", advancement: "minecraft:story/mine_diamond", criterion: "" }]
+			rewards: [{ id: "57CF000000000015", type: "item", item: { id: "numismatics:bevel", count: 4 } }]
+		}
+		{
+			id: "57CF000000000016"
+			title: "Kindle a Blaze Burner"
+			description: ["An Empty Blaze Burner and eight blaze powder make a lit one. Fire Pokémon drop the powder. A burner under a basin makes brass. A live blaze caught in the Nether fills a burner for nothing."]
+			x: 8.0d
+			y: 2.0d
+			tasks: [{ id: "57CF000000000017", type: "item", item: { id: "create:blaze_burner", count: 1 }, count: 1L }]
+			rewards: [{ id: "57CF000000000018", type: "item", item: { id: "numismatics:cog", count: 3 } }]
+		}
+		{
+			id: "57CF000000000019"
+			title: "Below the stone line"
+			description: ["Hardcinder lies where the stone turns dark. Things hit harder the deeper you go."]
+			x: 0.0d
+			y: 4.0d
+			dependencies: ["57CF000000000013"]
+			tasks: [{ id: "57CF00000000001A", type: "item", item: { id: "forgeweave:hardcinder_ingot", count: 1 }, count: 1L }]
+			rewards: [{ id: "57CF00000000001B", type: "item", item: { id: "numismatics:bevel", count: 4 } }]
+		}
+		{
+			id: "57CF00000000001C"
+			title: "The humming rock"
+			description: ["Resonite sits near the bottom of the world. Nothing mines better."]
+			x: 2.0d
+			y: 4.0d
+			dependencies: ["57CF000000000019"]
+			tasks: [{ id: "57CF00000000001D", type: "item", item: { id: "forgeweave:resonite_ingot", count: 1 }, count: 1L }]
+			rewards: [{ id: "57CF00000000001E", type: "item", item: { id: "numismatics:bevel", count: 4 } }]
+		}
+		{
+			id: "57CF00000000001F"
+			title: "The door that stays shut"
+			description: ["Deep halls of fitted stone hold a ring of twelve sockets. Go and look at it."]
+			x: 4.0d
+			y: 4.0d
+			tasks: [{ id: "57CF000000000020", type: "advancement", advancement: "pastoralcompat:frontier/stronghold", criterion: "" }]
+			rewards: [{ id: "57CF000000000021", type: "item", item: { id: "numismatics:cog", count: 1 } }]
+		}
+		{
+			id: "57CF000000000022"
+			title: "The city below"
+			description: ["Under the deepest dark there is a city. Pack wool, and walk softly."]
+			x: 6.0d
+			y: 4.0d
+			tasks: [{ id: "57CF000000000023", type: "advancement", advancement: "pastoralcompat:frontier/ancient_city", criterion: "" }]
+			rewards: [{ id: "57CF000000000024", type: "item", item: { id: "numismatics:cog", count: 1 } }]
+		}
+		{
+			id: "57CF000000000025"
+			title: "What they kept"
+			description: ["Carry one relic of the lost country out of a city or the old halls."]
+			x: 6.0d
+			y: 5.5d
+			dependencies: ["57CF000000000022"]
+			tasks: [{ id: "57CF000000000026", type: "advancement", advancement: "pastoralcompat:frontier/relic", criterion: "" }]
+			rewards: [{ id: "57CF000000000027", type: "item", item: { id: "numismatics:bevel", count: 4 } }]
+		}
+		{
+			id: "57CF000000000028"
+			title: "Echo in the metal"
+			description: ["An Echo Shard melts into Deepalloy. Dreadalloy and Mendstone both need it."]
+			x: 8.0d
+			y: 4.0d
+			dependencies: ["57CF000000000022"]
+			tasks: [{ id: "57CF000000000029", type: "item", item: { id: "minecraft:echo_shard", count: 1 }, count: 1L }]
+			rewards: [{ id: "57CF00000000002A", type: "item", item: { id: "numismatics:bevel", count: 4 } }]
+		}
+		{
+			id: "57CF00000000002B"
+			title: "Through the frame"
+			description: ["Mend a ruined gateway with obsidian and light it. A portal you build inside only leads home."]
+			x: 0.0d
+			y: 8.0d
+			dependencies: ["57CF000000000001"]
+			tasks: [{ id: "57CF00000000002C", type: "advancement", advancement: "minecraft:story/enter_the_nether", criterion: "" }]
+			rewards: [{ id: "57CF00000000002D", type: "item", item: { id: "numismatics:cog", count: 1 } }]
+		}
+		{
+			id: "57CF00000000002F"
+			title: "The third hearth"
+			description: ["Four bottles of dragon's breath poured on a Nether Core make an End Core. It returns 2.5 ingots per ore."]
+			x: 10.0d
+			y: 4.0d
+			dependencies: ["57CE95F4B0010007"]
+			tasks: [{ id: "57CF000000000030", type: "item", item: { id: "forgeweave:end_core", count: 1 }, count: 1L }]
+			rewards: [{ id: "57CF000000000031", type: "item", item: { id: "numismatics:bevel", count: 4 } }]
+		}
+		{
+			id: "57CF000000000032"
+			title: "The warden's blood"
+			description: ["Two buckets of deep blood on an End Core make a Deep Core. Only a warden bleeds it."]
+			x: 12.0d
+			y: 4.0d
+			dependencies: ["57CF00000000002F"]
+			tasks: [{ id: "57CF000000000033", type: "item", item: { id: "forgeweave:deep_core", count: 1 }, count: 1L }]
+			rewards: [{ id: "57CF000000000034", type: "item", item: { id: "numismatics:cog", count: 3 } }]
+		}
+		{
+			id: "57CF000000000035"
+			title: "Weather the ash"
+			description: ["Ash storms are rare and you get a minute's warning. Get under a solid roof and hold it. Fire Resistance stops the burns. Something hunts in every storm."]
+			x: 0.0d
+			y: 10.0d
+			dependencies: ["57CF00000000002B"]
+			tasks: [{ id: "57CF000000000036", type: "advancement", advancement: "pastoralcompat:frontier/weathered_ash", criterion: "" }]
+			rewards: [{ id: "57CF000000000037", type: "item", item: { id: "numismatics:cog", count: 1 } }]
+		}
+		{
+			id: "57CF000000000038"
+			title: "A foothold"
+			description: ["Build a roofed room and charge a Respawn Anchor in it. If you fall with no anchor, you wake at home."]
+			x: 2.0d
+			y: 10.0d
+			dependencies: ["57CF00000000002B"]
+			tasks: [{ id: "57CF000000000039", type: "advancement", advancement: "minecraft:nether/charge_respawn_anchor", criterion: "" }]
+			rewards: [{ id: "57CF00000000003A", type: "item", item: { id: "numismatics:bevel", count: 4 } }]
+		}
+		{
+			id: "57CF00000000003B"
+			title: "Hotter still"
+			description: ["Soul Blazes burn in the Blue Fortress. Their powder goes into a Blaze Cake, and a cake makes a burner count double."]
+			x: 4.0d
+			y: 8.0d
+			dependencies: ["57CF000000000016"]
+			tasks: [{ id: "57CF00000000003C", type: "item", item: { id: "create:blaze_cake", count: 1 }, count: 1L }]
+			rewards: [{ id: "57CF00000000003D", type: "item", item: { id: "numismatics:bevel", count: 4 } }]
+		}
+		{
+			id: "57CF00000000003E"
+			title: "War pigs"
+			description: ["Bastions guard the smith's secret. Take a Netherite Upgrade from one."]
+			x: 4.0d
+			y: 10.0d
+			dependencies: ["57CF00000000002B"]
+			tasks: [{ id: "57CF00000000003F", type: "item", item: { id: "minecraft:netherite_upgrade_smithing_template", count: 1 }, count: 1L }]
+			rewards: [{ id: "57CF000000000040", type: "item", item: { id: "numismatics:bevel", count: 4 } }]
+		}
+		{
+			id: "57CF000000000041"
+			title: "The castle in the ash"
+			description: ["A castle stands in the Ash Barrens. Take it."]
+			x: 6.0d
+			y: 8.0d
+			dependencies: ["57CF00000000002B"]
+			tasks: [{ id: "57CF000000000042", type: "advancement", advancement: "incendium:ash_barrens/conquer_castle", criterion: "" }]
+			rewards: [{ id: "57CF000000000043", type: "item", item: { id: "numismatics:cog", count: 1 } }]
+		}
+		{
+			id: "57CF000000000044"
+			title: "The sanctum's vault"
+			description: ["A sanctum lies on the Quartz Flats. Open its vault."]
+			x: 6.0d
+			y: 9.5d
+			dependencies: ["57CF00000000002B"]
+			tasks: [{ id: "57CF000000000045", type: "advancement", advancement: "incendium:quartz_flats/sanctum/vault_hunter", criterion: "" }]
+			rewards: [{ id: "57CF000000000046", type: "item", item: { id: "numismatics:cog", count: 1 } }]
+		}
+		{
+			id: "57CF000000000047"
+			title: "The pipeline's sentry"
+			description: ["A pipeline runs under the Infernal Dunes. Break its sentry."]
+			x: 6.0d
+			y: 11.0d
+			dependencies: ["57CF00000000002B"]
+			tasks: [{ id: "57CF000000000048", type: "advancement", advancement: "incendium:infernal_dunes/pipeline/kill_sentry", criterion: "" }]
+			rewards: [{ id: "57CF000000000049", type: "item", item: { id: "numismatics:cog", count: 1 } }]
+		}
+		{
+			id: "57CF00000000004A"
+			title: "A great work falls"
+			description: ["One of the three great works is yours.", "", "&7Tick the box when you have done it.&r"]
+			x: 8.0d
+			y: 9.5d
+			dependencies: ["57CF000000000041", "57CF000000000044", "57CF000000000047"]
+			min_required_dependencies: 1
+			tasks: [{ id: "57CF00000000004B", type: "checkmark" }]
+			rewards: [{ id: "57CF00000000004C", type: "item", item: { id: "numismatics:cog", count: 3 } }]
+		}
+		{
+			id: "57CF00000000004D"
+			title: "Finished metal"
+			description: ["The Nether's metals finish what the deep began. Cast Dreadalloy, Riftalloy, Glowveil, Sunsteel, Mendstone or Embercast."]
+			x: 10.0d
+			y: 8.0d
+			dependencies: ["57CF000000000019"]
+			tasks: [{ id: "57CF00000000004E", type: "advancement", advancement: "pastoralcompat:frontier/top_alloy", criterion: "" }]
+			rewards: [{ id: "57CF00000000004F", type: "item", item: { id: "numismatics:bevel", count: 4 } }]
+		}
+		{
+			id: "57CF000000000050"
+			title: "A light over the town"
+			description: ["Three wither skulls, and the fight that follows, make a beacon. Raise one where everyone can see it."]
+			x: 10.0d
+			y: 10.0d
+			dependencies: ["57CF00000000002B"]
+			tasks: [{ id: "57CF000000000051", type: "advancement", advancement: "minecraft:nether/create_beacon", criterion: "" }]
+			rewards: [{ id: "57CF000000000052", type: "item", item: { id: "numismatics:cog", count: 3 } }]
+		}
+		{
+			id: "57CF000000000053"
+			title: "The Outer Lands"
+			description: ["A standing obelisk answers study. Step through."]
+			x: 0.0d
+			y: 13.0d
+			tasks: [{ id: "57CF000000000054", type: "advancement", advancement: "pastoralcompat:frontier/outer_lands", criterion: "" }]
+			rewards: [{ id: "57CF000000000055", type: "item", item: { id: "numismatics:cog", count: 1 } }]
+		}
+		{
+			id: "57CF000000000056"
+			title: "The pit they dug"
+			description: ["Blood opens its own road. Take it."]
+			x: 2.0d
+			y: 13.0d
+			tasks: [{ id: "57CF000000000057", type: "advancement", advancement: "pastoralcompat:frontier/blood_dungeon", criterion: "" }]
+			rewards: [{ id: "57CF000000000058", type: "item", item: { id: "numismatics:cog", count: 1 } }]
+		}
+		{
+			id: "57CF000000000059"
+			title: "Where legends went"
+			description: ["Follow a legend through its own door."]
+			x: 4.0d
+			y: 13.0d
+			tasks: [{ id: "57CF00000000005A", type: "advancement", advancement: "pastoralcompat:frontier/legend_realm", criterion: "" }]
+			rewards: [{ id: "57CF00000000005B", type: "item", item: { id: "numismatics:cog", count: 3 } }]
+		}
+		{
+			id: "57CF00000000005C"
+			title: "Leaf 1"
+			description: ["Found."]
+			x: 0.0d
+			y: 15.0d
+			tasks: [{ id: "57CF00000000005D", type: "advancement", advancement: "pastoralcompat:frontier/leaf_1", criterion: "" }]
+			rewards: [{ id: "57CF00000000005E", type: "item", item: { id: "numismatics:bevel", count: 4 } }]
+		}
+		{
+			id: "57CF00000000005F"
+			title: "Leaf 2"
+			description: ["Found."]
+			x: 1.5d
+			y: 15.0d
+			tasks: [{ id: "57CF000000000060", type: "advancement", advancement: "pastoralcompat:frontier/leaf_2", criterion: "" }]
+			rewards: [{ id: "57CF000000000061", type: "item", item: { id: "numismatics:bevel", count: 4 } }]
+		}
+		{
+			id: "57CF000000000062"
+			title: "Leaf 3"
+			description: ["Found."]
+			x: 3.0d
+			y: 15.0d
+			tasks: [{ id: "57CF000000000063", type: "advancement", advancement: "pastoralcompat:frontier/leaf_3", criterion: "" }]
+			rewards: [{ id: "57CF000000000064", type: "item", item: { id: "numismatics:bevel", count: 4 } }]
+		}
+		{
+			id: "57CF000000000065"
+			title: "Leaf 4"
+			description: ["Found."]
+			x: 4.5d
+			y: 15.0d
+			tasks: [{ id: "57CF000000000066", type: "advancement", advancement: "pastoralcompat:frontier/leaf_4", criterion: "" }]
+			rewards: [{ id: "57CF000000000067", type: "item", item: { id: "numismatics:bevel", count: 4 } }]
+		}
+		{
+			id: "57CF000000000068"
+			title: "Leaf 5"
+			description: ["Found."]
+			x: 6.0d
+			y: 15.0d
+			tasks: [{ id: "57CF000000000069", type: "advancement", advancement: "pastoralcompat:frontier/leaf_5", criterion: "" }]
+			rewards: [{ id: "57CF00000000006A", type: "item", item: { id: "numismatics:bevel", count: 4 } }]
+		}
+		{
+			id: "57CF00000000006B"
+			title: "Leaf 6"
+			description: ["Found."]
+			x: 7.5d
+			y: 15.0d
+			tasks: [{ id: "57CF00000000006C", type: "advancement", advancement: "pastoralcompat:frontier/leaf_6", criterion: "" }]
+			rewards: [{ id: "57CF00000000006D", type: "item", item: { id: "numismatics:bevel", count: 4 } }]
+		}
+		{
+			id: "57CF00000000006E"
+			title: "Leaf 7"
+			description: ["Found."]
+			x: 9.0d
+			y: 15.0d
+			tasks: [{ id: "57CF00000000006F", type: "advancement", advancement: "pastoralcompat:frontier/leaf_7", criterion: "" }]
+			rewards: [{ id: "57CF000000000070", type: "item", item: { id: "numismatics:bevel", count: 4 } }]
+		}
+		{
+			id: "57CF000000000071"
+			title: "Leaf 8"
+			description: ["Found."]
+			x: 0.0d
+			y: 16.5d
+			tasks: [{ id: "57CF000000000072", type: "advancement", advancement: "pastoralcompat:frontier/leaf_8", criterion: "" }]
+			rewards: [{ id: "57CF000000000073", type: "item", item: { id: "numismatics:bevel", count: 4 } }]
+		}
+		{
+			id: "57CF000000000074"
+			title: "Leaf 9"
+			description: ["Found."]
+			x: 1.5d
+			y: 16.5d
+			tasks: [{ id: "57CF000000000075", type: "advancement", advancement: "pastoralcompat:frontier/leaf_9", criterion: "" }]
+			rewards: [{ id: "57CF000000000076", type: "item", item: { id: "numismatics:bevel", count: 4 } }]
+		}
+		{
+			id: "57CF000000000077"
+			title: "Leaf 10"
+			description: ["Found."]
+			x: 3.0d
+			y: 16.5d
+			tasks: [{ id: "57CF000000000078", type: "advancement", advancement: "pastoralcompat:frontier/leaf_10", criterion: "" }]
+			rewards: [{ id: "57CF000000000079", type: "item", item: { id: "numismatics:bevel", count: 4 } }]
+		}
+		{
+			id: "57CF00000000007A"
+			title: "Leaf 11"
+			description: ["Found."]
+			x: 4.5d
+			y: 16.5d
+			tasks: [{ id: "57CF00000000007B", type: "advancement", advancement: "pastoralcompat:frontier/leaf_11", criterion: "" }]
+			rewards: [{ id: "57CF00000000007C", type: "item", item: { id: "numismatics:bevel", count: 4 } }]
+		}
+		{
+			id: "57CF00000000007D"
+			title: "Leaf 12"
+			description: ["Found."]
+			x: 6.0d
+			y: 16.5d
+			tasks: [{ id: "57CF00000000007E", type: "advancement", advancement: "pastoralcompat:frontier/leaf_12", criterion: "" }]
+			rewards: [{ id: "57CF00000000007F", type: "item", item: { id: "numismatics:bevel", count: 4 } }]
+		}
+		{
+			id: "57CF000000000080"
+			title: "Leaf 13"
+			description: ["Found."]
+			x: 7.5d
+			y: 16.5d
+			tasks: [{ id: "57CF000000000081", type: "advancement", advancement: "pastoralcompat:frontier/leaf_13", criterion: "" }]
+			rewards: [{ id: "57CF000000000082", type: "item", item: { id: "numismatics:bevel", count: 4 } }]
+		}
+		{
+			id: "57CF000000000083"
+			title: "Leaf 14"
+			description: ["Found."]
+			x: 9.0d
+			y: 16.5d
+			tasks: [{ id: "57CF000000000084", type: "advancement", advancement: "pastoralcompat:frontier/leaf_14", criterion: "" }]
+			rewards: [{ id: "57CF000000000085", type: "item", item: { id: "numismatics:bevel", count: 4 } }]
+		}
+		{
+			id: "57CF000000000086"
+			title: "A few leaves"
+			description: ["Four leaves of the survey are yours.", "", "&7Tick the box when you have done it.&r"]
+			x: 3.0d
+			y: 18.0d
+			dependencies: ["57CF00000000005C", "57CF00000000005F", "57CF000000000062", "57CF000000000065", "57CF000000000068", "57CF00000000006B", "57CF00000000006E", "57CF000000000071", "57CF000000000074", "57CF000000000077", "57CF00000000007A", "57CF00000000007D", "57CF000000000080", "57CF000000000083"]
+			min_required_dependencies: 4
+			tasks: [{ id: "57CF000000000087", type: "checkmark" }]
+			rewards: [{ id: "57CF000000000088", type: "item", item: { id: "numismatics:cog", count: 1 } }]
+		}
+		{
+			id: "57CF000000000089"
+			title: "Half the survey"
+			description: ["Nine leaves. The shape of her road is clear.", "", "&7Tick the box when you have done it.&r"]
+			x: 5.0d
+			y: 18.0d
+			dependencies: ["57CF00000000005C", "57CF00000000005F", "57CF000000000062", "57CF000000000065", "57CF000000000068", "57CF00000000006B", "57CF00000000006E", "57CF000000000071", "57CF000000000074", "57CF000000000077", "57CF00000000007A", "57CF00000000007D", "57CF000000000080", "57CF000000000083"]
+			min_required_dependencies: 9
+			tasks: [{ id: "57CF00000000008A", type: "checkmark" }]
+			rewards: [{ id: "57CF00000000008B", type: "item", item: { id: "numismatics:cog", count: 1 } }]
+		}
+		{
+			id: "57CF00000000008C"
+			title: "The whole account"
+			description: ["All fourteen leaves of Corrow's Survey.", "", "&7Tick the box when you have done it.&r"]
+			x: 7.0d
+			y: 18.0d
+			dependencies: ["57CF00000000005C", "57CF00000000005F", "57CF000000000062", "57CF000000000065", "57CF000000000068", "57CF00000000006B", "57CF00000000006E", "57CF000000000071", "57CF000000000074", "57CF000000000077", "57CF00000000007A", "57CF00000000007D", "57CF000000000080", "57CF000000000083"]
+			tasks: [{ id: "57CF00000000008D", type: "checkmark" }]
+			rewards: [{ id: "57CF00000000008E", type: "item", item: { id: "numismatics:cog", count: 3 } }]
+		}
+	]
+}

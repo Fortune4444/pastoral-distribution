@@ -80,5 +80,14 @@
 			dependencies: ["57CE95F4B0010005"]
 			tasks: [{ id: "57CE95F4B001001C", type: "checkmark" }]
 		}
+		{
+			id: "57CE95F4B0010007"
+			title: "A hotter core"
+			description: ["A Nether Core gives 2 ingots per ore instead of 1.5. Build a small smeltery near a blaze spawner and melt a little metal in it first. Melt three blazes inside, then click the Blazing Blood in the core's screen to sink it. Stand a spare Standard Core under the Faucet and pour. Empty your main smeltery before you swap the new core in."]
+			x: 12.0d
+			y: 0.0d
+			dependencies: ["57CE95F4B0010006"]
+			tasks: [{ id: "57CE95F4B001001D", type: "item", item: { id: "forgeweave:nether_core", count: 1 }, count: 1L }]
+		}
 	]
 }

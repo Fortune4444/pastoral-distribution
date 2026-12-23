@@ -1,54 +1,5 @@
 {
-  "custom_tags": {
-    "c:foods/raw_bacon": [
-      "farmersdelight:bacon",
-      "farm_and_charm:bacon"
-    ],
-    "c:foods/cooked_bacon": [
-      "farmersdelight:cooked_bacon",
-      "farm_and_charm:cooked_bacon"
-    ],
-    "c:foods/minced_beef": [
-      "farmersdelight:minced_beef",
-      "farm_and_charm:minced_beef"
-    ],
-    "c:foods/raw_pasta": [
-      "farmersdelight:raw_pasta",
-      "farm_and_charm:raw_pasta"
-    ],
-    "c:foods/onion_soup": [
-      "farmersdelight:onion_soup",
-      "farm_and_charm:onion_soup"
-    ],
-    "c:foods/milk_bottle": [
-      "farmersdelight:milk_bottle",
-      "hexerei:milk_bottle"
-    ],
-    "c:foods/rotten_tomato": [
-      "farmersdelight:rotten_tomato",
-      "farm_and_charm:rotten_tomato"
-    ],
-    "c:crops/strawberry": [
-      "farm_and_charm:strawberry",
-      "mysticsbiomes:strawberry"
-    ],
-    "c:foods/dough": [
-      "create:dough",
-      "farm_and_charm:dough"
-    ],
-    "c:flours/wheat": [
-      "create:wheat_flour",
-      "farm_and_charm:flour"
-    ],
-    "c:ingots/rose_gold": [
-      "forgeweave:rose_gold_ingot",
-      "mca:rose_gold_ingot"
-    ],
-    "c:dusts/rose_gold": [
-      "forgeweave:rose_gold_dust",
-      "mca:rose_gold_dust"
-    ]
-  },
+  "custom_tags": {},
   "tag_substitutions": {},
   "item_tag_inheritance_mode": "ALLOW",
   "item_tag_inheritance": {},

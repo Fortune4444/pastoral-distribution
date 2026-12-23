@@ -74,7 +74,7 @@
 		{
 			id: "58DCE16003000008"
 			title: "Materials for the road"
-			description: ["Use the Forgeweave guide and recipe viewer to plan each part before committing scarce materials. Different heads determine what a pick can mine; a material's name alone does not establish its mining tier.", "", "For advanced equipment, investigate Dragonstone, Pixiesteel, Elder Heartwood and Blossomheart. Their mining parts use the Hardcinder rung. Pixiesteel's plate craft makes two ingots for 500,000 mana. Check each current recipe and material page before committing resources."]
+			description: ["Use the Forgeweave guide and recipe viewer to plan each part before committing scarce materials. Different heads determine what a pick can mine; a material's name alone does not establish its mining tier.", "", "For advanced equipment, investigate Dragonstone, Pixiesteel, Elder Heartwood and Blossomheart. Their mining parts use the Hardcinder rung. Check each current recipe and material page before committing resources.", "", "Pixiesteel: put an Elementium ingot, a Hardcinder ingot and Pixie Dust on Botania's Terrestrial Agglomeration Plate. 500,000 mana makes two ingots. Elementium and Pixie Dust come from trading with the elves through an Alfheim portal.", "", "Elder Heartwood: grow an Elder in a Resplendent grove. Once it is mature, cut its original base log for six pieces.", "", "Blossomheart: run a Nature's Aura tree ritual around a cherry sapling with four Elder Heartwood, two Dragonstone, a Gold Leaf and Pink Petals. It makes four."]
 			x: 6.0d
 			y: 2.0d
 			dependencies: ["58DCE16003000005"]

@@ -100,7 +100,7 @@
 		{
 			id: "39CBE1600200000A"
 			title: "Rooms that count"
-			description: ["Craft an MCA Blueprint with blue dye surrounded by eight paper. Stand in an enclosed room with a door and use the Blueprint. Use Add Structure to register the room, or Update Room after moving walls. Check the displayed room type and keep a clear route to each resident bed.", "", "Operators can reserve a private bedroom or guesthouse. Run /mca_home_exclusion add guest_house 100 63 200 112 75 214 in that dimension, using the two opposite corners of your own area. Use /mca_home_exclusion list to check it or /mca_home_exclusion remove guest_house to reopen it.", "", "The area blocks new MCA home assignments. Existing residents keep their beds and villagers can still walk through. Register a room or have an operator show you a reserved area.", "", "For automatic residence, MCA must recognize at least three structures and find beds in at least two distinct eligible buildings. Several beds or rooms in one house count as one building. Allow time for automatic building scans and home searches.", "", "Use a villager's Set Home interaction for a deliberate assignment at a small homestead. Private exclusions still block automatic assignments, and current residents keep their homes."]
+			description: ["Found your own town with an MCA Blueprint. Villages with a bell find their own buildings. Anywhere else, villagers leave ruins and lone houses alone until you register them.", "", "Craft the Blueprint with blue dye surrounded by eight paper. Stand in an enclosed room with a door and use the Blueprint. Use Add Structure to register the room, or Update Room after moving walls. Check the displayed room type and keep a clear route to each resident bed.", "", "Operators can reserve a private bedroom or guesthouse. Run /mca_home_exclusion add guest_house 100 63 200 112 75 214 in that dimension, using the two opposite corners of your own area. Use /mca_home_exclusion list to check it or /mca_home_exclusion remove guest_house to reopen it.", "", "The area blocks new MCA home assignments. Existing residents keep their beds and villagers can still walk through. Register a room or have an operator show you a reserved area.", "", "For automatic residence, MCA must recognize at least three structures and find beds in at least two distinct eligible buildings. Several beds or rooms in one house count as one building. Register the first buildings yourself. Once villagers live there, they scan for new ones.", "", "Use a villager's Set Home interaction for a deliberate assignment at a small homestead. Private exclusions still block automatic assignments, and current residents keep their homes."]
 			icon: { id: "mca:blueprint", count: 1 }
 			x: 2.0d
 			y: 3.0d
@@ -136,6 +136,16 @@
 			y: 7.0d
 			dependencies: ["39CBE16002000001"]
 			tasks: [{ id: "39CBE1600200010D", type: "checkmark" }]
+		}
+		{
+			id: "39CBE1600200000E"
+			title: "Courting another player"
+			description: ["MCA's courtship gifts also work between players. Use a Bouquet on someone to ask to court them, then an Engagement Ring, then a Wedding Ring. The other player answers with the buttons in chat and has a minute to decide.", "", "Your gift stays with you unless they accept. Stay near each other until they answer. The Bouquet and Engagement Ring go to them and the Wedding Ring is used up.", "", "To end a courtship, engagement or marriage, use /mca separate or use Divorce Papers on your partner. A cleric can give you the papers."]
+			icon: { id: "mca:bouquet", count: 1 }
+			x: 4.0d
+			y: 9.0d
+			dependencies: ["39CBE16002000001"]
+			tasks: [{ id: "39CBE1600200010E", type: "checkmark" }]
 		}
 	]
 }

@@ -26,11 +26,7 @@ hash = "37f013c49586db025c17f9fa6657c6f239e0169ebc97ef682ff114a2ede43c5e"
 
 [[files]]
 file = "config/almostunified/tags.json"
-hash = "66c86141d2788ccd8b9425ddfb8a9c92396ea83baf02aa196629ab3fb75329b5"
-
-[[files]]
-file = "config/almostunified/unification/foods.json"
-hash = "10e4e0a77bbc58a5d2ff03be62ee7cb0d1945461e79e4d1b81920638b690450b"
+hash = "5b17584469dc29a5a2dd92297b1ad28cf0168cb3130bba88a5eb48254d7784e5"
 
 [[files]]
 file = "config/almostunified/unification/materials.json"
@@ -126,7 +122,7 @@ hash = "6cd6c8afe5d21f1a9c207ecaf9d6f06aa34b8f41bb89b85249029852c88b1a4f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/country_life.snbt"
-hash = "69e77e0c40c993b254aa18c883d89d7c4008574a26cff2ddae496bc33f1e851e"
+hash = "09b4809c5747d79d403d114b45b9c198837de2e9d49cb54b752c190ab4521155"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/field_cartography.snbt"
@@ -138,7 +134,11 @@ hash = "78d7c4cfee81737d4f2a8a8996673587afaf24886e4655748557b9eb4f008d6c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/forgeweave_workshop.snbt"
-hash = "5d6fa76e3794714e5ebe98a045f1fe696aefc8a700a0ca43284f6650182da8cb"
+hash = "9194aedd81a8e091d7bf14e2a7c49d9db4322aa6438896fb57caa2abf9b9f9b9"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/frontiers.snbt"
+hash = "8db34ba5293ca3f874ac70e8d494c6842c1b1c15beb0ed669fe34dae865326f7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/livelihood_milestones.snbt"
@@ -146,11 +146,11 @@ hash = "f34dd9cc0c437bad9d1ed6c2d8aa3b4ae788d2acce75cfb02fc24c053fad0c35"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/pastoral_expedition.snbt"
-hash = "6416a31b6cfccd8b7c6ead68e6715563f8ef0dde189b72177d1e72cbea1f4023"
+hash = "d30dca2e76059a1b8c17093d65c8966a5c0ae21dd29409d71707d9373a60c3c7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/pastoral_road_guide.snbt"
-hash = "12929f3329de68e759b92901f485ca8e28957a2e8c352424846ded5047c5d18d"
+hash = "1f89ddf8d9c4f6ed254c00cae1cd4be6b4cc2d9d7bf6ebf033cf6080cc746242"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/plush_collection.snbt"
@@ -627,7 +627,7 @@ metafile = true
 
 [[files]]
 file = "mods/cobbreeding-pastoral-patch-2.4.1-pastoral.1.jar"
-hash = "cfee7a8b5e6ecf770aa185e55e3340156bd93da097b1aedb8d68d409054141a0"
+hash = "b8e3f29b2b531a45f4906d9aa9847b8b680c509011ce98b1751cc13ab7d85039"
 
 [[files]]
 file = "mods/comforts-neoforge-9.0.5+1.21.1.jar.pw.toml"
@@ -703,6 +703,11 @@ hash = "5162922647fe07c7b9f446870915b57ddd0ae9dcf56b243611130fea30f2f77a"
 [[files]]
 file = "mods/curios-neoforge-9.6.1+1.21.1.jar.pw.toml"
 hash = "146c0f3058f34a0ec91ea34b9886c97543a365dca8a59a3212fa640f651484a8"
+metafile = true
+
+[[files]]
+file = "mods/decorationx_christmas-1.3.0+neoforge-1.21.1.jar.pw.toml"
+hash = "8a808413f211613a243aa12aa14d8792590b64abfb3dec1f9af108ba8ec03494"
 metafile = true
 
 [[files]]
@@ -1077,15 +1082,15 @@ metafile = true
 
 [[files]]
 file = "mods/pastoralbiomes-1.0.0.jar"
-hash = "b9aa022f43c9038f6dc4b9b5e8abec7556ca99450f936bdb0aeddb4d57e7306a"
+hash = "82db8ff8ff6fa5a4daf88543704e3b2b91eb37d2f9f059be91936f8196b96109"
 
 [[files]]
 file = "mods/pastoralcompat-1.0.0.jar"
-hash = "449ded0d067f1a2f41328f1fa0b255732878038b6ec225c36fe668ef4faecae5"
+hash = "15a61633219840c33b8e92327f506b3b8d87dbad75ad0e2907ef6a6a1cacbde5"
 
 [[files]]
 file = "mods/pastoralpatches-1.0.0.jar"
-hash = "11126106c2c2022091952f6de2f60266c6a3e9bd1e5fc99da3f9704829c252de"
+hash = "822ca3c5e38c43654b1a14d8e1a998e6e55c4f0651eeff385ad4d3009ddd284f"
 
 [[files]]
 file = "mods/pehkuiproportions-1.0.2-hf.jar.pw.toml"
