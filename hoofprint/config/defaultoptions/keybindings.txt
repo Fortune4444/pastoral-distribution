@@ -16,7 +16,9 @@ key_key.toastcontrol.clear:key.keyboard.unknown
 key_townstead.key.talk:key.keyboard.g
 key_townstead.key.wheel:key.keyboard.y
 key_townstead.key.dialogue_log:key.keyboard.unknown
-key_key.hoofprint.open:key.keyboard.n
+key_key.antique_atlas.open:key.keyboard.m
+key_key.hoofprint.open:key.keyboard.m
+key_key.cobblemon.summary:key.keyboard.n
 key_key.backpacked.open_management:key.keyboard.b:SHIFT
 key_key.obscuras_storage.open_terminal:key.keyboard.unknown
 key_key.obscuras_storage.highlight_network:key.keyboard.unknown

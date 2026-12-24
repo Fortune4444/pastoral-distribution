@@ -78,7 +78,7 @@ hash = "ab5ba7af4ec3912346de47b09e16c9b2b5be25afafa23c3449cc69afd3c97ef8"
 
 [[files]]
 file = "config/defaultoptions/keybindings.txt"
-hash = "4a0b77d0b77e6934f1a62594e238a6288bb7f6e8879c48cf87e25c766b6d109b"
+hash = "1dc8e59806b6b8f9ed653a7d8d4dd8456750c86de2ffb6180174c3ebb62bcae6"
 
 [[files]]
 file = "config/defaultoptions/options.txt"
@@ -122,11 +122,11 @@ hash = "6cd6c8afe5d21f1a9c207ecaf9d6f06aa34b8f41bb89b85249029852c88b1a4f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/country_life.snbt"
-hash = "09b4809c5747d79d403d114b45b9c198837de2e9d49cb54b752c190ab4521155"
+hash = "f15959c5a19caa1c95b7cd9d5b2aa3d519e30746f5388e9bedd3b8c28389552c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/field_cartography.snbt"
-hash = "e8b0dbb10005e320ef94d068bb0636db49ae60d02988abb7351528864fc56f83"
+hash = "430f5cf979a6e64cbe59aeb5a2761ec43fea41dfa1110775c959e34574f38bcd"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/first_steps.snbt"
@@ -150,7 +150,7 @@ hash = "d30dca2e76059a1b8c17093d65c8966a5c0ae21dd29409d71707d9373a60c3c7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/pastoral_road_guide.snbt"
-hash = "1f89ddf8d9c4f6ed254c00cae1cd4be6b4cc2d9d7bf6ebf033cf6080cc746242"
+hash = "8e3c43c73792fc588453162ca643b518a9a29f15fbc26e1ec5510afcc6126651"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/plush_collection.snbt"
@@ -158,7 +158,7 @@ hash = "69aaf8be01781ba7203e021080b0a929bd5c586402ce64d352bd610c89017cc5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/working_the_land.snbt"
-hash = "94d355f76e65dbacd783e29dc27487e61b9f20510c84d7c429773910ac65f8dc"
+hash = "1ecba1387b3768dbf1d044581a52bf992b9e84196f5d2c8e8d183ba5126a5937"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -1086,11 +1086,11 @@ hash = "82db8ff8ff6fa5a4daf88543704e3b2b91eb37d2f9f059be91936f8196b96109"
 
 [[files]]
 file = "mods/pastoralcompat-1.0.0.jar"
-hash = "15a61633219840c33b8e92327f506b3b8d87dbad75ad0e2907ef6a6a1cacbde5"
+hash = "648a7263919688908f4c360b1539015508dbb52d4391aa6db6452166e3cc68f2"
 
 [[files]]
 file = "mods/pastoralpatches-1.0.0.jar"
-hash = "822ca3c5e38c43654b1a14d8e1a998e6e55c4f0651eeff385ad4d3009ddd284f"
+hash = "2d2c0f8880f89c4ed56debb137ae65fc8d4276d98b143a36387148bd5c4b49ce"
 
 [[files]]
 file = "mods/pehkuiproportions-1.0.2-hf.jar.pw.toml"
@@ -1307,6 +1307,10 @@ hash = "3a36e09638aa72f3b6e36fcfbcb4f9a3ba31a03b09e777466034bf75827c157e"
 [[files]]
 file = "resourcepacks/Fusion Connected Glass v1.0.1 for Minecraft 1.20-1.21.8.zip"
 hash = "4abf82c1c0f10cd55942312f9a0ada0955afa2d3a94b98ce0ddcb7f4e4e87781"
+
+[[files]]
+file = "resourcepacks/pastoral-canopy.zip"
+hash = "6b76fa2dd90d9f177b1a4ae8b8e1af133f74771455cabe23e05ec4f78a818037"
 
 [[files]]
 file = "shaderpacks/ComplementaryReimagined_r5.10.zip"

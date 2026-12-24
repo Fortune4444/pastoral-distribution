@@ -12,7 +12,7 @@
 		{
 			id: "4ADCE16004000001"
 			title: "Mark a way home"
-			description: ["Walk to a landing, crossing or village entrance you can recognize.", "", "In Antique Edition, combine a book and an empty map to make a physical Antique Atlas. Either edition can open its field journal with N by default.", "", "Right-click a surveyed spot to name it and choose a seal or item icon. Open the pink Markers ribbon with L to find your notes. Check the box once you have marked a place you want to find again."]
+			description: ["Walk to a landing, crossing or village entrance you can recognize.", "", "In Antique Edition, combine a book and an empty map to make a physical Antique Atlas. Either edition can open its field journal with M by default.", "", "Right-click a surveyed spot to name it and choose its seal color and symbol. Open the pink Markers ribbon with L to find your notes. Check the box once you have marked a place you want to find again."]
 			icon: { id: "minecraft:compass", count: 1 }
 			x: 0.0d
 			y: 0.0d

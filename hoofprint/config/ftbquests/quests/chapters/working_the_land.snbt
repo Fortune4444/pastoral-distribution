@@ -82,8 +82,8 @@
 		}
 		{
 			id: "37AEDE1601000009"
-			title: "Brush for sand"
-			description: ["Brush a Hippopotas, Hippowdon, Sandygast or Palossand for sand. Home-ground brushing gives more; let each Pokémon rest before brushing it again. Silicobra and Sandaconda keep their Shed Shell brushing."]
+			title: "Brush for sand and stone"
+			description: ["Brush a Hippopotas, Hippowdon, Sandygast or Palossand for sand. Let each of your Pokémon rest ten minutes in your party or a loaded, ticking pasture before brushing it again; evolved ones shed more. Silicobra and Sandaconda keep their Shed Shell brushing.", "", "Rocky partners shed stone the same way. The Nacli family gives calcite. The Geodude family and Stonjourner give diorite. Dwebble, Crustle, Binacle and Barbaracle give limestone. Cufant and Copperajah give raw copper. Staryu gives prismarine shards, and Starmie gives shards and crystals.", "", "For more limestone, craft four sand with four calcite to make eight, or buy it from a builders' caravan."]
 			x: 6.0d
 			y: 2.0d
 			dependencies: ["37AEDE1601000007"]
@@ -92,7 +92,7 @@
 		{
 			id: "37AEDE160100000A"
 			title: "Set a sieve shelf"
-			description: ["Waterlog a Sand Sieve on a sand- or dirt-tagged block, gravel, clay or mud in river or tidal shallows. Leave air directly above it, or one water block above with air over that. The bed stays in place; right-click to collect stored sand, or use a hopper or Create logistics."]
+			description: ["Waterlog a Sand Sieve on a sand- or dirt-tagged block, gravel, clay or mud in river or tidal shallows. Leave air directly above it, or one water block above with air over that. The bed stays in place, and the sieve holds a full stack of sand; right-click to collect it.", "", "To collect automatically, place a chest, barrel or other container against any side and the sieve empties into it on random ticks. You can also set a hopper directly under the sieve, as long as the bed continues beneath the hopper.", "", "Helpers can empty it too. A Ground-type Pokémon on the Dig job collects from nearby sieves. Iron, barrel, kelp and terracotta golems carry sand to a chest or barrel within eight blocks of the sieve. So do masons, and fishermen when they are not fishing. They all wait until a sieve holds at least 16 sand.", "", "Keep sieves three blocks apart so they don't share the same sand."]
 			x: 8.0d
 			y: 2.0d
 			dependencies: ["37AEDE1601000009"]
@@ -119,7 +119,7 @@
 		{
 			id: "37AEDE160100000D"
 			title: "A clam becomes sand"
-			description: ["Clams from fishing can be crushed for sand and bone meal. Use a shovel on a Farmer's Delight Cutting Board or process the clam in a Create Millstone."]
+			description: ["Clams from fishing can be crushed for sand and bone meal. Use a shovel on a Farmer's Delight Cutting Board or process the clam in a Create Millstone.", "", "Bone meal also makes pale stone for building. Craft four stone and four bone meal into four calcite, then four calcite and four cobblestone into eight diorite. Travelling caravans sometimes sell both."]
 			x: 2.0d
 			y: 4.0d
 			dependencies: ["37AEDE160100000A"]
@@ -164,7 +164,7 @@
 		{
 			id: "37AEDE1601000012"
 			title: "Follow a pioneer patch"
-			description: ["Find a living founder on exposed rock in Snowy Slopes. Mark the block below it and watch the ground weather: stone becomes gravel; dry gravel can become sand, while gravel beside water or soil can become dirt. A lichen you place or move is decorative and does not spread."]
+			description: ["Find a living founder on exposed rock in Snowy Slopes. Mark the block below it and watch the ground weather: stone becomes gravel; dry gravel can become sand, while gravel beside water or soil can become dirt. A lichen you place or move is decorative and does not spread.", "", "For soil right away, craft four sand or gravel with three leaves, grass or straw and one bone meal to make four dirt. A Sand Sieve and a composter keep it going. To automate it, use a Crafter, or a Mechanical Mixer with four sand or gravel and four plant matter: no bone meal, and keep water out or the dirt turns to mud. Let the basin empty into a chest or belt. A Pure Daisy also turns the gravel around it into dirt.", "", "Moss can be made too. Mix four plant matter, one bone meal and a quarter bucket of water in a Mechanical Mixer for two moss blocks. By magic, drop vines into a Mana Pool with no catalyst under it, or complete Hedge Alchemy stage 2 and drop dirt into a Thaumaturge crucible yourself with six Herba in it."]
 			x: 0.0d
 			y: 6.0d
 			tasks: [{ id: "37AEDE1601000112", type: "checkmark" }]
@@ -176,6 +176,14 @@
 			x: 2.0d
 			y: 6.0d
 			tasks: [{ id: "37AEDE1601000113", type: "checkmark" }]
+		}
+		{
+			id: "37AEDE1601000014"
+			title: "Stone from lava"
+			description: ["Lava can keep you in stone. Let it flow over the right floor with packed or blue ice beside the flow, and it hardens. Set the floor and ice first, then let the lava in. Mine the stone and more lava runs in. The floor, the ice and the lava source are never used up.", "", "Over a bone block it makes calcite. Over calcite it makes diorite. Over gravel, with solid ground under it, it makes tuff. Over a lapis block it makes prismarine. A Create drill can mine it for you.", "", "Prismarine crafts straight into prismarine bricks, or into dark prismarine with black dye. For shards and crystals, put lapis in front of a Create fan blowing through soul fire or a soul campfire.", "", "For limestone, let lava run in beside Create's honey instead. No ice or special floor is needed. Keep the honey away from the lava source, or the source turns to obsidian.", "", "For copper, wash tuff in front of a fan blowing through water: about one in three gives a copper nugget. Late in Botania, an Orechid turns nearby stone into ores, now and then copper."]
+			x: 4.0d
+			y: 6.0d
+			tasks: [{ id: "37AEDE1601000114", type: "checkmark" }]
 		}
 	]
 }

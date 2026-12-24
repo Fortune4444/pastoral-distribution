@@ -12,7 +12,7 @@
 		{
 			id: "39CBE16002000001"
 			title: "Get your bearings"
-			description: ["Open your map using Open Atlas in Antique Edition (N by default) or Open Map Screen in Hoofprint Edition. Find a place you recognize on your route.", "", "Open Field Cartography to start marking routes and making paper charts. Or follow a branch here for your next trip, town or workshop."]
+			description: ["Open your map using Open Atlas in Antique Edition or Open Map Screen in Hoofprint Edition (M by default in both). Find a place you recognize on your route.", "", "Open Field Cartography to start marking routes and making paper charts. Or follow a branch here for your next trip, town or workshop."]
 			icon: { id: "minecraft:compass", count: 1 }
 			x: 0.0d
 			y: 0.0d
@@ -140,7 +140,7 @@
 		{
 			id: "39CBE1600200000E"
 			title: "Courting another player"
-			description: ["MCA's courtship gifts also work between players. Use a Bouquet on someone to ask to court them, then an Engagement Ring, then a Wedding Ring. The other player answers with the buttons in chat and has a minute to decide.", "", "Your gift stays with you unless they accept. Stay near each other until they answer. The Bouquet and Engagement Ring go to them and the Wedding Ring is used up.", "", "To end a courtship, engagement or marriage, use /mca separate or use Divorce Papers on your partner. A cleric can give you the papers."]
+			description: ["MCA's courtship gifts also work between players. Use a Bouquet on someone to ask to court them, then an Engagement Ring, then a Wedding Ring. The other player answers with the buttons in chat and has a minute to decide.", "", "Your gift stays with you unless they accept. Stay near each other until they answer. The Bouquet and Engagement Ring go to them and the Wedding Ring is used up.", "", "A heart shows beside both names while courting, engaged or married. Hold Alt to see a partner’s name. Use /heart to change the color or hide both hearts. Either player can hide both hearts. They stay hidden when that player logs out.", "", "To end a courtship, engagement or marriage, use /mca separate or use Divorce Papers on your partner. A cleric can give you the papers."]
 			icon: { id: "mca:bouquet", count: 1 }
 			x: 4.0d
 			y: 9.0d
