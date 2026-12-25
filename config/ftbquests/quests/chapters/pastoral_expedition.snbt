@@ -56,7 +56,7 @@
 		{
 			id: "58DCE16003000006"
 			title: "A hungry aura"
-			description: ["If you are warned about a Hungry Aura Node, move away. It can pull through walls, fling you into a fall and break blocks. Walls alone are not reliable protection.", "", "Keep your distance while you locate the danger. A Thaumometer can help reveal nodes. Do not run back into the same pull to recover a body; plan a safer approach first."]
+			description: ["A Hungry Aura Node floats in open country and shows as an amber glow. It pulls you in, even through walls, and eats blocks, creatures and dropped items.", "", "Throw it an item. The glow turns green and the node rests for 15 seconds. Your bare hands break it in 3 seconds, and the items it ate drop out. It keeps the last 27 stacks.", "", "Thaumaturges can raise one. It grows by what it eats, so feed it one kind of thing to shape it. Jar it while it rests and it takes no harm."]
 			x: 2.0d
 			y: -2.0d
 			dependencies: ["58DCE16003000001"]

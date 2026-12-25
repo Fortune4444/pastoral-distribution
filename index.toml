@@ -150,7 +150,7 @@ hash = "f34dd9cc0c437bad9d1ed6c2d8aa3b4ae788d2acce75cfb02fc24c053fad0c35"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/pastoral_expedition.snbt"
-hash = "d30dca2e76059a1b8c17093d65c8966a5c0ae21dd29409d71707d9373a60c3c7"
+hash = "382cfa108c91ebe10d083f278e77411343f336e0c395686d3ec4f0c924a0f61d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/pastoral_road_guide.snbt"
@@ -253,6 +253,10 @@ file = "config/solonion.json"
 hash = "f0afc5ae9d86fdb46a0d3bfed7611eb7885bc9dbd8f53f980549a3b0a6ac8a11"
 
 [[files]]
+file = "config/stardew_fishing-server.toml"
+hash = "e95ccf82d644788545155a0b54a5560091945c3d0b08d6f46bf675790a36f950"
+
+[[files]]
 file = "config/supplementaries-client.toml"
 hash = "5323634c4955fd623c90d93ca21536890c4d349aa5b59221da78b367ccf09b7a"
 
@@ -298,7 +302,7 @@ hash = "8f327335caae3ffd8ff5dc78190d8b494b4a01c3a2fff285500554973da5f77e"
 
 [[files]]
 file = "config/waystones-common.toml"
-hash = "09662db11dae532ea68777644ba5b9e282330c9297eb62973bbb1718b59e99ae"
+hash = "6a8c6010851831c0ba471bc01e52d172a529b4478537dddd64ea63497e189fdb"
 
 [[files]]
 file = "defaultconfigs/smallships-server.toml"
@@ -1095,7 +1099,7 @@ hash = "7b12c70d0041cd475d8d040c9f6394e2538a57b8d128cd7984e951a9bf322e37"
 
 [[files]]
 file = "mods/pastoralcompat-1.0.0.jar"
-hash = "9a2660c90083715c4cc6c74d61b7465f1dac77933904cc3182dc5fb2cdc61e6d"
+hash = "debdd7ee766482791f4474d26b0a56ceadb537bc17c5446a4a73c2f956aa3744"
 
 [[files]]
 file = "mods/pastoralpatches-1.0.0.jar"
@@ -1331,4 +1335,4 @@ hash = "2ceb37986dceb517af5aa63445baa4666d5cb38b58f4451b9c4bd2e747f84c47"
 
 [[files]]
 file = "shaderpacks/photon_v1.4.zip"
-hash = "e1b94b2ef225cd21d88e327f90a6e29707fa91ca4e2225a5cf699ccae49dc6ed"
+hash = "3e2cad099261736e0f1f86e4199f255a6298d2069d7a5ddacaf84808d180dc6a"
