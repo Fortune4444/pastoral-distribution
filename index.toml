@@ -1095,7 +1095,7 @@ hash = "7b12c70d0041cd475d8d040c9f6394e2538a57b8d128cd7984e951a9bf322e37"
 
 [[files]]
 file = "mods/pastoralcompat-1.0.0.jar"
-hash = "36c9d09e50d01d0851f94a888b1d38c1560b90c8b7def369f6e416b26ebeecfd"
+hash = "9a2660c90083715c4cc6c74d61b7465f1dac77933904cc3182dc5fb2cdc61e6d"
 
 [[files]]
 file = "mods/pastoralpatches-1.0.0.jar"
@@ -1319,7 +1319,7 @@ hash = "4abf82c1c0f10cd55942312f9a0ada0955afa2d3a94b98ce0ddcb7f4e4e87781"
 
 [[files]]
 file = "resourcepacks/pastoral-canopy.zip"
-hash = "812460753748947a228a52e83958112cb7baab0d1e8ac69ee813ed328f020b1c"
+hash = "ecd43b9b1d20b457b70133b5b36f51f852b1fd20faf1f640ad88d68e70938035"
 
 [[files]]
 file = "shaderpacks/ComplementaryReimagined_r5.10.zip"
