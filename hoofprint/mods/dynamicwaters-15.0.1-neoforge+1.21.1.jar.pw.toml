@@ -1,0 +1,8 @@
+name = "dynamicwaters-15.0.1-neoforge+1.21.1"
+filename = "dynamicwaters-15.0.1-neoforge+1.21.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/wL4lvEci/versions/jJUtvBYq/dynamicwaters-15.0.1-neoforge%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "ed84f05fa32ca3bca130d54d87b7f7add5c55bcde5ca1d87639747758ec186c7482665b5eee1045c717b224b7f4df4873e1505536862e47292feb4dfd2f8079f"

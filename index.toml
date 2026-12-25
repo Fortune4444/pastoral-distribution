@@ -85,6 +85,10 @@ file = "config/defaultoptions/options.txt"
 hash = "ae35aa9638b6df3f0705ca9b51b4704c94b43116c769c7609f83842e5efe320c"
 
 [[files]]
+file = "config/dynamicwaters-common.toml"
+hash = "5d156a5c700693bd6746ef4d088590e5c09b4f9ee138073db44155d6438a027c"
+
+[[files]]
 file = "config/eclipticseasons-common.toml"
 hash = "5eefae4797d813455f327c4d24a4a8373e3749065959f4005e49a8ec14e1a0f5"
 
@@ -270,7 +274,7 @@ hash = "2b4085b49644336fe43e5738b6fbb6c5e7f62d7a2a09ce16720c839931fc308a"
 
 [[files]]
 file = "config/terrablender.toml"
-hash = "c47a5d816443265ecf2257364b0a8509c91489a23f06368bce4c76a0022043fa"
+hash = "aaf3ade1cc7ecc259177409fc02d1730adea8e2dfe42a01c167ce554ea521a80"
 
 [[files]]
 file = "config/thaumaturge-common.toml"
@@ -721,6 +725,11 @@ hash = "c4c7c5f6ffa28d3b5d3df2c7ee00405180d60d46d058841d19f3ce82c383bd93"
 metafile = true
 
 [[files]]
+file = "mods/dynamicwaters-15.0.1-neoforge+1.21.1.jar.pw.toml"
+hash = "43ee52c5ed9a2a29a0819cdf04590cf4308df7e91a6ac2b7c319dfb78a1ce0b9"
+metafile = true
+
+[[files]]
 file = "mods/endermanoverhaul-neoforge-1.21.1-2.0.3.jar.pw.toml"
 hash = "3e4cf7bab2a561691d4cdb48c86678c48a5e067deebdc7125c44860f1a7ea4d6"
 metafile = true
@@ -1082,15 +1091,15 @@ metafile = true
 
 [[files]]
 file = "mods/pastoralbiomes-1.0.0.jar"
-hash = "82db8ff8ff6fa5a4daf88543704e3b2b91eb37d2f9f059be91936f8196b96109"
+hash = "7b12c70d0041cd475d8d040c9f6394e2538a57b8d128cd7984e951a9bf322e37"
 
 [[files]]
 file = "mods/pastoralcompat-1.0.0.jar"
-hash = "648a7263919688908f4c360b1539015508dbb52d4391aa6db6452166e3cc68f2"
+hash = "36c9d09e50d01d0851f94a888b1d38c1560b90c8b7def369f6e416b26ebeecfd"
 
 [[files]]
 file = "mods/pastoralpatches-1.0.0.jar"
-hash = "2d2c0f8880f89c4ed56debb137ae65fc8d4276d98b143a36387148bd5c4b49ce"
+hash = "4f17c2756b7f352c9ef3d8aed0213aced1cd459cba941cd27b6cd38ab1f5d7c3"
 
 [[files]]
 file = "mods/pehkuiproportions-1.0.2-hf.jar.pw.toml"
@@ -1310,7 +1319,7 @@ hash = "4abf82c1c0f10cd55942312f9a0ada0955afa2d3a94b98ce0ddcb7f4e4e87781"
 
 [[files]]
 file = "resourcepacks/pastoral-canopy.zip"
-hash = "6b76fa2dd90d9f177b1a4ae8b8e1af133f74771455cabe23e05ec4f78a818037"
+hash = "812460753748947a228a52e83958112cb7baab0d1e8ac69ee813ed328f020b1c"
 
 [[files]]
 file = "shaderpacks/ComplementaryReimagined_r5.10.zip"

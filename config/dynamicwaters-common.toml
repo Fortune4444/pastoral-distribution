@@ -1,0 +1,20 @@
+["River Flow Speeds"]
+vanillaRiverFlow = true
+livingCurrent = true
+
+[Visuals]
+riverWaterColor = false
+builtInWaterColors = false
+muddyRainRivers = false
+customMainMenuPanorama = false
+showMainMenuButton = false
+
+[Generation]
+normalRiverMode = "VANILLA"
+enableWatersheds = false
+
+[General]
+showWelcomeMessage = false
+presetQuestion = false
+riverQuestions = false
+disableTectonicUndergroundRivers = false
