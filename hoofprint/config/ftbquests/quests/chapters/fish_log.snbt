@@ -1,0 +1,233 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "fish_log"
+	group: ""
+	icon: { id: "minecraft:cod", count: 1 }
+	id: "70FFD92C47B0B326"
+	order_index: 10
+	quest_links: [ ]
+	title: "The Fish Log"
+	quests: [
+		{
+			id: "1DBED3CB3155D698"
+			title: "River"
+			icon: { id: "pastoralcompat:brown_trout", count: 1 }
+			description: ["Rivers, outside the snow, the swamps, the mountains and the hot country.", "", "Shad run in spring and eel in autumn.", "", "Hold each of these once. A fish a friend gave you counts."]
+			x: 0.0d
+			y: 0.0d
+			tasks: [
+				{ id: "6AFBBFF30629E1AB", type: "item", item: { id: "minecraft:salmon", count: 1 }, count: 1L, consume_items: false }
+				{ id: "33C84425A4C87EB9", type: "item", item: { id: "pastoralcompat:brown_trout", count: 1 }, count: 1L, consume_items: false }
+				{ id: "3F7D1609B18AFBCF", type: "item", item: { id: "pastoralcompat:perch", count: 1 }, count: 1L, consume_items: false }
+				{ id: "50CCDA805013C63F", type: "item", item: { id: "pastoralcompat:grayling", count: 1 }, count: 1L, consume_items: false }
+				{ id: "347ACC318F461073", type: "item", item: { id: "pastoralcompat:pike", count: 1 }, count: 1L, consume_items: false }
+			]
+			rewards: [
+				{ id: "174A5439AD1F500D", type: "item", item: { id: "stardew_fishing:fish_display", count: 1 } }
+				{ id: "68387FEE797DD6F7", type: "xp_levels", xp_levels: 3 }
+			]
+		}
+		{
+			id: "4BA08A3C3F641C73"
+			title: "Lake and pond"
+			icon: { id: "pastoralcompat:carp", count: 1 }
+			description: ["Still water on ordinary land, and in caves.", "", "Tench come in summer, zander in autumn and burbot in winter.", "", "Hold each of these once. A fish a friend gave you counts."]
+			x: 2.0d
+			y: 0.0d
+			tasks: [
+				{ id: "4EA292FD95022152", type: "item", item: { id: "pastoralcompat:carp", count: 1 }, count: 1L, consume_items: false }
+				{ id: "2F88D13DE0A17D94", type: "item", item: { id: "pastoralcompat:perch", count: 1 }, count: 1L, consume_items: false }
+				{ id: "224518A32429ABB5", type: "item", item: { id: "pastoralcompat:pike", count: 1 }, count: 1L, consume_items: false }
+				{ id: "6D9AF3C471D45A3F", type: "item", item: { id: "pastoralcompat:catfish", count: 1 }, count: 1L, consume_items: false }
+				{ id: "3DC1A13A0AEA4265", type: "item", item: { id: "crittersandcompanions:koi_fish", count: 1 }, count: 1L, consume_items: false }
+			]
+			rewards: [
+				{ id: "3FC3A9D5E279871C", type: "item", item: { id: "stardew_fishing:fish_display", count: 1 } }
+				{ id: "42205FDB545BC62F", type: "xp_levels", xp_levels: 3 }
+			]
+		}
+		{
+			id: "4EC7A8CFF6CD5698"
+			title: "Swamp"
+			icon: { id: "pastoralcompat:catfish", count: 1 }
+			description: ["Swamps, mangroves, marshes, bogs and bayous.", "", "Tench come in summer and eel in autumn.", "", "Hold each of these once. A fish a friend gave you counts."]
+			x: 4.0d
+			y: 0.0d
+			tasks: [
+				{ id: "55BB397DBA02852A", type: "item", item: { id: "pastoralcompat:catfish", count: 1 }, count: 1L, consume_items: false }
+				{ id: "6AF7613261CBD6A6", type: "item", item: { id: "pastoralcompat:pike", count: 1 }, count: 1L, consume_items: false }
+				{ id: "185F02DF196A3CB5", type: "item", item: { id: "pastoralcompat:carp", count: 1 }, count: 1L, consume_items: false }
+				{ id: "4CE37A843E05A9FA", type: "item", item: { id: "pastoralcompat:perch", count: 1 }, count: 1L, consume_items: false }
+			]
+			rewards: [
+				{ id: "35B8C319EC371025", type: "item", item: { id: "stardew_fishing:fish_display", count: 1 } }
+				{ id: "4CA9F55473E41DDC", type: "xp_levels", xp_levels: 3 }
+			]
+		}
+		{
+			id: "2197091F71B7AC83"
+			title: "Mountain water"
+			icon: { id: "pastoralcompat:rainbow_trout", count: 1 }
+			description: ["Water in meadows, windswept hills and mountains without snow. Where snow lies it is snow water.", "", "Burbot come in winter.", "", "Hold each of these once. A fish a friend gave you counts."]
+			x: 6.0d
+			y: 0.0d
+			tasks: [
+				{ id: "6FC6F30DC8B7674D", type: "item", item: { id: "pastoralcompat:brown_trout", count: 1 }, count: 1L, consume_items: false }
+				{ id: "153C21C6D6CF4C43", type: "item", item: { id: "pastoralcompat:rainbow_trout", count: 1 }, count: 1L, consume_items: false }
+				{ id: "57BB386CF416A862", type: "item", item: { id: "pastoralcompat:grayling", count: 1 }, count: 1L, consume_items: false }
+				{ id: "5CBAEFD2E7ECBAD6", type: "item", item: { id: "pastoralcompat:whitefish", count: 1 }, count: 1L, consume_items: false }
+			]
+			rewards: [
+				{ id: "19BEBE4B0A50A7C0", type: "item", item: { id: "stardew_fishing:fish_display", count: 1 } }
+				{ id: "4D752BBC69C4CF23", type: "xp_levels", xp_levels: 3 }
+			]
+		}
+		{
+			id: "1BEB27AEBF8C3272"
+			title: "Snow water"
+			icon: { id: "pastoralcompat:arctic_char", count: 1 }
+			description: ["Snowy and icy land, snowy slopes and groves, frozen rivers and tundra.", "", "Burbot come in winter.", "", "Hold each of these once. A fish a friend gave you counts."]
+			x: 8.0d
+			y: 0.0d
+			tasks: [
+				{ id: "5D0221C9B940D7C0", type: "item", item: { id: "pastoralcompat:arctic_char", count: 1 }, count: 1L, consume_items: false }
+				{ id: "1793CADA0BB4C0D3", type: "item", item: { id: "pastoralcompat:whitefish", count: 1 }, count: 1L, consume_items: false }
+				{ id: "554EC9597A4E9E3E", type: "item", item: { id: "pastoralcompat:grayling", count: 1 }, count: 1L, consume_items: false }
+			]
+			rewards: [
+				{ id: "2F2F6AA26AA88F26", type: "item", item: { id: "stardew_fishing:fish_display", count: 1 } }
+				{ id: "4F079E0C6F552C95", type: "xp_levels", xp_levels: 3 }
+			]
+		}
+		{
+			id: "16B9657A7EEC7E79"
+			title: "Sea and coast"
+			icon: { id: "pastoralcompat:sea_bass", count: 1 }
+			description: ["The cool and cold oceans, beaches and stony shores.", "", "Garfish come in spring, mackerel in summer and herring in winter.", "", "Hold each of these once. A fish a friend gave you counts."]
+			x: 10.0d
+			y: 0.0d
+			tasks: [
+				{ id: "6DC858F565A02982", type: "item", item: { id: "minecraft:cod", count: 1 }, count: 1L, consume_items: false }
+				{ id: "5F1BEAE37393BD9A", type: "item", item: { id: "pastoralcompat:sea_bass", count: 1 }, count: 1L, consume_items: false }
+				{ id: "7D48C02FE92D615B", type: "item", item: { id: "minecraft:salmon", count: 1 }, count: 1L, consume_items: false }
+				{ id: "63E1B5D04D27321E", type: "item", item: { id: "minecraft:pufferfish", count: 1 }, count: 1L, consume_items: false }
+			]
+			rewards: [
+				{ id: "66A726AC957B2D7F", type: "item", item: { id: "stardew_fishing:fish_display", count: 1 } }
+				{ id: "4FF89A54A88BAD0B", type: "xp_levels", xp_levels: 3 }
+			]
+		}
+		{
+			id: "7E1AD96003C6354A"
+			title: "Warm sea"
+			icon: { id: "pastoralcompat:red_snapper", count: 1 }
+			description: ["Warm and lukewarm oceans, and lagoons.", "", "Garfish come in spring and mackerel in summer.", "", "Hold each of these once. A fish a friend gave you counts."]
+			x: 12.0d
+			y: 0.0d
+			tasks: [
+				{ id: "61F57DB5D20C5489", type: "item", item: { id: "pastoralcompat:red_snapper", count: 1 }, count: 1L, consume_items: false }
+				{ id: "32F7133F9A40365C", type: "item", item: { id: "minecraft:pufferfish", count: 1 }, count: 1L, consume_items: false }
+				{ id: "7793BC960397D800", type: "item", item: { id: "minecraft:tropical_fish", count: 1 }, count: 1L, consume_items: false }
+				{ id: "79280E05F069C918", type: "item", item: { id: "pastoralcompat:sea_bass", count: 1 }, count: 1L, consume_items: false }
+			]
+			rewards: [
+				{ id: "5DFB9938F95A5216", type: "item", item: { id: "stardew_fishing:fish_display", count: 1 } }
+				{ id: "11130C17264841E4", type: "xp_levels", xp_levels: 3 }
+			]
+		}
+		{
+			id: "38F9D09AF395460B"
+			title: "Hot country"
+			icon: { id: "pastoralcompat:tilapia", count: 1 }
+			description: ["Water in jungle, desert, savanna, badlands, oases and tropic islands.", "", "The tropics have no seasons: the same fish bite all year.", "", "Hold each of these once. A fish a friend gave you counts."]
+			x: 14.0d
+			y: 0.0d
+			tasks: [
+				{ id: "3A2A5FBF58770CB4", type: "item", item: { id: "pastoralcompat:tilapia", count: 1 }, count: 1L, consume_items: false }
+				{ id: "3590473034D5B372", type: "item", item: { id: "pastoralcompat:catfish", count: 1 }, count: 1L, consume_items: false }
+				{ id: "7B434F436FC88294", type: "item", item: { id: "pastoralcompat:piranha", count: 1 }, count: 1L, consume_items: false }
+				{ id: "52810EE10009D4A2", type: "item", item: { id: "minecraft:tropical_fish", count: 1 }, count: 1L, consume_items: false }
+			]
+			rewards: [
+				{ id: "2A492AD9FE65972E", type: "item", item: { id: "stardew_fishing:fish_display", count: 1 } }
+				{ id: "63F4CCEB6C79E60C", type: "xp_levels", xp_levels: 3 }
+			]
+		}
+		{
+			id: "5A05C6EF98F1F126"
+			title: "Spring"
+			icon: { id: "pastoralcompat:shad", count: 1 }
+			description: ["Shad run up the rivers. Garfish come to the coast and the warm sea.", "", "A season lasts about 18 real days and comes round again every 72. The game announces each one."]
+			x: 4.0d
+			y: 2.0d
+			tasks: [
+				{ id: "2D44BDA861E27FC7", type: "item", item: { id: "pastoralcompat:shad", count: 1 }, count: 1L, consume_items: false }
+				{ id: "4338C4D3571D19E1", type: "item", item: { id: "pastoralcompat:garfish", count: 1 }, count: 1L, consume_items: false }
+			]
+			rewards: [
+				{ id: "5B93174A5C36CB77", type: "item", item: { id: "minecraft:nautilus_shell", count: 1 } }
+			]
+		}
+		{
+			id: "45F553DF597224A9"
+			title: "Summer"
+			icon: { id: "pastoralcompat:tench", count: 1 }
+			description: ["Tench stir in lakes and swamps. Mackerel come to the coast and the warm sea.", "", "A season lasts about 18 real days and comes round again every 72. The game announces each one."]
+			x: 6.0d
+			y: 2.0d
+			tasks: [
+				{ id: "1A6B9DED4E4F4C7C", type: "item", item: { id: "pastoralcompat:tench", count: 1 }, count: 1L, consume_items: false }
+				{ id: "4776BE3DCFA8C66B", type: "item", item: { id: "pastoralcompat:mackerel", count: 1 }, count: 1L, consume_items: false }
+			]
+			rewards: [
+				{ id: "26B62638FCE581E0", type: "item", item: { id: "minecraft:nautilus_shell", count: 1 } }
+			]
+		}
+		{
+			id: "2A63788EDC8F0388"
+			title: "Autumn"
+			icon: { id: "pastoralcompat:eel", count: 1 }
+			description: ["Eel move in rivers and swamps. Zander bite in lakes and ponds.", "", "A season lasts about 18 real days and comes round again every 72. The game announces each one."]
+			x: 8.0d
+			y: 2.0d
+			tasks: [
+				{ id: "699C9C0B6ED1C625", type: "item", item: { id: "pastoralcompat:eel", count: 1 }, count: 1L, consume_items: false }
+				{ id: "60EA3714244A604F", type: "item", item: { id: "pastoralcompat:zander", count: 1 }, count: 1L, consume_items: false }
+			]
+			rewards: [
+				{ id: "251735BBCDA18D4E", type: "item", item: { id: "minecraft:nautilus_shell", count: 1 } }
+			]
+		}
+		{
+			id: "54610C6464A789DC"
+			title: "Winter"
+			icon: { id: "pastoralcompat:burbot", count: 1 }
+			description: ["Burbot bite in lakes, mountain water and snow water. Herring come to the coast.", "", "A season lasts about 18 real days and comes round again every 72. The game announces each one."]
+			x: 10.0d
+			y: 2.0d
+			tasks: [
+				{ id: "727FBAB6AF8CFCB6", type: "item", item: { id: "pastoralcompat:burbot", count: 1 }, count: 1L, consume_items: false }
+				{ id: "75C026940CB8CD22", type: "item", item: { id: "pastoralcompat:herring", count: 1 }, count: 1L, consume_items: false }
+			]
+			rewards: [
+				{ id: "2342E48F391897F5", type: "item", item: { id: "minecraft:nautilus_shell", count: 1 } }
+			]
+		}
+		{
+			id: "16B7D4F898B1E8D7"
+			title: "The whole log"
+			icon: { id: "minecraft:heart_of_the_sea", count: 1 }
+			description: ["Fill all eight waters and all four seasons.", "", "&7Tick the box to claim your reward.&r"]
+			x: 7.0d
+			y: 4.0d
+			dependencies: ["1DBED3CB3155D698", "4BA08A3C3F641C73", "4EC7A8CFF6CD5698", "2197091F71B7AC83", "1BEB27AEBF8C3272", "16B9657A7EEC7E79", "7E1AD96003C6354A", "38F9D09AF395460B", "5A05C6EF98F1F126", "45F553DF597224A9", "2A63788EDC8F0388", "54610C6464A789DC"]
+			tasks: [
+				{ id: "601EA68D4819EDF6", type: "checkmark" }
+			]
+			rewards: [
+				{ id: "17398178660D689D", type: "item", item: { id: "minecraft:heart_of_the_sea", count: 1 } }
+			]
+		}
+	]
+}

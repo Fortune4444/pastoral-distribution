@@ -1,11 +1,11 @@
 name = "Cobblemon Pastoral (Hoofprint)"
-version = "1.5.0"
+version = "1.6.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "43e10588bc3d4a60856c98f760ef9714546f3796287f98230a46430731aec909"
+hash = "c4d401882a1262cb17d1fb51fdf1d6b3d968a287163ac658248cc76f634b79da"
 
 [versions]
 minecraft = "1.21.1"

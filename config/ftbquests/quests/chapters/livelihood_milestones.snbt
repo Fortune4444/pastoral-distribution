@@ -29,10 +29,10 @@
 		{
 			id: "34010D9800000003"
 			title: "Fishing grounds"
-			description: ["Fish a river or the coast. Bring part of your catch back to cook, or look for fisher commissions in town."]
+			description: ["Fish any water. Bring part of your catch back to cook, or look for fisher commissions in town. Any Fishing Rod will do; it simply fishes.", "", "What bites depends on the water and the season. See the Fish Log."]
 			x: 0.0d
 			y: 2.0d
-			tasks: [{ id: "34010D9800000103", type: "item", item: { id: "minecraft:cod", count: 1 }, count: 1L }]
+			tasks: [{ id: "34010D9800000103", type: "advancement", advancement: "pastoralcompat:fishing/first_fish", criterion: "" }]
 		},
 		{
 			id: "34010D9800000004"
@@ -182,11 +182,56 @@
 		{
 			id: "34010D9800000015"
 			title: "A better bobber"
-			description: ["A rod takes one bobber. Cork makes the bar longer, Trap makes the line hold, Sonar shows the fish. Treasure and Quality Bobbers can be improved twice at the crafting table; mend an improved one before it wears out. Most fish are calm. A loud splash means a fighter."]
+			description: ["Two stripped logs in the Float, a string on the Line. Try iron, gold, a spyglass. Right-click the bobber onto your rod. Mend with string at the table."]
+			x: -4.0d
+			y: 2.0d
+			dependencies: ["34010D9800000016"]
+			tasks: [{ id: "34010D9800000115", type: "item", item: { id: "stardew_fishing:cork_bobber", count: 1 }, count: 1L }]
+		}
+		{
+			id: "34010D9800000016"
+			title: "The Angler's Table"
+			description: ["This rod makes the water fight back, and pay. The table has two shapes, Rods and Bobber. Their spots always mean the same."]
 			x: -2.0d
 			y: 2.0d
 			dependencies: ["34010D9800000003"]
-			tasks: [{ id: "34010D9800000115", type: "item", item: { id: "stardew_fishing:cork_bobber", count: 1 }, count: 1L }]
+			tasks: [{ id: "34010D9800000116", type: "item", item: { id: "pastoralcompat:hazel_rod", count: 1 }, count: 1L }]
+		}
+		{
+			id: "34010D9800000017"
+			title: "Something on the line"
+			description: ["Right-click bread onto your rod for a quiet afternoon, raw meat for a fight and its chests."]
+			x: -4.0d
+			y: 4.0d
+			dependencies: ["34010D9800000016"]
+			tasks: [{ id: "34010D9800000117", type: "advancement", advancement: "pastoralcompat:fishing/baited", criterion: "" }]
+		}
+		{
+			id: "34010D9800000018"
+			title: "Cane and kelp"
+			description: ["Otters trade pearls for clams."]
+			x: -2.0d
+			y: 4.0d
+			dependencies: ["34010D9800000016"]
+			tasks: [{ id: "34010D9800000118", type: "item", item: { id: "pastoralcompat:tideline_rod", count: 1 }, count: 1L }]
+		}
+		{
+			id: "34010D9800000019"
+			title: "Four ways to fish"
+			description: ["A Bamboo Rod can go another way: Moonwillow for the night, Clockwork for an easy catch, Grove for a healthy shore, Larder for the pot. Make any one of them."]
+			x: -2.0d
+			y: 6.0d
+			dependencies: ["34010D9800000018"]
+			tasks: [{ id: "34010D9800000119", type: "advancement", advancement: "pastoralcompat:angler/side_rod", criterion: "" }]
+		}
+		{
+			id: "34010D980000001A"
+			title: "The Kingfisher"
+			description: ["A legendary fish you landed, two feathers, one string and a Livingwood Rod."]
+			x: -4.0d
+			y: 6.0d
+			dependencies: ["34010D9800000018"]
+			tasks: [{ id: "34010D980000011A", type: "item", item: { id: "pastoralcompat:kingfisher_rod", count: 1 }, count: 1L }]
 		}
 	]
 }

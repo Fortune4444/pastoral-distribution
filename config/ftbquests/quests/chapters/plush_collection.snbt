@@ -33,7 +33,7 @@
 		{
 			id: "4C7E19B05D3A82F6"
 			title: "Five More Shelves"
-			description: ["Beside the 246 there are five shelves of their own: Hyrule, Tenno, Dolls, Meadow and Companions, 66 plushies in all. They follow the same rules. Each has one home, luck decides when, and every try brings you closer.", "", "Look up a pattern in the item list to read where it comes from. A Doll is the gift of a fully grown Pokémon at full friendship.", "", "The Seamstress tab tracks each shelf. The 246 and their rewards are unchanged."]
+			description: ["Beside the 246 there are five shelves of their own: Hyrule, Tenno, Dolls, Meadow and Companions, 69 plushies in all. They follow the same rules. Each has one home, luck decides when, and every try brings you closer.", "", "Look up a pattern in the item list to read where it comes from. A Doll is the gift of a fully grown Pokémon at full friendship.", "", "The Seamstress tab tracks each shelf. The 246 and their rewards are unchanged."]
 			x: 3.0d
 			y: 0.0d
 			dependencies: ["3A1FD82AC74C601E"]

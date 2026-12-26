@@ -137,6 +137,10 @@ file = "config/ftbquests/quests/chapters/first_steps.snbt"
 hash = "78d7c4cfee81737d4f2a8a8996673587afaf24886e4655748557b9eb4f008d6c"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/fish_log.snbt"
+hash = "68737455a5eb8e9bb9377168119d9fd2fd32664176a6a122bb66b641a4b67bb2"
+
+[[files]]
 file = "config/ftbquests/quests/chapters/forgeweave_workshop.snbt"
 hash = "9194aedd81a8e091d7bf14e2a7c49d9db4322aa6438896fb57caa2abf9b9f9b9"
 
@@ -146,7 +150,7 @@ hash = "8db34ba5293ca3f874ac70e8d494c6842c1b1c15beb0ed669fe34dae865326f7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/livelihood_milestones.snbt"
-hash = "843fec72bda0e577f9f98430cdc7277a9656059c2a7a7d5dcd92e12b317cac19"
+hash = "f84939d942c04b3610b37160a3e2fd015c1f8f486e56453c6b4536d0524b97ec"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/pastoral_expedition.snbt"
@@ -158,7 +162,7 @@ hash = "2b2167536603467a42ec1254988e2d5746d38e6af808ea6765496c70cfcab2a4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/plush_collection.snbt"
-hash = "59153dd61cde0c502a598c726646376696e902cf26795cb29e4f50a6bbb9ca36"
+hash = "d7c12f530ef30937cc92076e3f9e075ec779e9bbfbd7c5003740d6af7ed857ff"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/working_the_land.snbt"
@@ -1099,11 +1103,11 @@ hash = "07543e4adefb4bb8609db59c6d73c02fac7a49c25a5133248e7ed513809429f8"
 
 [[files]]
 file = "mods/pastoralcompat-1.0.0.jar"
-hash = "0e747167507c3003be86107bb2d0501ac42172dc463317be3a7690a1d972c694"
+hash = "91fac1b3ae20f83898863643ee9f262f49f9880708fa7403cb53c32bc34cf531"
 
 [[files]]
 file = "mods/pastoralpatches-1.0.0.jar"
-hash = "19aaa0053a5e12e69a29d48017b5dd0148fc016d20267099334ed11b98a7809d"
+hash = "ff711ab65beeca00f33a08a886438928f371e4b2d5a4dab715bdb78bc7289bc4"
 
 [[files]]
 file = "mods/pehkuiproportions-1.0.2-hf.jar.pw.toml"
