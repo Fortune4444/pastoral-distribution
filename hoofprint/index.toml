@@ -126,7 +126,7 @@ hash = "6cd6c8afe5d21f1a9c207ecaf9d6f06aa34b8f41bb89b85249029852c88b1a4f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/country_life.snbt"
-hash = "f15959c5a19caa1c95b7cd9d5b2aa3d519e30746f5388e9bedd3b8c28389552c"
+hash = "0338007d7a03a0e650a130c2c0ead15087241143e6cb9de226dde349fe62fe3a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/field_cartography.snbt"
@@ -146,7 +146,7 @@ hash = "8db34ba5293ca3f874ac70e8d494c6842c1b1c15beb0ed669fe34dae865326f7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/livelihood_milestones.snbt"
-hash = "f34dd9cc0c437bad9d1ed6c2d8aa3b4ae788d2acce75cfb02fc24c053fad0c35"
+hash = "843fec72bda0e577f9f98430cdc7277a9656059c2a7a7d5dcd92e12b317cac19"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/pastoral_expedition.snbt"
@@ -154,11 +154,11 @@ hash = "382cfa108c91ebe10d083f278e77411343f336e0c395686d3ec4f0c924a0f61d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/pastoral_road_guide.snbt"
-hash = "8e3c43c73792fc588453162ca643b518a9a29f15fbc26e1ec5510afcc6126651"
+hash = "2b2167536603467a42ec1254988e2d5746d38e6af808ea6765496c70cfcab2a4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/plush_collection.snbt"
-hash = "69aaf8be01781ba7203e021080b0a929bd5c586402ce64d352bd610c89017cc5"
+hash = "59153dd61cde0c502a598c726646376696e902cf26795cb29e4f50a6bbb9ca36"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/working_the_land.snbt"
@@ -1095,15 +1095,15 @@ metafile = true
 
 [[files]]
 file = "mods/pastoralbiomes-1.0.0.jar"
-hash = "7b12c70d0041cd475d8d040c9f6394e2538a57b8d128cd7984e951a9bf322e37"
+hash = "07543e4adefb4bb8609db59c6d73c02fac7a49c25a5133248e7ed513809429f8"
 
 [[files]]
 file = "mods/pastoralcompat-1.0.0.jar"
-hash = "debdd7ee766482791f4474d26b0a56ceadb537bc17c5446a4a73c2f956aa3744"
+hash = "0e747167507c3003be86107bb2d0501ac42172dc463317be3a7690a1d972c694"
 
 [[files]]
 file = "mods/pastoralpatches-1.0.0.jar"
-hash = "4f17c2756b7f352c9ef3d8aed0213aced1cd459cba941cd27b6cd38ab1f5d7c3"
+hash = "19aaa0053a5e12e69a29d48017b5dd0148fc016d20267099334ed11b98a7809d"
 
 [[files]]
 file = "mods/pehkuiproportions-1.0.2-hf.jar.pw.toml"

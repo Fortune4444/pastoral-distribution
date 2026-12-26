@@ -52,7 +52,7 @@
 		{
 			id: "282CE41E0E3112A6"
 			title: "Stitches and Keepsakes"
-			description: ["Find a Plush Pattern in a chest, from a trader, or through a bond with your Pokémon. Bring the pattern, thread, fabric and stuffing to a sewing machine.", "", "Keep the reusable pattern for future orders."]
+			description: ["Find a Plush Pattern through everyday work, on a journey, or through a bond with your Pokémon. Thimble the Toymender brings finished plushies on his weekly stop, and those of the collection count for you. Bring the pattern, thread, fabric and stuffing to a sewing machine.", "", "Keep the reusable pattern for future orders."]
 			x: 4.0d
 			y: 2.0d
 			tasks: [{ id: "282CE41E0E3112B6", type: "checkmark" }]

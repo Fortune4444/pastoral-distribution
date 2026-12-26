@@ -179,5 +179,14 @@
 			y: 8.0d
 			tasks: [{ id: "34010D9800001401", type: "item", item: { id: "create:mechanical_saw", count: 1 }, count: 1L }, { id: "34010D9800001402", type: "item", item: { id: "create:deployer", count: 1 }, count: 1L }]
 		}
+		{
+			id: "34010D9800000015"
+			title: "A better bobber"
+			description: ["A rod takes one bobber. Cork makes the bar longer, Trap makes the line hold, Sonar shows the fish. Treasure and Quality Bobbers can be improved twice at the crafting table; mend an improved one before it wears out. Most fish are calm. A loud splash means a fighter."]
+			x: -2.0d
+			y: 2.0d
+			dependencies: ["34010D9800000003"]
+			tasks: [{ id: "34010D9800000115", type: "item", item: { id: "stardew_fishing:cork_bobber", count: 1 }, count: 1L }]
+		}
 	]
 }
