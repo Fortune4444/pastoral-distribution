@@ -65,7 +65,7 @@
   "shoulderMountArmorOffsetBlacklist": [],
   "shinyRate": 8192,
   "fossilMachineAlphaChance": 20,
-  "fossilMachineShinyChance": 100,
+  "fossilMachineShinyChance": 500,
   "honeySlatherAlphaChance": 100,
   "honeySlatherShinyChance": 4000,
   "shinyNoticeParticlesDistance": 24.0,

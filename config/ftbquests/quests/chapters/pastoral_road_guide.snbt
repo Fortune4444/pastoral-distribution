@@ -51,7 +51,7 @@
 		{
 			id: "39CBE16002000005"
 			title: "The fare home"
-			description: ["Discover two Waystones in person. Open one and check the destination row for its Acorn fare and XP cost. Bring loose Fieldmarks or a Coin Pouch. Bound scrolls and warp plates also use carried Fieldmarks, so keep return fare handy.", "", "Repeat trips within ten minutes cost more. Hover the destination for the exact price and how long until the base fare returns.", "", "Check both costs and complete a trip between your two Waystones."]
+			description: ["Discover two Waystones in person. Open one and check the destination row for its Acorn fare and XP cost. Bring loose Fieldmarks or a Coin Pouch. Bound scrolls and warp plates also use carried Fieldmarks, so keep return fare handy.", "", "The first three trips cost the base fare. After that the price creeps up, then climbs fast. Six minutes without a trip brings the base fare back. Hover the destination for the exact price.", "", "Check both costs and complete a trip between your two Waystones."]
 			icon: { id: "waystones:waystone", count: 1 }
 			x: 2.0d
 			y: -1.0d

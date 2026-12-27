@@ -11,7 +11,7 @@
 		{
 			id: "3A1FD82AC74C601E"
 			title: "Patterns on the Road"
-			description: ["Each plushie has its own home. Farm, fish, cook, search, fight, befriend, and ask Thimble, and its sewing pattern comes to you. Luck decides when, but every try brings you closer. The tooltip of a pattern says where it comes from, and you can look up any pattern in the item list.", "", "A pattern you find carries your name. It counts for you, and anyone may sew from it. A spare has no name yet. Give it to a friend who lacks it and it counts for them.", "", "Place two patterns of the same plushie and shears in the crafting grid. You keep one pattern and the shears, and get two string and a sheet of paper.", "", "The Seamstress tab in Advancements tracks distinct patterns across the common, uncommon and rare collections. Finish a tier to choose a rare plush."]
+			description: ["Each plushie has its own home. Farm, fish, cook, search, fight, befriend, and ask Thimble, and its sewing pattern comes to you. Luck decides when, but every try brings you closer. The tooltip of a pattern says where it comes from, and you can look up any pattern in the item list.", "", "A pattern you find carries your name. It counts for you, and anyone may sew from it. Once a source has given you everything it holds, it gives you no more.", "", "Place two patterns of the same plushie and shears in the crafting grid. You keep one pattern and the shears, and get two string and a sheet of paper.", "", "The Seamstress tab in Advancements tracks distinct patterns across the common, uncommon and rare collections. Finish a tier to choose a rare plush."]
 			x: 0.0d
 			y: 0.0d
 			dependencies: ["6B3324A34993122F"]
@@ -22,7 +22,7 @@
 		{
 			id: "2D61F0A83B97C45E"
 			title: "The Toymender"
-			description: ["Thimble the Toymender makes one stop a week, for two or three real days, and the places where players live take turns. Everyone hears where he is, also at login, and his place is on the map. All times are US Central. He comes Friday 5 pm to Sunday midnight, then Sunday noon to Tuesday midnight, then Tuesday 5 pm to Thursday midnight.", "", "Each trade week you may take home one shelf toy, one far-land animal, one of his own toys and one Traveller. The trade week begins Friday 5 pm. A plushie from the collection counts for the player who takes it home. A plain toy sewn by a player or a doll for show does not count.", "", "The good toys have a wish, and a crossed-out row tells you what it is. Some ask for a bonded Pokémon at your side, some for a gift, and some come out only after dark. Hold a spare pattern in your off hand and he takes it for 48 Dewdrops off one of his own toys. He never takes one from the rest of your inventory.", "", "He sews a button on his ribbon for the first toy you take home in a week, for each favour, for a tea party and for guests at your home. At 4 buttons you may order one of his own toys, and it comes to the fourth stop you attend. More opens at 12, 24 and 40 buttons.", "", "Sneak and use him to talk about favours, orders and gifts, or type /thimble. Set three different plushies down near him for a tea party. Sit with him after dark for a story.", "", "The 12 Travellers are a shelf of their own, outside the 246. So are the five new shelves, and he sells none of those."]
+			description: ["Thimble the Toymender makes one stop a week, for two or three real days, and the places where players live take turns. Everyone hears where he is, also at login, and his place is on the map. All times are US Central. He comes Friday 5 pm to Sunday midnight, then Sunday noon to Tuesday midnight, then Tuesday 5 pm to Thursday midnight.", "", "Each trade week you may take home one shelf toy, one far-land animal, one of his own toys and one Traveller. The trade week begins Friday 5 pm. A plushie from the collection counts for the player who takes it home. A plain toy sewn by a player or a doll for show does not count.", "", "The good toys have a wish, and a crossed-out row tells you what it is. Some ask for a bonded Pokémon at your side, some for a gift, and some come out only after dark. Hold a pattern with no name on it in your off hand and he takes it for 48 Dewdrops off one of his own toys. He never takes one from the rest of your inventory.", "", "He sews a button on his ribbon for the first toy you take home in a week, for each favour, for a tea party and for guests at your home. At 4 buttons you may order one of his own toys, and it comes to the fourth stop you attend. More opens at 12, 24 and 40 buttons.", "", "Sneak and use him to talk about favours, orders and gifts, or type /thimble. Set three different plushies down near him for a tea party. Sit with him after dark for a story.", "", "The 12 Travellers are a shelf of their own, outside the 246. So are the five new shelves, and he sells none of those."]
 			x: 1.5d
 			y: 0.0d
 			dependencies: ["3A1FD82AC74C601E"]
@@ -39,6 +39,17 @@
 			dependencies: ["3A1FD82AC74C601E"]
 			tasks: [
 				{ id: "1E9A64C2F07B35D8", type: "checkmark" }
+			]
+		}
+		{
+			id: "5A0D71C2E94B36F8"
+			title: "Holidays"
+			description: ["Fourteen plushies come only at their holiday, by the real calendar in US Central time. They are a shelf of their own, The Holiday Shelf, and are never needed for anything else.", "", "New Year, 28 December to 4 January: the Lucky Pig and Midnight Sloth, from trading with villagers.", "Valentine's Day, 8 to 14 February: the Love Bug and Bailey the strawberry cow, from breeding animals.", "Easter, the Sunday before Easter to Easter Monday: the Pastel Rabbit and Easter Chick, from harvesting crops by hand.", "Independence Day, 28 June to 5 July: the Skyrocket and Eaglet, from catching fish.", "Halloween, 22 to 31 October: Jack and the Candy Bat, from defeating night mobs.", "Thanksgiving, the Friday before to the Sunday after: Gobbles and Nutmeg, from taking cooked meals from a pot or stove.", "Christmas, 16 to 26 December: the Gingerbread Golem and Yule Goat, from trading with villagers.", "", "Villagers also ask for holiday help, and finishing it brings a pattern. If Thimble stops during a holiday, visit him. Missed one? It returns next year."]
+			x: 4.5d
+			y: 0.0d
+			dependencies: ["3A1FD82AC74C601E"]
+			tasks: [
+				{ id: "2C87E4B1A06F5D39", type: "checkmark" }
 			]
 		}
 	]

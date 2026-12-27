@@ -1,6 +1,6 @@
 {
-  "release": "1.6.0",
-  "source_commit": "93f3b81f877c84d6ce32e87a2a3951e3cb1ed4e0",
+  "release": "1.7.0",
+  "source_commit": "1d41946e1ce6ad6085b7af9e03e8e1c3e7fc512c",
   "feeds": {
     "standard": {
       "title": "Cobblemon Pastoral (Standard)",
@@ -8,7 +8,7 @@
         "minecraft": "1.21.1",
         "neoforge": "21.1.268"
       },
-      "index_sha256": "9b1626871381474e59a801245f98bad577e78145f58cb0e3dc0c6f1716b8ddf2",
+      "index_sha256": "af23556e4ce7524da6e7c4a369b0007fe5b1f1136afd63658711f983d7384c58",
       "remote_files": 173,
       "hosted_files": 119,
       "pack_path": "pack.toml",
@@ -20,7 +20,7 @@
         "minecraft": "1.21.1",
         "neoforge": "21.1.268"
       },
-      "index_sha256": "c4d401882a1262cb17d1fb51fdf1d6b3d968a287163ac658248cc76f634b79da",
+      "index_sha256": "3c71823cde5a944b5970320a1574d6cc6568d2f42a07107e41a9db04bd6205d2",
       "remote_files": 173,
       "hosted_files": 119,
       "pack_path": "hoofprint/pack.toml",

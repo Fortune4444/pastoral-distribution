@@ -19,9 +19,7 @@
 			tasks: [
 				{ id: "6AFBBFF30629E1AB", type: "item", item: { id: "minecraft:salmon", count: 1 }, count: 1L, consume_items: false }
 				{ id: "33C84425A4C87EB9", type: "item", item: { id: "pastoralcompat:brown_trout", count: 1 }, count: 1L, consume_items: false }
-				{ id: "3F7D1609B18AFBCF", type: "item", item: { id: "pastoralcompat:perch", count: 1 }, count: 1L, consume_items: false }
 				{ id: "50CCDA805013C63F", type: "item", item: { id: "pastoralcompat:grayling", count: 1 }, count: 1L, consume_items: false }
-				{ id: "347ACC318F461073", type: "item", item: { id: "pastoralcompat:pike", count: 1 }, count: 1L, consume_items: false }
 			]
 			rewards: [
 				{ id: "174A5439AD1F500D", type: "item", item: { id: "stardew_fishing:fish_display", count: 1 } }
@@ -38,8 +36,6 @@
 			tasks: [
 				{ id: "4EA292FD95022152", type: "item", item: { id: "pastoralcompat:carp", count: 1 }, count: 1L, consume_items: false }
 				{ id: "2F88D13DE0A17D94", type: "item", item: { id: "pastoralcompat:perch", count: 1 }, count: 1L, consume_items: false }
-				{ id: "224518A32429ABB5", type: "item", item: { id: "pastoralcompat:pike", count: 1 }, count: 1L, consume_items: false }
-				{ id: "6D9AF3C471D45A3F", type: "item", item: { id: "pastoralcompat:catfish", count: 1 }, count: 1L, consume_items: false }
 				{ id: "3DC1A13A0AEA4265", type: "item", item: { id: "crittersandcompanions:koi_fish", count: 1 }, count: 1L, consume_items: false }
 			]
 			rewards: [
@@ -57,8 +53,6 @@
 			tasks: [
 				{ id: "55BB397DBA02852A", type: "item", item: { id: "pastoralcompat:catfish", count: 1 }, count: 1L, consume_items: false }
 				{ id: "6AF7613261CBD6A6", type: "item", item: { id: "pastoralcompat:pike", count: 1 }, count: 1L, consume_items: false }
-				{ id: "185F02DF196A3CB5", type: "item", item: { id: "pastoralcompat:carp", count: 1 }, count: 1L, consume_items: false }
-				{ id: "4CE37A843E05A9FA", type: "item", item: { id: "pastoralcompat:perch", count: 1 }, count: 1L, consume_items: false }
 			]
 			rewards: [
 				{ id: "35B8C319EC371025", type: "item", item: { id: "stardew_fishing:fish_display", count: 1 } }

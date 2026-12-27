@@ -54,7 +54,7 @@ hash = "6c1082e93db62561b7f01f1aae621d84a9e50d5fa0e7f8be3285677d99b14586"
 
 [[files]]
 file = "config/cobblemon/main.json"
-hash = "012749e717ce9a192a70a474a044facde6a816ad3ed87b4bb308e3252445e0b9"
+hash = "b714daabc03995a946d5d9cb0226e89fb88f6efce78752e38926ada4af429a2d"
 
 [[files]]
 file = "config/cobblemon_conditional_riding.json"
@@ -138,7 +138,7 @@ hash = "78d7c4cfee81737d4f2a8a8996673587afaf24886e4655748557b9eb4f008d6c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/fish_log.snbt"
-hash = "68737455a5eb8e9bb9377168119d9fd2fd32664176a6a122bb66b641a4b67bb2"
+hash = "7cdefbfd893cfae7fdd1d0ce75c3a1e07c18f7cd41980b1b1c05c6a1db5d64b1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/forgeweave_workshop.snbt"
@@ -158,11 +158,11 @@ hash = "382cfa108c91ebe10d083f278e77411343f336e0c395686d3ec4f0c924a0f61d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/pastoral_road_guide.snbt"
-hash = "2b2167536603467a42ec1254988e2d5746d38e6af808ea6765496c70cfcab2a4"
+hash = "613e9eeded87e85e0339b0f77b3f43bb2240774efadf2370dd010699b3ad475b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/plush_collection.snbt"
-hash = "d7c12f530ef30937cc92076e3f9e075ec779e9bbfbd7c5003740d6af7ed857ff"
+hash = "d13fbf2061a47e2fb9cd62c002cd9bf9097635a83555668f0fa44f2a7d2585e6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/working_the_land.snbt"
@@ -230,7 +230,7 @@ hash = "660215c6fdd92713acc7dd42fa468a714c9b1c6c6d659ee769e975375a117c4a"
 
 [[files]]
 file = "config/quark-common.toml"
-hash = "a4effeb9a5a0a9db273d7d960f722521e9a174fab1c643c7598d683acdcc56dd"
+hash = "f231ed928df54e539dd7c12d7c17f4e329981fe53068901c86f15499974fb5c6"
 
 [[files]]
 file = "config/rctmod-server.toml"
@@ -1103,11 +1103,11 @@ hash = "07543e4adefb4bb8609db59c6d73c02fac7a49c25a5133248e7ed513809429f8"
 
 [[files]]
 file = "mods/pastoralcompat-1.0.0.jar"
-hash = "91fac1b3ae20f83898863643ee9f262f49f9880708fa7403cb53c32bc34cf531"
+hash = "b644c7ca38d854738c67fb259ac66508c4a9c7424c6303f08480e7d5e27455cd"
 
 [[files]]
 file = "mods/pastoralpatches-1.0.0.jar"
-hash = "ff711ab65beeca00f33a08a886438928f371e4b2d5a4dab715bdb78bc7289bc4"
+hash = "a5e0489251e7722d9ee062b438645fe59197badbb911080bfb86e0eaa3a11e71"
 
 [[files]]
 file = "mods/pehkuiproportions-1.0.2-hf.jar.pw.toml"
