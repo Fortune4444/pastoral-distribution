@@ -1,11 +1,11 @@
 name = "Cobblemon Pastoral (Standard)"
-version = "1.7.0"
+version = "1.8.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "af23556e4ce7524da6e7c4a369b0007fe5b1f1136afd63658711f983d7384c58"
+hash = "663de6675c01be03449017241c47d1d9b7aaca7289b430a7749bacc8642b934b"
 
 [versions]
 minecraft = "1.21.1"

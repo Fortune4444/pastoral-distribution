@@ -74,7 +74,7 @@
 		{
 			id: "37AEDE1601000008"
 			title: "A pasture that breeds"
-			description: ["Tether a compatible pair and turn breeding on in the Pasture screen. Eggs take about 7–10 in-game days while the pasture is loaded and the pair stays eligible. Progress resets if breeding is off or no eligible pair remains."]
+			description: ["Tether a compatible pair and turn breeding on. Your oldest breeding pasture is home. It works anywhere, even in a sealed room. A plain egg takes 45 to 60 minutes. Home keeps counting while you are away, even through a restart.", "", "Collect up to three eggs by hand. Each pasture rests after 12 eggs until midnight in Chicago. Turning breeding off or losing the pair clears progress. Worker pastures can keep doing their jobs with breeding off.", "", "A shiny parent improves the odds to 1 in 1,024. Two give 1 in 512."]
 			x: 4.0d
 			y: 2.0d
 			dependencies: ["37AEDE1601000006"]
@@ -184,6 +184,24 @@
 			x: 4.0d
 			y: 6.0d
 			tasks: [{ id: "37AEDE1601000114", type: "checkmark" }]
+		}
+		{
+			id: "37AEDE1601000015"
+			title: "A comfortable pen"
+			description: ["Hover over Breeding for six ticks. Give up to four Pokémon 40 walkable spaces per breeding pasture, a stocked feeding trough, water, one bed or hay bale each and 120 friendship each. Pens can share a fence. Do not stack breeding pastures above one another.", "", "A meadow needs 20 spaces under open sky and six under cover. A den needs 30 covered spaces and 20 with three blocks of headroom. A pool needs 20 water columns at least two blocks deep. Combine habitats to suit the pair. Ditto fits anywhere.", "", "A comfortable pen takes about 30 minutes per egg and eats one trough item at laying. A hopper can collect the eggs. Home still works without comfort. Away eggs use no food."]
+			x: 6.0d
+			y: 6.0d
+			dependencies: ["37AEDE1601000008"]
+			tasks: [{ id: "37AEDE1601000115", type: "checkmark" }]
+		}
+		{
+			id: "37AEDE1601000016"
+			title: "Ranch expansion"
+			description: ["Once your pastures have laid 30 eggs, carry two Sunpieces or keep them in your wallet. Open your own pasture, select Ranch expansion and click again to confirm. Turn breeding on at a second pasture.", "", "Your other ranch pastures count time while loaded and comfortable. Missing care pauses progress. Switch home off and your oldest remaining breeding pasture becomes home.", "", "The next three expansions cost 4, 8 and 16 Sunpieces at ranch records of 150, 500 and 1,500 eggs. Away eggs count too."]
+			x: 8.0d
+			y: 6.0d
+			dependencies: ["37AEDE1601000015"]
+			tasks: [{ id: "37AEDE1601000116", type: "checkmark" }]
 		}
 	]
 }
