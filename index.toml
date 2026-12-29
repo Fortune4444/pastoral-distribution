@@ -639,7 +639,7 @@ metafile = true
 
 [[files]]
 file = "mods/cobbreeding-pastoral-patch-2.4.1-pastoral.1.jar"
-hash = "f472988b4b44ba4fdd711128f3523ec250224c45906424f20297dfcef4d1c054"
+hash = "c7d66207ea6e04cf997664dc6e7aa4118d7761fcea6d367e3613741bc6d2831d"
 
 [[files]]
 file = "mods/comforts-neoforge-9.0.5+1.21.1.jar.pw.toml"
@@ -1099,11 +1099,11 @@ metafile = true
 
 [[files]]
 file = "mods/pastoralbiomes-1.0.0.jar"
-hash = "862cbc7edb66eb8a3e49db03fc618d6f228089a1451b2e7658ad13e70de97e99"
+hash = "17df6fc3ca4bef8a05cac60595194563f593c9e72b45d17d7ff6b4a7c2f63e4e"
 
 [[files]]
 file = "mods/pastoralcompat-1.0.0.jar"
-hash = "da5832195f695d496793b1107d808304a8cf68633c15342cec1478f9d51aa798"
+hash = "2a0370f22a48d0cb976829fcceb5e987bc6b087678884531ba082d639b77a54a"
 
 [[files]]
 file = "mods/pastoralpatches-1.0.0.jar"
