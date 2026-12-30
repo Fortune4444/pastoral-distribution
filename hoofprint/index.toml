@@ -150,7 +150,7 @@ hash = "8db34ba5293ca3f874ac70e8d494c6842c1b1c15beb0ed669fe34dae865326f7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/livelihood_milestones.snbt"
-hash = "f84939d942c04b3610b37160a3e2fd015c1f8f486e56453c6b4536d0524b97ec"
+hash = "3f1e3da96a4e738f16878db98b53118d5b14f9c5e93c309fc7c3368e599889a9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/pastoral_expedition.snbt"
@@ -1099,11 +1099,11 @@ metafile = true
 
 [[files]]
 file = "mods/pastoralbiomes-1.0.0.jar"
-hash = "4ce2e6e8a0aecddd7526b359ffef8c8edbba69f74d99566d93fd604848336201"
+hash = "6c72cf4a1c97f6ce77f9a032ed9fe20720ff4a95d57e5a344cd0f670df058a03"
 
 [[files]]
 file = "mods/pastoralcompat-1.0.0.jar"
-hash = "80b641dbedfceb784b2120a619c9aed5a36a8fb4b7a0431fa87f80826b39a803"
+hash = "5556ee4bed7999dafa08486b1966507c545dde35b661f4ac43629765e6c2a83a"
 
 [[files]]
 file = "mods/pastoralpatches-1.0.0.jar"
