@@ -230,7 +230,7 @@ hash = "660215c6fdd92713acc7dd42fa468a714c9b1c6c6d659ee769e975375a117c4a"
 
 [[files]]
 file = "config/quark-common.toml"
-hash = "f231ed928df54e539dd7c12d7c17f4e329981fe53068901c86f15499974fb5c6"
+hash = "f61550ab3d4800fd5af9fcfcf40237fb105caef474a26c306c5ed86c226e7910"
 
 [[files]]
 file = "config/rctmod-server.toml"
@@ -1099,15 +1099,15 @@ metafile = true
 
 [[files]]
 file = "mods/pastoralbiomes-1.0.0.jar"
-hash = "17df6fc3ca4bef8a05cac60595194563f593c9e72b45d17d7ff6b4a7c2f63e4e"
+hash = "4ce2e6e8a0aecddd7526b359ffef8c8edbba69f74d99566d93fd604848336201"
 
 [[files]]
 file = "mods/pastoralcompat-1.0.0.jar"
-hash = "084ff3e80b7c741f4ff12fe53b6c6d067f518bf66eede5274adb3cfcc0b5415e"
+hash = "80b641dbedfceb784b2120a619c9aed5a36a8fb4b7a0431fa87f80826b39a803"
 
 [[files]]
 file = "mods/pastoralpatches-1.0.0.jar"
-hash = "842adcc9505be9230184644bd0d427fa517acbd95233249b4b5ad1a11ff85c3b"
+hash = "ad6f66cbbb8466158644d83fa3f57d5cebcc9fda3550a041cf77172a3ac9469d"
 
 [[files]]
 file = "mods/pehkuiproportions-1.0.2-hf.jar.pw.toml"
