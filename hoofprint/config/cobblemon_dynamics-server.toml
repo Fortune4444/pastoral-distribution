@@ -106,7 +106,7 @@
 
 [roles]
 	#Role ids to disable, for example "cobblemon_dynamics:stoker".
-	disabled = ["cobblemon_dynamics:lumberjack", "cobblemon_dynamics:harvester", "cobblemon_dynamics:cultivator", "cobblemon_dynamics:freezer", "cobblemon_dynamics:sentry", "cobblemon_dynamics:stoker"]
+	disabled = []
 
 #Compatibility with optional neighbor mods.
 [compat]

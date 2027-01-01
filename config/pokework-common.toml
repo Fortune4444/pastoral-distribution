@@ -1,33 +1,33 @@
 #Which Pokémon types get each job on the interaction wheel (lower-case type names). Empty = nobody.
 [jobs]
 	#Chop: fell natural trees.
-	chop = ["fighting"]
+	chop = []
 	#Mine: natural stone and ores (block tag pokework:mine).
-	mine = ["steel", "rock"]
+	mine = []
 	#Dig: sand, gravel, clay, mud and the like (block tag pokework:dig).
-	dig = ["ground"]
+	dig = []
 	#Cook: keep nearby furnaces, blast furnaces and smokers burning without fuel.
-	cook = ["fire"]
+	cook = []
 	#Water: keep nearby farmland wet and help crops grow.
-	water = ["water"]
+	water = []
 	#Harvest: pick ripe crops nearby and replant them.
-	harvest = ["bug"]
+	harvest = []
 	#Plant: sow the seeds in its pack on empty farmland nearby; with no field work, sow young trees on open ground.
-	plant = ["grass"]
+	plant = []
 	#Haul: pick up items lying around and put them in chests nearby.
-	haul = ["normal"]
+	haul = []
 	#Courier: carry the hauls of your Chop, Mine and Dig workers to chests nearby.
 	courier = ["flying"]
 	#Guard (by day): fight hostile mobs that threaten you, your Pokémon, villagers and animals.
-	guardDay = ["electric"]
+	guardDay = []
 	#Guard (by night): the same, after dark.
-	guardNight = ["dark"]
+	guardNight = []
 	#Repel: hostile mobs don't spawn nearby.
-	repel = ["ghost"]
+	repel = []
 	#Freeze: turn still water nearby into ice (not next to farmland).
-	freeze = ["ice"]
+	freeze = []
 	#Bloom: grow flowers on grass nearby and fill beehives faster.
-	bloom = ["fairy"]
+	bloom = []
 
 #How stats shape the work: Attack/Sp. Atk (the higher) widens area jobs and raises fortune,
 #Speed makes every job faster, HP gives a bigger pack.

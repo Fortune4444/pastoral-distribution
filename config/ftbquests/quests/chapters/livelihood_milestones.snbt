@@ -130,8 +130,8 @@
 		},
 		{
 			id: "34010D980000000F"
-			title: "A working pasture"
-			description: ["Put a small tilled seedbed beside your Pasture Block. Give a Grass-type worker seeds and assign Plant. For a larger plot, a Water type helps with irrigation and a Bug type can harvest. Give the workers room to reach their tasks and a place to rest."]
+			title: "A working farm"
+			description: ["Put a small tilled seedbed beside a Chore Post, with a chest of seeds next to it. A Grass type plants and harvests, and a Water type waters the soil. For a larger plot, add a Normal type to harvest and haul. Leave the workers room to reach their tasks and beds to rest in."]
 			x: 0.0d
 			y: 6.0d
 			dependencies: ["34010D9800000005"]

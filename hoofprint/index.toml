@@ -62,7 +62,7 @@ hash = "94b6a8a15f00e95eb1c70190edc3187cd5a40f4a4307beab93f193bac6519a19"
 
 [[files]]
 file = "config/cobblemon_dynamics-server.toml"
-hash = "d4fb6f08cb83a696c870e617b1bde08b9b8d9aa9c33c2aeaaaba8bfeef71bdfd"
+hash = "b6c599fee4fe066a18fce5638fc6e0d1ac3fb9ae689c86a010c26f46e094086f"
 
 [[files]]
 file = "config/cobbreeding/main.json"
@@ -150,7 +150,7 @@ hash = "8db34ba5293ca3f874ac70e8d494c6842c1b1c15beb0ed669fe34dae865326f7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/livelihood_milestones.snbt"
-hash = "3f1e3da96a4e738f16878db98b53118d5b14f9c5e93c309fc7c3368e599889a9"
+hash = "a53a5c13372f2a81d0e5cd0e110a380f85f7056e20c09543138194bc7f4f0443"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/pastoral_expedition.snbt"
@@ -166,7 +166,7 @@ hash = "55c3ed8431a40959336b11613275da73041f28f5138de8e662229d5d53578770"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/working_the_land.snbt"
-hash = "89ceb43f765769231c7081b495ab200b16726c0d41e610c13a3a84e96f63622f"
+hash = "0aab999bc625b92a439318479807bdaaf361ac88866793329ca42345a563258c"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -226,7 +226,7 @@ hash = "edac2992600d077157405edb040ef7a26ec167c39cbee5ca9ecbac1a34ed0df3"
 
 [[files]]
 file = "config/pokework-common.toml"
-hash = "660215c6fdd92713acc7dd42fa468a714c9b1c6c6d659ee769e975375a117c4a"
+hash = "620efbcf2ddf98576a7b6f6b9f2b8a3380fdf68aa21afd5c5fe34b9604ea790a"
 
 [[files]]
 file = "config/quark-common.toml"
@@ -634,7 +634,7 @@ metafile = true
 
 [[files]]
 file = "mods/cobbreeding-pastoral-patch-2.4.1-pastoral.1.jar"
-hash = "c7d66207ea6e04cf997664dc6e7aa4118d7761fcea6d367e3613741bc6d2831d"
+hash = "7e949f5f099515f78df48a76684f4fabb3631729a6e986f9c6d64d830541c997"
 
 [[files]]
 file = "mods/comforts-neoforge-9.0.5+1.21.1.jar.pw.toml"
@@ -1103,7 +1103,7 @@ hash = "6c72cf4a1c97f6ce77f9a032ed9fe20720ff4a95d57e5a344cd0f670df058a03"
 
 [[files]]
 file = "mods/pastoralcompat-1.0.0.jar"
-hash = "5556ee4bed7999dafa08486b1966507c545dde35b661f4ac43629765e6c2a83a"
+hash = "6d871bdb2df3f9f772fb7baefd14e1d938ab86cc0b03a03ebc12615d0a61aef9"
 
 [[files]]
 file = "mods/pastoralpatches-1.0.0.jar"

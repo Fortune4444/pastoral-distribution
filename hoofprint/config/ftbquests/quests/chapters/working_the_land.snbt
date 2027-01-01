@@ -56,7 +56,7 @@
 		{
 			id: "37AEDE1601000006"
 			title: "Set up a worker"
-			description: ["Place a Pasture Block, tether a partner, then open its screen to choose an available job. Give the worker the supplies and reachable space that job needs. Keep the pasture loaded; if its status pauses, check the partner and work area."]
+			description: ["Craft a Chore Post and open it. Click Pokémon from your PC to put them to work, up to 16 at one post. Auto gives each one whatever its type can do nearby, or you can pick a job. Mine and Dig only start when you choose them.", "", "Put a chest beside the post for supplies and harvests. For help on the move, send out a party Pokémon, open its wheel and pick Chores."]
 			x: 0.0d
 			y: 2.0d
 			dependencies: ["37AEDE1601000001"]
@@ -65,7 +65,7 @@
 		{
 			id: "37AEDE1601000007"
 			title: "Healthy partners"
-			description: ["Check the pasture screen when work stops. Feed or heal a hurt partner, let a tired partner rest, replace missing supplies, or clear a path to the work site."]
+			description: ["Open the Chore Post when work stops. The board marks each worker that needs you and says why. Let a tired one rest, restock the chest, or clear a path to the work."]
 			x: 2.0d
 			y: 2.0d
 			dependencies: ["37AEDE1601000006"]
